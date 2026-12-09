@@ -1,90 +1,90 @@
 {
-  "asOf": "2026-12-09 07:30:41 ICT",
-  "asOfUnix": 1796776241,
-  "provider": "CNBC đầu phiên châu Á 09/12 (lợi suất, vàng, ngoại hối, Bitcoin) + Mỹ đóng cửa 08/12 (cổ phiếu, DXY, dầu chốt phiên) + HOSE 08/12 + VCB 09/12/SBV 08/12 + SJC 09/12",
+  "asOf": "2026-12-09 19:46:30 ICT",
+  "asOfUnix": 1796820390,
+  "provider": "Investing.com phiên Âu 09/12 (lợi suất) + CNBC phiên Âu 09/12 (USD, vàng, dầu, ngoại hối, Bitcoin) + Mỹ đóng cửa 08/12 + HOSE 09/12 + VCB/SBV 09/12 + SJC 09/12",
   "quotes": {
     "dxy": {
-      "price": 104.744,
-      "prevClose": 104.644,
-      "chgPct": 0.095562,
-      "chgAbs": 0.1,
-      "ts": 1796776241555,
-      "source": "cnbc-close-0812",
+      "price": 104.681,
+      "prevClose": 104.744,
+      "chgPct": -0.060147,
+      "chgAbs": -0.063,
+      "ts": 1796820390937,
+      "source": "cnbc-eu-0912",
       "pairId": 8827,
       "retained": false,
-      "asOf": "2026-12-09T07:30:00+07:00",
-      "sourceNote": "Đóng cửa 08/12 so với 07/12"
+      "asOf": "2026-12-09T19:46:00+07:00",
+      "sourceNote": "Phiên Âu 09/12 so với đóng cửa 08/12"
     },
     "ust10y": {
-      "price": 5.016,
+      "price": 4.981,
       "prevClose": 5.008,
-      "chgPct": 0.159744,
-      "chgAbs": 0.008,
-      "ts": 1796776241555,
-      "source": "cnbc-asia-0912",
+      "chgPct": -0.539137,
+      "chgAbs": -0.027,
+      "ts": 1796820390937,
+      "source": "investing-eu-0912",
       "pairId": 23705,
       "retained": false,
-      "asOf": "2026-12-09T07:30:00+07:00",
-      "sourceNote": "Đầu phiên châu Á 09/12 so với đóng cửa 08/12"
+      "asOf": "2026-12-09T19:46:00+07:00",
+      "sourceNote": "Phiên Âu 09/12 so với đóng cửa 08/12"
     },
     "ust2y": {
-      "price": 4.824,
+      "price": 4.786,
       "prevClose": 4.824,
-      "chgPct": 0.0,
-      "chgAbs": 0.0,
-      "ts": 1796776241555,
-      "source": "cnbc-asia-0912",
+      "chgPct": -0.787728,
+      "chgAbs": -0.038,
+      "ts": 1796820390937,
+      "source": "investing-eu-0912",
       "pairId": 23701,
       "retained": false,
-      "asOf": "2026-12-09T07:30:00+07:00",
-      "sourceNote": "Đầu phiên châu Á 09/12 so với đóng cửa 08/12"
+      "asOf": "2026-12-09T19:46:00+07:00",
+      "sourceNote": "Phiên Âu 09/12 so với đóng cửa 08/12"
     },
     "vnindex": {
-      "price": 1642.96,
-      "prevClose": 1657.8,
-      "chgPct": -0.895162,
-      "chgAbs": -14.84,
-      "ts": 1796776241555,
-      "source": "hose-0812",
+      "price": 1671.98,
+      "prevClose": 1642.96,
+      "chgPct": 1.766324,
+      "chgAbs": 29.02,
+      "ts": 1796820390937,
+      "source": "hose-0912",
       "pairId": 41063,
       "retained": false,
-      "asOf": "2026-12-09T07:30:00+07:00"
+      "asOf": "2026-12-09T19:46:00+07:00"
     },
     "wti": {
-      "price": 82.29,
-      "prevClose": 81.59,
-      "chgPct": 0.857948,
-      "chgAbs": 0.7,
-      "ts": 1796776241555,
-      "source": "nymex-jan-settle-0812",
+      "price": 82.36,
+      "prevClose": 82.29,
+      "chgPct": 0.085065,
+      "chgAbs": 0.07,
+      "ts": 1796820390937,
+      "source": "nymex-jan-0912",
       "pairId": 8849,
       "retained": false,
-      "asOf": "2026-12-09T07:30:00+07:00",
-      "sourceNote": "NYMEX WTI HĐ T1/2027 chốt 08/12 so với chốt 07/12"
+      "asOf": "2026-12-09T19:46:00+07:00",
+      "sourceNote": "NYMEX WTI HĐ T1/2027 phiên Âu 09/12 so với chốt 08/12"
     },
     "brent": {
       "price": 90.75,
-      "prevClose": 89.89,
-      "chgPct": 0.956725,
-      "chgAbs": 0.86,
-      "ts": 1796776241555,
-      "source": "ice-feb-settle-0812",
+      "prevClose": 90.75,
+      "chgPct": 0.0,
+      "chgAbs": 0.0,
+      "ts": 1796820390937,
+      "source": "ice-feb-0912",
       "pairId": 8833,
       "retained": false,
-      "asOf": "2026-12-09T07:30:00+07:00",
-      "sourceNote": "ICE Brent HĐ T2/2027 chốt 08/12 so với chốt 07/12"
+      "asOf": "2026-12-09T19:46:00+07:00",
+      "sourceNote": "ICE Brent HĐ T2/2027 phiên Âu 09/12 so với chốt 08/12"
     },
     "gold": {
-      "price": 3765.79,
+      "price": 3775.93,
       "prevClose": 3757.05,
-      "chgPct": 0.232629,
-      "chgAbs": 8.74,
-      "ts": 1796776241555,
-      "source": "spot-asia-0912",
+      "chgPct": 0.502522,
+      "chgAbs": 18.88,
+      "ts": 1796820390937,
+      "source": "spot-eu-0912",
       "pairId": 8830,
       "retained": false,
-      "asOf": "2026-12-09T07:30:00+07:00",
-      "sourceNote": "Giao ngay đầu phiên châu Á 09/12 so với đóng cửa 08/12"
+      "asOf": "2026-12-09T19:46:00+07:00",
+      "sourceNote": "Giao ngay phiên Âu 09/12 so với đóng cửa 08/12"
     },
     "spx": {
       "price": 7257.08,
@@ -95,7 +95,7 @@
       "source": "us-close-0812",
       "pairId": 166,
       "retained": false,
-      "asOf": "2026-12-09T07:30:00+07:00"
+      "asOf": "2026-12-09T19:46:00+07:00"
     },
     "ndx": {
       "price": 24026.105,
@@ -106,7 +106,7 @@
       "source": "us-close-0812",
       "pairId": 14958,
       "retained": false,
-      "asOf": "2026-12-09T07:30:00+07:00"
+      "asOf": "2026-12-09T19:46:00+07:00"
     },
     "dji": {
       "price": 50738.8,
@@ -117,7 +117,7 @@
       "source": "us-close-0812",
       "pairId": 169,
       "retained": false,
-      "asOf": "2026-12-09T07:30:00+07:00"
+      "asOf": "2026-12-09T19:46:00+07:00"
     },
     "rut": {
       "price": 2716.495,
@@ -128,79 +128,79 @@
       "source": "us-close-0812",
       "pairId": 170,
       "retained": false,
-      "asOf": "2026-12-09T07:30:00+07:00"
+      "asOf": "2026-12-09T19:46:00+07:00"
     },
     "gbpusd": {
-      "price": 1.301,
+      "price": 1.3041,
       "prevClose": 1.3013,
-      "chgPct": -0.023054,
-      "chgAbs": -0.0003,
-      "ts": 1796776241555,
-      "source": "fx-asia-0912",
+      "chgPct": 0.215169,
+      "chgAbs": 0.0028,
+      "ts": 1796820390937,
+      "source": "fx-eu-0912",
       "pairId": 2,
       "retained": false,
-      "asOf": "2026-12-09T07:30:00+07:00"
+      "asOf": "2026-12-09T19:46:00+07:00"
     },
     "audusd": {
-      "price": 0.6577,
+      "price": 0.6588,
       "prevClose": 0.6578,
-      "chgPct": -0.015202,
-      "chgAbs": -0.0001,
-      "ts": 1796776241555,
-      "source": "fx-asia-0912",
+      "chgPct": 0.152022,
+      "chgAbs": 0.001,
+      "ts": 1796820390937,
+      "source": "fx-eu-0912",
       "pairId": 5,
       "retained": false,
-      "asOf": "2026-12-09T07:30:00+07:00"
+      "asOf": "2026-12-09T19:46:00+07:00"
     },
     "eurusd": {
-      "price": 1.0859,
+      "price": 1.0874,
       "prevClose": 1.0863,
-      "chgPct": -0.036822,
-      "chgAbs": -0.0004,
-      "ts": 1796776241555,
-      "source": "fx-asia-0912",
+      "chgPct": 0.101261,
+      "chgAbs": 0.0011,
+      "ts": 1796820390937,
+      "source": "fx-eu-0912",
       "pairId": 1,
       "retained": false,
-      "asOf": "2026-12-09T07:30:00+07:00"
+      "asOf": "2026-12-09T19:46:00+07:00"
     },
     "usdjpy": {
-      "price": 160.83,
+      "price": 161.23,
       "prevClose": 160.75,
-      "chgPct": 0.049767,
-      "chgAbs": 0.08,
-      "ts": 1796776241555,
-      "source": "fx-asia-0912",
+      "chgPct": 0.2986,
+      "chgAbs": 0.48,
+      "ts": 1796820390937,
+      "source": "fx-eu-0912",
       "pairId": 3,
       "retained": false,
-      "asOf": "2026-12-09T07:30:00+07:00"
+      "asOf": "2026-12-09T19:46:00+07:00"
     },
     "btc": {
-      "price": 47407.51,
-      "prevClose": 47601.37,
-      "chgPct": -0.407257,
-      "chgAbs": -193.86,
-      "ts": 1796776241555,
+      "price": 49436.25,
+      "prevClose": 47585.61,
+      "chgPct": 3.889075,
+      "chgAbs": 1850.64,
+      "ts": 1796820390937,
       "source": "cnbc-btc-0912",
       "pairId": 1057391,
       "retained": false,
-      "asOf": "2026-12-09T07:30:00+07:00"
+      "asOf": "2026-12-09T19:46:00+07:00"
     },
     "usdvnd": {
-      "price": 26040,
-      "buy": 25850.0,
-      "sell": 26230.0,
-      "cash": 25820.0,
-      "transfer": 25850.0,
+      "price": 25950,
+      "buy": 25760.0,
+      "sell": 26140.0,
+      "cash": 25730.0,
+      "transfer": 25760.0,
       "prevClose": 26040.0,
-      "chgPct": 0.0,
-      "chgAbs": 0.0,
+      "chgPct": -0.345622,
+      "chgAbs": -90.0,
       "source": "vcb+sbv",
-      "vcbUpdated": "2026-12-08T23:00:00+07:00",
-      "sbvCenter": 25689.0,
-      "sbvChgAbs": -6.0,
-      "asOf": "2026-12-09T07:30:00+07:00",
+      "vcbUpdated": "2026-12-09T15:27:59+07:00",
+      "sbvCenter": 25694.0,
+      "sbvChgAbs": 5.0,
+      "asOf": "2026-12-09T19:46:00+07:00",
       "retained": false,
-      "sourceNote": "VCB 09/12 · mua TM 25820 CK 25850 bán 26230 · mid (CK+bán)/2 · SBV 25689 (08/12, −6)"
+      "sourceNote": "VCB 09/12 · mua TM 25730 CK 25760 bán 26140 · mid (CK+bán)/2 · SBV 25694 (09/12, +5)"
     },
     "goldsjc": {
       "price": 134500000.0,
@@ -211,25 +211,25 @@
       "unit": "VND/luong",
       "source": "sjc",
       "name": "SJC 9999",
-      "apiTime": "07:00",
+      "apiTime": "14:56",
       "apiDate": "2026-12-09",
-      "worldPrice": 3765.79,
-      "worldChgPct": 0.232629,
+      "worldPrice": 3775.93,
+      "worldChgPct": 0.502522,
       "prevClose": 134500000.0,
-      "asOf": "2026-12-09T07:30:00+07:00",
+      "asOf": "2026-12-09T19:46:00+07:00",
       "retained": false
     },
     "ust2s10s": {
-      "price": 0.192,
+      "price": 0.195,
       "chgPct": null,
-      "chgAbs": 0.008,
+      "chgAbs": 0.011,
       "source": "derived",
       "prevClose": 0.184,
-      "asOf": "2026-12-09T07:30:00+07:00",
+      "asOf": "2026-12-09T19:46:00+07:00",
       "retained": false
     }
   },
   "errors": [],
   "retained": [],
-  "investingOk": 0
+  "investingOk": 2
 }
