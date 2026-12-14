@@ -1,43 +1,43 @@
 {
-  "asOf": "2026-12-12 07:30:47 ICT",
-  "asOfUnix": 1797035447,
-  "provider": "CNBC/Reuters đóng cửa 11/12 (Mỹ, lợi suất, USD, vàng, dầu chốt phiên, ngoại hối) + Bitcoin ~07:30 12/12 + châu Á/HOSE đóng cửa 11/12 + VCB/SBV 11/12 + SJC 11/12",
+  "asOf": "2026-12-14 07:22:20 ICT",
+  "asOfUnix": 1797207740,
+  "provider": "CNBC giao dịch châu Á sáng 14/12 (lợi suất, USD, vàng, dầu, ngoại hối, Bitcoin ~07:22) + chứng khoán Mỹ đóng cửa 11/12 + HOSE đóng cửa 11/12 + VCB 13/12, SBV 11/12 + SJC 12/12",
   "quotes": {
     "dxy": {
-      "price": 105.493,
-      "prevClose": 105.67,
-      "chgPct": -0.167503,
-      "chgAbs": -0.177,
-      "ts": 1797035447560,
-      "source": "cnbc-close-1112",
+      "price": 105.505,
+      "prevClose": 105.506,
+      "chgPct": -0.000948,
+      "chgAbs": -0.001,
+      "ts": 1797207740848,
+      "source": "cnbc-asia-1412",
       "pairId": 8827,
       "retained": false,
-      "asOf": "2026-12-12T07:30:00+07:00",
-      "sourceNote": "Đóng cửa New York 11/12 so với đóng cửa 10/12"
+      "asOf": "2026-12-14T07:22:00+07:00",
+      "sourceNote": "Giao dịch châu Á sáng 14/12 so với đóng cửa New York 11/12"
     },
     "ust10y": {
-      "price": 4.895,
-      "prevClose": 4.929,
-      "chgPct": -0.689795,
-      "chgAbs": -0.034,
-      "ts": 1797035447560,
-      "source": "cnbc-close-1112",
+      "price": 4.903,
+      "prevClose": 4.883,
+      "chgPct": 0.409584,
+      "chgAbs": 0.02,
+      "ts": 1797207740848,
+      "source": "cnbc-asia-1412",
       "pairId": 23705,
       "retained": false,
-      "asOf": "2026-12-12T07:30:00+07:00",
-      "sourceNote": "Đóng cửa New York 11/12 so với đóng cửa 10/12"
+      "asOf": "2026-12-14T07:22:00+07:00",
+      "sourceNote": "Giao dịch châu Á sáng 14/12 so với đóng cửa New York 11/12"
     },
     "ust2y": {
-      "price": 4.761,
-      "prevClose": 4.771,
-      "chgPct": -0.2096,
-      "chgAbs": -0.01,
-      "ts": 1797035447560,
-      "source": "cnbc-close-1112",
+      "price": 4.768,
+      "prevClose": 4.757,
+      "chgPct": 0.231238,
+      "chgAbs": 0.011,
+      "ts": 1797207740848,
+      "source": "cnbc-asia-1412",
       "pairId": 23701,
       "retained": false,
-      "asOf": "2026-12-12T07:30:00+07:00",
-      "sourceNote": "Đóng cửa New York 11/12 so với đóng cửa 10/12"
+      "asOf": "2026-12-14T07:22:00+07:00",
+      "sourceNote": "Giao dịch châu Á sáng 14/12 so với đóng cửa New York 11/12"
     },
     "vnindex": {
       "price": 1660.1,
@@ -48,43 +48,43 @@
       "source": "hose-1112",
       "pairId": 41063,
       "retained": false,
-      "asOf": "2026-12-12T07:30:00+07:00"
+      "asOf": "2026-12-14T07:22:00+07:00"
     },
     "wti": {
-      "price": 77.2,
-      "prevClose": 81.91,
-      "chgPct": -5.750214,
-      "chgAbs": -4.71,
-      "ts": 1797035447560,
-      "source": "nymex-jan-settle-1112",
+      "price": 77.35,
+      "prevClose": 77.2,
+      "chgPct": 0.194301,
+      "chgAbs": 0.15,
+      "ts": 1797207740848,
+      "source": "nymex-wti-asia-1412",
       "pairId": 8849,
       "retained": false,
-      "asOf": "2026-12-12T07:30:00+07:00",
-      "sourceNote": "NYMEX WTI HĐ T1/2027 chốt 11/12 (Reuters) so với chốt 10/12"
+      "asOf": "2026-12-14T07:22:00+07:00",
+      "sourceNote": "NYMEX WTI HĐ T1/2027 giao dịch sáng 14/12 so với chốt 11/12"
     },
     "brent": {
-      "price": 84.77,
-      "prevClose": 90.18,
-      "chgPct": -5.999113,
-      "chgAbs": -5.41,
-      "ts": 1797035447560,
-      "source": "ice-feb-settle-1112",
+      "price": 85.04,
+      "prevClose": 84.77,
+      "chgPct": 0.318509,
+      "chgAbs": 0.27,
+      "ts": 1797207740848,
+      "source": "ice-brent-asia-1412",
       "pairId": 8833,
       "retained": false,
-      "asOf": "2026-12-12T07:30:00+07:00",
-      "sourceNote": "ICE Brent HĐ T2/2027 chốt 11/12 (Reuters) so với chốt 10/12"
+      "asOf": "2026-12-14T07:22:00+07:00",
+      "sourceNote": "ICE Brent HĐ T2/2027 giao dịch sáng 14/12 so với chốt 11/12"
     },
     "gold": {
-      "price": 3729.54,
-      "prevClose": 3681.39,
-      "chgPct": 1.30793,
-      "chgAbs": 48.15,
-      "ts": 1797035447560,
-      "source": "spot-close-1112",
+      "price": 3745.88,
+      "prevClose": 3729.54,
+      "chgPct": 0.438124,
+      "chgAbs": 16.34,
+      "ts": 1797207740848,
+      "source": "spot-asia-1412",
       "pairId": 8830,
       "retained": false,
-      "asOf": "2026-12-12T07:30:00+07:00",
-      "sourceNote": "Vàng giao ngay đóng cửa 11/12 so với 10/12 (Reuters +1,31%)"
+      "asOf": "2026-12-14T07:22:00+07:00",
+      "sourceNote": "Vàng giao ngay sáng 14/12 so với đóng cửa 11/12"
     },
     "spx": {
       "price": 7066.17,
@@ -95,7 +95,7 @@
       "source": "us-close-1112",
       "pairId": 166,
       "retained": false,
-      "asOf": "2026-12-12T07:30:00+07:00"
+      "asOf": "2026-12-14T07:22:00+07:00"
     },
     "ndx": {
       "price": 23587.962,
@@ -106,7 +106,7 @@
       "source": "us-close-1112",
       "pairId": 14958,
       "retained": false,
-      "asOf": "2026-12-12T07:30:00+07:00"
+      "asOf": "2026-12-14T07:22:00+07:00"
     },
     "dji": {
       "price": 48993.88,
@@ -117,7 +117,7 @@
       "source": "us-close-1112",
       "pairId": 169,
       "retained": false,
-      "asOf": "2026-12-12T07:30:00+07:00"
+      "asOf": "2026-12-14T07:22:00+07:00"
     },
     "rut": {
       "price": 2646.159,
@@ -128,67 +128,67 @@
       "source": "us-close-1112",
       "pairId": 170,
       "retained": false,
-      "asOf": "2026-12-12T07:30:00+07:00"
+      "asOf": "2026-12-14T07:22:00+07:00"
     },
     "gbpusd": {
-      "price": 1.2921,
-      "prevClose": 1.2906,
-      "chgPct": 0.116225,
-      "chgAbs": 0.0015,
-      "ts": 1797035447560,
-      "source": "fx-close-1112",
+      "price": 1.2913,
+      "prevClose": 1.2921,
+      "chgPct": -0.061915,
+      "chgAbs": -0.0008,
+      "ts": 1797207740848,
+      "source": "fx-asia-1412",
       "pairId": 2,
       "retained": false,
-      "asOf": "2026-12-12T07:30:00+07:00",
-      "sourceNote": "Đóng cửa New York 11/12 so với đóng cửa 10/12"
+      "asOf": "2026-12-14T07:22:00+07:00",
+      "sourceNote": "Giao dịch châu Á sáng 14/12 so với đóng cửa New York 11/12"
     },
     "audusd": {
       "price": 0.6522,
-      "prevClose": 0.6503,
-      "chgPct": 0.292173,
-      "chgAbs": 0.0019,
-      "ts": 1797035447560,
-      "source": "fx-close-1112",
+      "prevClose": 0.6522,
+      "chgPct": 0.0,
+      "chgAbs": 0.0,
+      "ts": 1797207740848,
+      "source": "fx-asia-1412",
       "pairId": 5,
       "retained": false,
-      "asOf": "2026-12-12T07:30:00+07:00",
-      "sourceNote": "Đóng cửa New York 11/12 so với đóng cửa 10/12"
+      "asOf": "2026-12-14T07:22:00+07:00",
+      "sourceNote": "Giao dịch châu Á sáng 14/12 so với đóng cửa New York 11/12"
     },
     "eurusd": {
-      "price": 1.0782,
-      "prevClose": 1.0761,
-      "chgPct": 0.195149,
-      "chgAbs": 0.0021,
-      "ts": 1797035447560,
-      "source": "fx-close-1112",
+      "price": 1.0783,
+      "prevClose": 1.0782,
+      "chgPct": 0.009275,
+      "chgAbs": 0.0001,
+      "ts": 1797207740848,
+      "source": "fx-asia-1412",
       "pairId": 1,
       "retained": false,
-      "asOf": "2026-12-12T07:30:00+07:00",
-      "sourceNote": "Đóng cửa New York 11/12 so với đóng cửa 10/12"
+      "asOf": "2026-12-14T07:22:00+07:00",
+      "sourceNote": "Giao dịch châu Á sáng 14/12 so với đóng cửa New York 11/12"
     },
     "usdjpy": {
-      "price": 161.38,
-      "prevClose": 161.61,
-      "chgPct": -0.142318,
-      "chgAbs": -0.23,
-      "ts": 1797035447560,
-      "source": "fx-close-1112",
+      "price": 161.41,
+      "prevClose": 161.38,
+      "chgPct": 0.01859,
+      "chgAbs": 0.03,
+      "ts": 1797207740848,
+      "source": "fx-asia-1412",
       "pairId": 3,
       "retained": false,
-      "asOf": "2026-12-12T07:30:00+07:00",
-      "sourceNote": "Đóng cửa New York 11/12 so với đóng cửa 10/12"
+      "asOf": "2026-12-14T07:22:00+07:00",
+      "sourceNote": "Giao dịch châu Á sáng 14/12 so với đóng cửa New York 11/12"
     },
     "btc": {
-      "price": 47231.71,
-      "prevClose": 47386.72,
-      "chgPct": -0.327117,
-      "chgAbs": -155.01,
-      "ts": 1797035447560,
-      "source": "cnbc-btc-1212",
+      "price": 47840.9,
+      "prevClose": 47231.71,
+      "chgPct": 1.28979,
+      "chgAbs": 609.19,
+      "ts": 1797207740848,
+      "source": "cnbc-btc-1412",
       "pairId": 1057391,
       "retained": false,
-      "asOf": "2026-12-12T07:30:00+07:00",
-      "sourceNote": "Bitcoin so với 24h trước"
+      "asOf": "2026-12-14T07:22:00+07:00",
+      "sourceNote": "Bitcoin ~07:22 14/12 so với ~07:30 12/12"
     },
     "usdvnd": {
       "price": 26060,
@@ -200,19 +200,19 @@
       "chgPct": 0.269334,
       "chgAbs": 70.0,
       "source": "vcb+sbv",
-      "vcbUpdated": "2026-12-11T23:00:00+07:00",
+      "vcbUpdated": "2026-12-13T23:00:00+07:00",
       "sbvCenter": 25689.0,
       "sbvChgAbs": -3.0,
-      "asOf": "2026-12-12T07:30:00+07:00",
+      "asOf": "2026-12-14T07:22:00+07:00",
       "retained": false,
-      "sourceNote": "VCB (cập nhật 23:00 11/12) · mua TM 25840 CK 25870 bán 26250 · mid (CK+bán)/2 · SBV 25689 (11/12, −3)"
+      "sourceNote": "VCB (cập nhật 23:00 13/12) · mua TM 25840 CK 25870 bán 26250 · mid (CK+bán)/2 · SBV 25689 (11/12)"
     },
     "goldsjc": {
-      "price": 133300000.0,
+      "price": 134000000.0,
       "buy": 131300000.0,
       "sell": 135300000.0,
-      "chgAbs": -1200000.0,
-      "chgPct": -0.892193,
+      "chgAbs": 700000.0,
+      "chgPct": 0.525131,
       "unit": "VND/luong",
       "source": "sjc",
       "name": "SJC 9999",
@@ -220,18 +220,19 @@
       "apiDate": "2026-12-11",
       "worldPrice": 3728.49,
       "worldChgPct": 1.279408,
-      "prevClose": 134500000.0,
-      "asOf": "2026-12-12T07:30:00+07:00",
+      "prevClose": 133300000.0,
+      "asOf": "2026-12-14T07:22:00+07:00",
       "retained": false,
-      "sourceNote": "SJC API 13:50 11/12/2026: 131,3–135,3 triệu đồng/lượng"
+      "sourceNote": "SJC API 08:35 12/12/2026: 132,0–136,0 triệu đồng/lượng",
+      "ts": 1797207740848
     },
     "ust2s10s": {
-      "price": 0.134,
+      "price": 0.135,
       "chgPct": null,
-      "chgAbs": -0.024,
+      "chgAbs": 0.009,
       "source": "derived",
-      "prevClose": 0.158,
-      "asOf": "2026-12-12T07:30:00+07:00",
+      "prevClose": 0.126,
+      "asOf": "2026-12-14T07:22:00+07:00",
       "retained": false
     }
   },
