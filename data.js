@@ -524,32 +524,39 @@ window.MACRO_DATA = {
   "window": "24h gần nhất",
   "items": [
    {
-    "tag": "Bong bóng AI",
-    "when": "13/12",
-    "headline": "Lãnh đạo Trung Quốc cảnh báo rủi ro bong bóng đầu tư AI",
-    "summary": "Bloomberg viết ông Tập lo hai rủi ro: chi tiêu AI của Mỹ đảo chiều làm hại xuất khẩu Trung Quốc, và data center do chính quyền địa phương hậu thuẫn đang bỏ không (Bloomberg, 12:00 ICT 13/12/2026). Nguồn không nêu phản ứng giá.",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us"
+    "tag": "Hạ tầng AI",
+    "when": "15/12",
+    "headline": "Oracle vượt dự báo và hoàn tất sớm khu trung tâm dữ liệu 1,2 GW cho OpenAI ở Abilene, Texas",
+    "summary": "Doanh thu quý 2 tài khóa 2027 của Oracle đạt 22,09 tỷ USD, tăng 38%; doanh thu hạ tầng đám mây tăng hơn gấp đôi, còn lượng hợp đồng chưa thực hiện giảm từ 664 tỷ USD xuống 638 tỷ USD. Oracle cũng đã hoàn tất sớm khu trung tâm dữ liệu 1,2 GW cho OpenAI ở Abilene, Texas (Yahoo Finance, 04:07 ICT 15/12/2026). Cổ phiếu Oracle tăng khoảng 3% đến 4,3% ngoài giờ.",
+    "url": "https://finance.yahoo.com/markets/stocks/article/oracle-beats-on-earnings-and-revenue-210729373.html"
    },
    {
-    "tag": "Mỹ–Trung",
-    "when": "13/12",
-    "headline": "Đối thoại AI giữa Mỹ và Trung Quốc bế tắc trước bữa tối Trump và Tập",
-    "summary": "Bắc Kinh nghi ngờ giá trị của đối thoại sau khi Bộ Thương mại Mỹ (BIS) bất ngờ chặn Trung Quốc truy cập chip tiên tiến từ xa (Anadolu dẫn FT, 13/12/2026). Bloomberg viết cổ phiếu công nghệ sẽ là tâm điểm đầu tuần (swissinfo, khoảng 06:19 ICT 14/12/2026).",
-    "url": "https://www.aa.com.tr/en/americas/us-china-ai-dialogue-hits-impasse-before-trump-xi-meeting-in-miami-report/4157563"
+    "tag": "Hạ tầng AI",
+    "when": "15/12",
+    "headline": "Cloudflare ký hợp đồng AI hơn 8,6 tỷ USD trong 7 năm và nâng dự báo doanh thu quý 4",
+    "summary": "Cloudflare ký hợp đồng hơn 8,6 tỷ USD trong 7 năm với một công ty AI Mỹ giấu tên, đồng thời nâng dự báo doanh thu quý 4 lên 875 đến 876 triệu USD (Reuters qua Investing.com, 05:31 ICT 15/12/2026). Cổ phiếu Cloudflare tăng hơn 3% ngoài giờ.",
+    "url": "https://www.investing.com/news/stock-market-news/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-5086044"
    },
    {
-    "tag": "Tài chính AI",
+    "tag": "Gọi vốn AI",
+    "when": "15/12",
+    "headline": "Perplexity gọi vốn ở mức định giá 35 tỷ USD, có Nvidia tham gia",
+    "summary": "Perplexity gọi vốn ở mức định giá 35 tỷ USD, có sự tham gia của Nvidia. Doanh thu của công ty tăng 4,5 lần, còn mức đốt tiền giảm 47% (TechCrunch, 03:41 ICT 15/12/2026). Nguồn không nêu phản ứng giá.",
+    "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+   },
+   {
+    "tag": "Trung tâm dữ liệu",
     "when": "14/12",
-    "headline": "Nợ vay thế chấp bằng chip AI lên 232 tỷ USD theo tính toán của FT",
-    "summary": "Theo tính toán của FT, nợ vay thế chấp bằng chip AI đã lên 232 tỷ USD, gần như toàn bộ được huy động trong năm nay (Newsquawk, 05:41 ICT 14/12/2026). Lo ngại chi phí tài trợ data center tăng khiến nhóm AI biến động mạnh.",
-    "url": "https://www.newsquawk.com/headlines/newsquawk-daily-asia-pac-opening-news---14th-december-2026"
+    "headline": "AWS ký biên bản ghi nhớ với Singapore về đề xuất phân bổ 100 MW công suất trung tâm dữ liệu mới",
+    "summary": "AWS đã ký biên bản ghi nhớ với Cục Phát triển Kinh tế Singapore về đề xuất phân bổ 100 MW công suất trung tâm dữ liệu mới (CNA, 16:08 ICT 14/12/2026). Nguồn không nêu phản ứng giá.",
+    "url": "https://www.channelnewsasia.com/singapore/aws-expand-data-centre-capacity-ai-adoption-mou-6714666"
    },
    {
-    "tag": "Chip AI",
-    "when": "13/12",
-    "headline": "Samsung cân nhắc đầu tư khoảng 225,9 triệu USD vào Rebellions",
-    "summary": "Samsung đang cân nhắc đầu tư khoảng 225,9 triệu USD vào Rebellions, công ty chip AI chưa niêm yết của Hàn Quốc (Yonhap, 14:01 ICT 13/12/2026). Nguồn không nêu phản ứng giá.",
-    "url": "https://en.yna.co.kr/view/AEN20261213001800320"
+    "tag": "Kiểm soát xuất khẩu",
+    "when": "14/12",
+    "headline": "Thượng nghị sĩ hai đảng yêu cầu thu hồi giấy phép bán chip Nvidia sang Trung Quốc và Đông Nam Á",
+    "summary": "Các thượng nghị sĩ thuộc cả hai đảng yêu cầu thu hồi giấy phép bán chip Nvidia sang Trung Quốc và Đông Nam Á, trước phiên điều trần của Bộ trưởng Thương mại Lutnick vào thứ Năm (Washington Post, 22:58 ICT 14/12/2026). Cổ phiếu Nvidia và chỉ số chip cùng giảm 3,1% trong phiên 14/12 (Reuters qua Investing.com).",
+    "url": "https://www.washingtonpost.com/technology/2026/12/14/senators-will-demand-lutnick-launch-crackdown-nvidia-chip-exports/"
    }
   ]
  },
