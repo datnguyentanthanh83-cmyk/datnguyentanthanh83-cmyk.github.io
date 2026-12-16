@@ -560,39 +560,39 @@ window.MACRO_DATA = {
   "window": "24h gần nhất",
   "items": [
    {
-    "tag": "Hạ tầng AI",
+    "tag": "Chip AI",
     "when": "15/12",
-    "headline": "Oracle vượt dự báo và hoàn tất sớm khu trung tâm dữ liệu 1,2 GW cho OpenAI ở Abilene, Texas",
-    "summary": "Doanh thu quý 2 tài khóa 2027 của Oracle đạt 22,09 tỷ USD, tăng 38%; doanh thu hạ tầng đám mây tăng hơn gấp đôi, còn lượng hợp đồng chưa thực hiện giảm từ 664 tỷ USD xuống 638 tỷ USD. Oracle cũng đã hoàn tất sớm khu trung tâm dữ liệu 1,2 GW cho OpenAI ở Abilene, Texas (Yahoo Finance, 04:07 ICT 15/12/2026). Cổ phiếu Oracle tăng khoảng 3% đến 4,3% ngoài giờ.",
-    "url": "https://finance.yahoo.com/markets/stocks/article/oracle-beats-on-earnings-and-revenue-210729373.html"
+    "headline": "FT: Nvidia cho Amazon trả chậm tới một năm khi mua chip AI",
+    "summary": "Theo FT, Nvidia cho Amazon tới 364 ngày để thanh toán lô chip AI trị giá hàng chục tỷ USD, còn Meta được trả chậm 90 ngày trong một thỏa thuận khác; Reuters chưa kiểm chứng độc lập được tin này (Reuters qua Investing.com, 15/12/2026; CoinDesk, 17:21 ICT 15/12/2026). Cổ phiếu Nvidia xuống mức thấp nhất kể từ tháng 5/2025, theo CoinDesk.",
+    "url": "https://www.investing.com/news/stock-market-news/nvidia-offers-amazon-up-to-a-year-to-pay-for-ai-chips-ft-reports-5086412"
    },
    {
     "tag": "Hạ tầng AI",
     "when": "15/12",
-    "headline": "Cloudflare ký hợp đồng AI hơn 8,6 tỷ USD trong 7 năm và nâng dự báo doanh thu quý 4",
-    "summary": "Cloudflare ký hợp đồng hơn 8,6 tỷ USD trong 7 năm với một công ty AI Mỹ giấu tên, đồng thời nâng dự báo doanh thu quý 4 lên 875 đến 876 triệu USD (Reuters qua Investing.com, 05:31 ICT 15/12/2026). Cổ phiếu Cloudflare tăng hơn 3% ngoài giờ.",
-    "url": "https://www.investing.com/news/stock-market-news/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-5086044"
+    "headline": "Nvidia chuyển sang cho thuê máy chủ AI thay vì bán chip cho một số nhà cung cấp cloud",
+    "summary": "Theo TheElec, Nvidia chuyển sang cho thuê máy chủ AI thay vì bán chip cho một số nhà cung cấp cloud, và giữ quyền sở hữu hệ thống suốt vòng đời để theo dõi nơi đặt máy và người dùng cuối. Mô hình này bắt đầu từ nền tảng Vera Rubin (TheElec, 08:46 ICT 15/12/2026). Nguồn không nêu phản ứng giá.",
+    "url": "https://www.thelec.net/news/articleView.html?idxno=16407"
    },
    {
-    "tag": "Gọi vốn AI",
+    "tag": "Hạ tầng AI",
     "when": "15/12",
-    "headline": "Perplexity gọi vốn ở mức định giá 35 tỷ USD, có Nvidia tham gia",
-    "summary": "Perplexity gọi vốn ở mức định giá 35 tỷ USD, có sự tham gia của Nvidia. Doanh thu của công ty tăng 4,5 lần, còn mức đốt tiền giảm 47% (TechCrunch, 03:41 ICT 15/12/2026). Nguồn không nêu phản ứng giá.",
-    "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+    "headline": "Oracle có dòng tiền tự do âm 24,4 tỷ USD trong quý vì chi tiêu vốn lên 30,8 tỷ USD",
+    "summary": "Dòng tiền tự do của Oracle âm 24,4 tỷ USD trong quý vì chi tiêu vốn (capex) lên 30,8 tỷ USD, dù doanh thu quý tăng 38% lên 22,1 tỷ USD (Axios, 15/12/2026). Cổ phiếu Oracle tăng 9,9% nhờ 42 tỷ USD hợp đồng mới với Google và Meta, nhưng không kéo được cả nhóm AI, và S&P 500 vẫn giảm 1,3% (Reuters qua Business Times, 04:38 ICT 16/12/2026).",
+    "url": "https://www.axios.com/2026/12/15/oracle-ai-cash-cloud"
    },
    {
-    "tag": "Trung tâm dữ liệu",
-    "when": "14/12",
-    "headline": "AWS ký biên bản ghi nhớ với Singapore về đề xuất phân bổ 100 MW công suất trung tâm dữ liệu mới",
-    "summary": "AWS đã ký biên bản ghi nhớ với Cục Phát triển Kinh tế Singapore về đề xuất phân bổ 100 MW công suất trung tâm dữ liệu mới (CNA, 16:08 ICT 14/12/2026). Nguồn không nêu phản ứng giá.",
-    "url": "https://www.channelnewsasia.com/singapore/aws-expand-data-centre-capacity-ai-adoption-mou-6714666"
+    "tag": "Chính sách AI",
+    "when": "16/12",
+    "headline": "Ông Trump nói rào chắn cho AI có thể là chủ đề quan trọng nhất khi gặp ông Tập",
+    "summary": "Ông Trump nói việc thiết lập rào chắn cho AI có thể là chủ đề quan trọng nhất khi ông gặp Chủ tịch Tập Cận Bình (Reuters qua Devdiscourse, 05:22 ICT 16/12/2026). Theo AP, ông vẫn bác ý tưởng một khung điều tiết AI toàn cầu rộng (AP, 15/12/2026). Nguồn không nêu phản ứng giá.",
+    "url": "https://www.devdiscourse.com/article/international/4021686-trump-says-he-may-set-up-ai-guardrails-with-chinas-xi"
    },
    {
     "tag": "Kiểm soát xuất khẩu",
-    "when": "14/12",
-    "headline": "Thượng nghị sĩ hai đảng yêu cầu thu hồi giấy phép bán chip Nvidia sang Trung Quốc và Đông Nam Á",
-    "summary": "Các thượng nghị sĩ thuộc cả hai đảng yêu cầu thu hồi giấy phép bán chip Nvidia sang Trung Quốc và Đông Nam Á, trước phiên điều trần của Bộ trưởng Thương mại Lutnick vào thứ Năm (Washington Post, 22:58 ICT 14/12/2026). Cổ phiếu Nvidia và chỉ số chip cùng giảm 3,1% trong phiên 14/12 (Reuters qua Investing.com).",
-    "url": "https://www.washingtonpost.com/technology/2026/12/14/senators-will-demand-lutnick-launch-crackdown-nvidia-chip-exports/"
+    "when": "15/12",
+    "headline": "Nvidia ngừng giao một số chip AI hợp chuẩn sang Trung Quốc, gồm L20, RTX Pro 5000 và RTX Pro 6000D",
+    "summary": "Theo hai nguồn tin của Reuters, Nvidia đã ngừng giao một số chip AI đáp ứng quy định xuất khẩu của Mỹ sang Trung Quốc, gồm L20, RTX Pro 5000 và RTX Pro 6000D (Reuters qua CNBC, 12:26 ICT 15/12/2026). Cổ phiếu Nvidia đã thấp hơn 50,2% so với mức đóng cửa kỷ lục đầu tháng 10, theo Reuters.",
+    "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html"
    }
   ]
  },
