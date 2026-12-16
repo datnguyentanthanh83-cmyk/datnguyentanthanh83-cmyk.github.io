@@ -3,17 +3,17 @@ window.MACRO_DATA = {
  "meta": {
   "title": "Macro Markets Dashboard",
   "subtitle": "Theo dõi hàng ngày · Lãi suất · Tỷ giá · Tài sản rủi ro · Châu Á",
-  "dateLabel": "T3 sáng · 15/12/2026",
-  "asOf": "Bản sáng · số liệu tính đến ~07:22 15/12/2026 (GMT+7) · chứng khoán Mỹ đóng cửa 14/12, hợp đồng tương lai Mỹ ~07:22 · lợi suất, USD, vàng, dầu, ngoại hối và Bitcoin ~07:22 · Nikkei, Kospi đầu phiên 15/12 · Việt Nam đóng cửa 14/12 · tỷ giá trung tâm 14/12, Vietcombank 23:00 14/12, SJC 14/12 · OMO 14/12, LNH 11/12",
-  "status": "Bản tin vĩ mô sáng · 15/12/2026"
+  "dateLabel": "T4 sáng · 16/12/2026",
+  "asOf": "Bản sáng · số liệu tính đến ~07:24 16/12/2026 (GMT+7) · chứng khoán Mỹ đóng cửa 15/12, hợp đồng tương lai Mỹ ~07:24 · lợi suất, USD, vàng, dầu, ngoại hối và Bitcoin ~07:24 · Nikkei, Kospi đầu phiên 16/12 · Việt Nam đóng cửa 15/12 · tỷ giá trung tâm 15/12, Vietcombank 23:00 15/12, SJC 15/12 · OMO 15/12, LNH 14/12",
+  "status": "Bản tin vĩ mô sáng · 16/12/2026"
  },
  "cards": [
   {
    "icon": "📈",
    "title": "US Rates & Fed",
    "subtitle": "So với kỳ gần nhất (FOMC)",
-   "tag": "Fed ở 4,00–4,25% sau lần tăng 09/12; CME định giá gần 83% khả năng tăng tiếp 25bp vào tháng 1, PPI tháng 11 công bố 20:30 tối nay",
-   "tagClass": "amber",
+   "tag": "Fed ở 4,00–4,25%; CME nâng xác suất tăng 25bp tháng 1 lên khoảng 85% sau PPI lõi nóng, còn ông Williams nói Fed cần tăng tiếp trong năm 2027",
+   "tagClass": "red",
    "level": "4.00–4.25%",
    "levelSmall": "Fed funds · sau FOMC 09/12",
    "cols": [
@@ -44,16 +44,16 @@ window.MACRO_DATA = {
      "weekClass": "flat"
     },
     {
-     "name": "CME: tăng 25bp T1 (14/12 · tối 11/12)",
-     "day": "~83%",
+     "name": "CME: tăng 25bp T1 (15/12 · 14/12)",
+     "day": "~85%",
      "dayClass": "up",
-     "week": "71.2%",
+     "week": "82.7%",
      "weekClass": "flat"
     },
     {
      "name": "CME: tổng tăng ≥50bp đến T3 (14/12)",
      "day": "53.2%",
-     "dayClass": "up",
+     "dayClass": "flat",
      "week": "—",
      "weekClass": "flat"
     },
@@ -73,16 +73,16 @@ window.MACRO_DATA = {
     }
    ],
    "note": "",
-   "news": "Fed giữ mặt bằng 4,00–4,25% sau lần tăng 25 điểm cơ bản hôm 09/12, và theo CNBC dẫn CME FedWatch, thị trường thấy gần 83% khả năng tăng thêm 25 điểm cơ bản tại cuộc họp 26–27/01. FXStreet dẫn Societe Generale cho biết 17/18 thành viên dự báo lãi suất từ 4,625% trở lên trong năm 2027 và 8/18 người dự báo 4,875%, tức thêm ba lần tăng, đồng thời Fed nâng ước tính lãi suất cân bằng dài hạn lên 3,4%. Tâm điểm tiếp theo là PPI tháng 11 lúc 20:30 tối nay (giờ Việt Nam): các nhà kinh tế do Dow Jones khảo sát dự báo PPI giảm 0,1% so với tháng trước và tăng 6% so với cùng kỳ, sau mức +0,3% và 6,5% của tháng 10."
+   "news": "Fed giữ mặt bằng 4,00–4,25% sau lần tăng 25 điểm cơ bản hôm 09/12, và theo CME FedWatch được ActionForex dẫn trong ngày 15/12, xác suất tăng thêm 25 điểm cơ bản tại cuộc họp 26–27/01 đã lên khoảng 85% từ mức 82,7% đầu phiên, còn hợp đồng hoán đổi hàm ý khoảng 21 điểm cơ bản thắt chặt. Chủ tịch Fed New York John Williams, người thường được xếp vào nhóm ôn hòa, phát đi thông điệp diều hâu khi cho rằng làn sóng đầu tư AI đã trở thành “động lực dai dẳng của lạm phát”, Fed sẽ cần tăng lãi suất thêm trong năm tới và lạm phát khó về mục tiêu 2% trước năm 2029 (CoinDesk). Phó Chủ tịch phụ trách giám sát Michelle Bowman điều trần trước Thượng viện chủ yếu về khung giám sát ngân hàng, không đưa ra tín hiệu mới về lãi suất (Federal Reserve). Như vậy, câu hỏi với thị trường không còn là Fed có tăng trong tháng 1 hay không, mà là chu kỳ tăng sẽ kéo dài đến đâu trong năm 2027."
   },
   {
    "icon": "📊",
    "title": "US Bond Yields",
-   "subtitle": "2Y · 10Y · ~07:22 15/12 so với đóng cửa 11/12 · Δ tuần so với đóng cửa 07/12",
-   "tag": "Lợi suất 10 năm 4,853% (−3bp), 2 năm 4,727% (−3bp) khi dòng tiền tìm đến trái phiếu trong phiên cổ phiếu giảm; so với 07/12, 10 năm thấp hơn 13bp",
+   "subtitle": "2Y · 10Y · ~07:24 16/12 so với bản sáng 15/12 · Δ tuần so với sáng 09/12",
+   "tag": "Lợi suất 10 năm 4,819% (−3bp), 2 năm 4,666% (−6bp) khi dòng tiền trú ẩn vào trái phiếu giữa đợt bán tháo cổ phiếu; 2s10s ở 15bp",
    "tagClass": "amber",
-   "level": "4.85%",
-   "levelSmall": "10Y · ~07:22 15/12",
+   "level": "4.82%",
+   "levelSmall": "10Y · ~07:24 16/12",
    "cols": [
     "Chỉ số",
     "Δ ngày",
@@ -91,9 +91,9 @@ window.MACRO_DATA = {
    "rows": [
     {
      "name": "2Y UST",
-     "day": "−3bp",
+     "day": "−6bp",
      "dayClass": "down",
-     "week": "−6bp",
+     "week": "−16bp",
      "weekClass": "down",
      "live": "ust2y"
     },
@@ -101,29 +101,29 @@ window.MACRO_DATA = {
      "name": "10Y UST",
      "day": "−3bp",
      "dayClass": "down",
-     "week": "−13bp",
+     "week": "−20bp",
      "weekClass": "down",
      "live": "ust10y"
     },
     {
-     "name": "2s10s (13bp)",
-     "day": "0bp",
-     "dayClass": "flat",
-     "week": "−7bp",
+     "name": "2s10s (15bp)",
+     "day": "+2bp",
+     "dayClass": "up",
+     "week": "−4bp",
      "weekClass": "down",
      "live": "ust2s10s"
     }
    ],
    "note": "",
-   "news": "CNBC cho biết lợi suất trái phiếu Kho bạc Mỹ giảm trong phiên 14/12 khi nhà đầu tư tìm đến tài sản an toàn giữa đợt bán tháo cổ phiếu mới: lợi suất 10 năm đóng cửa quanh 4,859%, 2 năm quanh 4,72% và 30 năm quanh 5,23%. Đến khoảng 07:22 giờ Việt Nam, 10 năm ở 4,853% (−3bp so với 4,883% ngày 11/12), 2 năm 4,727% (−3bp) và 30 năm 5,235%, đường cong 2s10s ở 13bp. Việc lợi suất dài hạn giảm dù kỳ vọng Fed tăng lãi suất vẫn trên 80% cho thấy thị trường bắt đầu định giá rủi ro tăng trưởng, và PPI tối nay sẽ quyết định xu hướng này có tiếp diễn hay không."
+   "news": "Đến khoảng 07:24 giờ Việt Nam, CNBC ghi lợi suất trái phiếu Kho bạc Mỹ 10 năm ở 4,819%, 2 năm 4,666% và 30 năm 5,222%, lần lượt −3bp và −6bp so với bản sáng 15/12. Reuters cho biết nhu cầu trú ẩn vào trái phiếu tăng khi S&P 500 và Dow có mức đóng cửa thấp nhất kể từ tháng 4 và giá dầu về đáy bốn tháng, khiến đường cong lợi suất dốc nhẹ trở lại với chênh lệch 2s10s quanh 15 điểm cơ bản. So với sáng 09/12, lợi suất 10 năm thấp hơn 20bp và 2 năm thấp hơn 16bp, cho thấy thị trường trái phiếu đang đặt nặng rủi ro tăng trưởng hơn là phát biểu diều hâu của Fed."
   },
   {
    "icon": "💵",
    "title": "DXY",
-   "subtitle": "US Dollar Index · đóng cửa 14/12 so với 11/12 · % tuần so với 07/12",
-   "tag": "DXY tăng +0.39% lên 105,92, cao nhất kể từ tháng 3/2025 theo FXStreet, nhờ kỳ vọng Fed diều hâu và tâm lý né rủi ro",
-   "tagClass": "red",
-   "level": "105.92",
+   "subtitle": "US Dollar Index · ~07:24 16/12 so với bản sáng 15/12 · % tuần so với sáng 09/12",
+   "tag": "DXY −0.19% về 105,72 sau khi chạm vùng 106 trong phiên 15/12; USD vẫn được neo bởi kỳ vọng Fed tăng lãi suất tháng 1",
+   "tagClass": "amber",
+   "level": "105.72",
    "cols": [
     "Chỉ số",
     "% ngày",
@@ -132,21 +132,21 @@ window.MACRO_DATA = {
    "rows": [
     {
      "name": "DXY",
-     "day": "+0.39%",
-     "dayClass": "up",
-     "week": "+1.22%",
+     "day": "−0.19%",
+     "dayClass": "down",
+     "week": "+0.93%",
      "weekClass": "up",
      "live": "dxy"
     }
    ],
    "note": "",
-   "news": "Chỉ số USD đóng cửa phiên 14/12 ở 105,919 (+0,39% so với 105,506 ngày 11/12 và +1,22% so với 07/12). FXStreet viết DXY đã lên mức cao nhất kể từ tháng 3/2025, được hỗ trợ bởi lộ trình chính sách diều hâu của Fed, lạm phát dai dẳng và tâm lý né rủi ro, đồng thời USD vẫn tăng dù giá dầu và lợi suất trái phiếu Mỹ giảm. BBH cho rằng “xu hướng tăng theo chu kỳ của USD vẫn còn nguyên”, nhưng FXStreet lưu ý mức độ kỳ vọng đã được phản ánh vào giá sẽ ngày càng quan trọng khi DXY tiến sát các vùng kháng cự lớn.",
-   "levelSmall": "đóng cửa 14/12"
+   "news": "CNBC ghi chỉ số USD đóng cửa 15/12 ở 105,721 (−0,19% so với bản sáng 15/12 và +0,93% so với sáng 09/12), sau khi có lúc dao động quanh 106,0 trong phiên khi PPI lõi vượt dự báo (ActionForex). Reuters mô tả USD “nhích giảm” vào cuối phiên vì lợi suất Mỹ hạ, trong khi USD/JPY chững lại ở vùng kháng cự 162; EUR/USD ở 1.0759 và GBP/USD ở 1.2835. Phản ứng hạn chế của USD trước số liệu PPI cho thấy khả năng tăng lãi suất tháng 1 đã gần như được phản ánh vào giá, nên rủi ro tiếp theo nằm ở kỳ vọng cho các cuộc họp sau đó.",
+   "levelSmall": "~07:24 16/12"
   },
   {
    "icon": "🔥",
    "title": "Inflation",
-   "subtitle": "Actual · Cons · Prev · CPI tháng 11 (công bố 10/12) · PCE tháng 10",
+   "subtitle": "Actual · Cons · Prev · CPI tháng 11 (10/12) · PCE tháng 10 · PPI tháng 11 (15/12)",
    "tag": "CPI tháng 11: −0,1% so với tháng trước, 3,7% so với cùng kỳ; lõi +0,2% (2,9%) – đúng dự báo nhưng lạm phát dịch vụ cốt lõi vẫn nóng",
    "tagClass": "amber",
    "level": "3.7%",
@@ -229,16 +229,52 @@ window.MACRO_DATA = {
      "weekClass": "flat",
      "cons": "+3.2%",
      "consClass": "flat"
+    },
+    {
+     "name": "PPI MoM (T11)",
+     "day": "−0.1%",
+     "dayClass": "flat",
+     "week": "+0.1%",
+     "weekClass": "flat",
+     "cons": "−0.1%",
+     "consClass": "flat"
+    },
+    {
+     "name": "PPI YoY (T11)",
+     "day": "+5.7%",
+     "dayClass": "down",
+     "week": "+6.3%",
+     "weekClass": "flat",
+     "cons": "+6.0%",
+     "consClass": "flat"
+    },
+    {
+     "name": "PPI lõi MoM (T11)",
+     "day": "+0.4%",
+     "dayClass": "up",
+     "week": "—",
+     "weekClass": "flat",
+     "cons": "+0.2%",
+     "consClass": "flat"
+    },
+    {
+     "name": "PPI lõi YoY (T11)",
+     "day": "+4.9%",
+     "dayClass": "up",
+     "week": "+4.7%",
+     "weekClass": "flat",
+     "cons": "—",
+     "consClass": "flat"
     }
    ],
    "note": "",
-   "news": "CPI tháng 11 công bố tối 10/12 giảm 0,1% so với tháng trước và tăng 3,7% so với cùng kỳ, trong khi CPI lõi tăng 0,2% và 2,9%, đều đúng dự báo (CNBC, BLS); điểm đáng lo là CPI lõi so với cùng kỳ đã cao hơn mức 2,6% của tháng 10. Trong ngày 14/12 không có số liệu lạm phát mới của Mỹ. PPI tháng 11 sẽ công bố lúc 8:30 sáng 15/12 giờ New York (20:30 giờ Việt Nam) và được Investing.com xem là phép thử tiếp theo cho xu hướng lạm phát “dai dẳng”; trong tuần, doanh số bán lẻ cũng sẽ giúp đánh giá sức chi tiêu mùa lễ (Thanh Niên)."
+   "news": "PPI tháng 11 công bố tối 15/12 giảm 0,1% so với tháng trước, đúng dự báo, và tăng 5,7% so với cùng kỳ, thấp hơn mức 6% mà giới phân tích kỳ vọng; tuy nhiên PPI lõi loại trừ thực phẩm và năng lượng tăng 0,4%, gấp đôi dự báo 0,2% (CNBC, BLS). Hơn 80% mức giảm đến từ chỉ số xăng giảm 15,6%, trong khi giá dịch vụ tăng 0,5% và nhóm bảng mạch, mô-đun điện tử tăng vọt 31,2%, phản ánh áp lực chi phí từ làn sóng xây dựng hạ tầng AI. PPI lõi so với cùng kỳ tăng tốc lên 4,9% từ 4,7% (ActionForex), củng cố lập luận rằng lạm phát nền vẫn dai dẳng dù giá năng lượng giảm; CPI tháng 11 trước đó tăng 3,7% so với cùng kỳ với CPI lõi 2,9%."
   },
   {
    "icon": "🏦",
    "title": "Equities & Risk",
-   "subtitle": "Mỹ đóng cửa 14/12 · % tuần so với đóng cửa 07/12 (VIX: so với 07/12) · hợp đồng tương lai ~07:22 15/12",
-   "tag": "Phố Wall đảo chiều giảm: S&P 500 −1.15% về 6.984,58, Nasdaq −1.18%, SOX −3.07%; Oracle vượt kỳ vọng giúp hợp đồng tương lai hồi (S&P +0.36%, Nasdaq 100 +0.39%)",
+   "subtitle": "Mỹ đóng cửa 15/12 · % tuần so với đóng cửa 08/12 (VIX: so với 08/12) · hợp đồng tương lai ~07:24 16/12",
+   "tag": "S&P 500 −1.30% về 6.893,46, đóng cửa thấp nhất kể từ tháng 4; Dow −1.62% và chuyển sang giảm từ đầu năm; VIX 25,40",
    "tagClass": "red",
    "level": "6,984.58",
    "levelSmall": "S&P 500 · đóng 14/12",
@@ -250,62 +286,62 @@ window.MACRO_DATA = {
    "rows": [
     {
      "name": "S&P 500",
-     "day": "−1.15%",
+     "day": "−1.30%",
      "dayClass": "down",
-     "week": "−3.29%",
+     "week": "−5.01%",
      "weekClass": "down",
      "live": "spx"
     },
     {
      "name": "Nasdaq",
-     "day": "−1.18%",
+     "day": "−0.87%",
      "dayClass": "down",
-     "week": "−2.17%",
+     "week": "−3.83%",
      "weekClass": "down",
      "live": "ndx"
     },
     {
      "name": "Dow",
-     "day": "−1.01%",
+     "day": "−1.62%",
      "dayClass": "down",
-     "week": "−3.81%",
+     "week": "−5.96%",
      "weekClass": "down",
      "live": "dji"
     },
     {
      "name": "Russell 2000",
-     "day": "−0.97%",
+     "day": "−1.34%",
      "dayClass": "down",
-     "week": "−3.84%",
+     "week": "−4.82%",
      "weekClass": "down",
      "live": "rut"
     },
     {
      "name": "SOX",
-     "day": "−3.07%",
+     "day": "−0.52%",
      "dayClass": "down",
      "week": "—",
      "weekClass": "flat"
     },
     {
-     "name": "VIX (đóng 14/12)",
-     "day": "+5.85%",
+     "name": "VIX (đóng 15/12)",
+     "day": "+3.21%",
      "dayClass": "down",
-     "week": "+5.80%",
+     "week": "+14.47%",
      "weekClass": "down"
     }
    ],
    "note": "",
-   "news": "Theo MarketWatch, phiên 14/12 Dow giảm 494,33 điểm (−1,01%) xuống 48.499,55, S&P 500 giảm 81,59 điểm (−1,15%) xuống 6.984,58 và Nasdaq giảm 279,21 điểm (−1,18%) xuống 23.308,75, sau khi đà tăng đầu phiên nhanh chóng tan biến. Cổ phiếu công nghệ và ngân hàng dẫn đầu chiều giảm: một quỹ ETF ngân hàng giảm 11 phiên liên tiếp, chuỗi dài nhất từng ghi nhận; Microsoft giảm 2,7% và Meta giảm 4% sau sự cố gián đoạn dịch vụ, còn SOX giảm 3,07% và Nvidia giảm 3,07%. VIX đóng cửa 24,61 (+5,85%). Sau giờ đóng cửa, Oracle công bố quý 2 tài khóa 2027 với EPS điều chỉnh 2,04 USD (dự báo 1,89 USD) và doanh thu 22,09 tỷ USD (+38%), trong đó hạ tầng đám mây tăng 146%, nghĩa vụ hợp đồng còn lại lên 638 tỷ USD và kế hoạch chi đầu tư 90–95 tỷ USD được giữ nguyên, nhưng dòng tiền tự do âm 24,4 tỷ USD (Investing.com); cổ phiếu tăng mạnh ngoài giờ. Đến khoảng 07:22 giờ Việt Nam, hợp đồng tương lai S&P 500 +0,36%, Nasdaq 100 +0,39% và Dow +0,25%. Hôm nay còn có sự kiện hết hạn khóa bán cổ phiếu sau IPO của Anthropic, mở đường cho tối đa 229 triệu cổ phiếu được bán ra."
+   "news": "Phiên 15/12, Dow giảm 1,62% xuống 47.713,51 điểm, S&P 500 giảm 1,30% xuống 6.893,46 điểm và Nasdaq giảm 0,87%; Reuters cho biết S&P 500 và Dow cùng có mức đóng cửa thấp nhất kể từ tháng 4, cả 11 nhóm ngành đều giảm với năng lượng −2,4% và công nghiệp −1,8%. Oracle tăng +9,86% nhờ kết quả kinh doanh vượt kỳ vọng nhưng không đủ kéo thị trường, trong khi Nvidia giảm 3,56% sau tin độc quyền của Reuters rằng hãng tạm dừng giao một số dòng chip AI sang Trung Quốc, đưa cổ phiếu xuống thấp hơn khoảng 50% so với đỉnh. CoinDesk lưu ý Dow đã chuyển sang giảm kể từ đầu năm và S&P 500 đã mất khoảng 5% trong tháng 12, cho thấy áp lực bán lan từ nhóm AI sang phần còn lại của nền kinh tế. Đến khoảng 07:24 giờ Việt Nam, hợp đồng tương lai S&P 500 −0,35%, Nasdaq 100 −0,56% và Dow −0,32%, còn VIX đóng cửa ở 25,40."
   },
   {
    "icon": "🛢️",
    "title": "Oil & Commodities",
-   "subtitle": "Dầu, vàng ~07:22 15/12 so với chốt/đóng cửa 11/12 · % tuần so với 07/12",
-   "tag": "Brent chốt 14/12 ở 84,78 USD, gần như đi ngang khi rủi ro vùng Vịnh (thủy lôi Hormuz, Houthi) cân bằng lo ngại dư cung; vàng −1.52% về 3.673 USD do USD mạnh",
+   "subtitle": "Dầu, vàng ~07:24 16/12 · Brent chốt 15/12 so với 14/12 · % tuần so với sáng 09/12",
+   "tag": "Brent −1.90% về 83,17 USD, đóng cửa thấp nhất kể từ đầu tháng 8 vì lo dư cung dù Saudi Arabia cắt sản lượng; vàng 3.687 USD",
    "tagClass": "amber",
-   "level": "$84.78",
-   "levelSmall": "Brent HĐ T2 · chốt 14/12",
+   "level": "$83.17",
+   "levelSmall": "Brent HĐ T2 · chốt 15/12",
    "cols": [
     "Tài sản",
     "% ngày",
@@ -314,39 +350,39 @@ window.MACRO_DATA = {
    "rows": [
     {
      "name": "WTI (HĐ T1)",
-     "day": "+0.04%",
-     "dayClass": "up",
-     "week": "−5.34%",
+     "day": "−1.72%",
+     "dayClass": "down",
+     "week": "−7.77%",
      "weekClass": "down",
      "live": "wti"
     },
     {
      "name": "Brent (HĐ T2)",
-     "day": "+0.01%",
-     "dayClass": "up",
-     "week": "−5.68%",
+     "day": "−1.90%",
+     "dayClass": "down",
+     "week": "−8.35%",
      "weekClass": "down",
      "live": "brent"
     },
     {
      "name": "Vàng giao ngay",
-     "day": "−1.52%",
-     "dayClass": "down",
-     "week": "−2.83%",
+     "day": "+0.38%",
+     "dayClass": "up",
+     "week": "−2.10%",
      "weekClass": "down",
      "live": "gold"
     }
    ],
    "note": "",
-   "news": "Morningstar (Dow Jones) ghi Brent hợp đồng tháng gần nhất chốt phiên 14/12 ở 84,78 USD/thùng (+0,01%), còn MarketWatch mô tả giá dầu gần như không đổi khi rủi ro vùng Vịnh làm dịu nỗi lo dư cung; đến khoảng 07:22 giờ Việt Nam, WTI ở 77,23 USD. So với 07/12, Brent vẫn thấp hơn 5,68% và WTI thấp hơn 5,34%, cho thấy thị trường vẫn ưu tiên câu chuyện cung dồi dào hơn là các vụ tàu chở dầu trúng thủy lôi quanh Hormuz. Vàng giao ngay ở 3.672,96 USD/oz (−1,52% so với 11/12), chịu sức ép từ USD lên đỉnh 21 tháng và kỳ vọng Fed tiếp tục tăng lãi suất."
+   "news": "Brent hợp đồng tháng 2 giảm 1,9% và chốt ở 83,17 USD/thùng, WTI giảm 1,9% về 76,08 USD, đều là mức đóng cửa thấp nhất kể từ đầu tháng 8; đến khoảng 07:24 giờ Việt Nam, WTI giao dịch quanh 75,90 USD (CNBC, Reuters). Theo báo cáo OPEC, Saudi Arabia cắt hơn 10% sản lượng trong tháng 11 vì các vụ tấn công tàu chở dầu quanh eo Hormuz kéo dài sang tháng thứ hai, và Bộ trưởng Năng lượng Saudi cho biết OPEC+ sẽ không đặt hạn ngạch cho đến khi vấn đề an ninh được giải quyết; dù vậy, kỳ vọng tồn kho tăng trong năm 2027 vẫn lấn át (CNBC). So với sáng 09/12, Brent thấp hơn 8,35% và WTI thấp hơn 7,77%. Vàng giao ngay ở khoảng 3.686,75 USD/oz (+0,38% so với bản sáng 15/12) nhờ nhu cầu trú ẩn và lợi suất Mỹ giảm, dù kỳ vọng Fed tăng lãi suất vẫn giới hạn đà tăng."
   },
   {
    "icon": "🇻🇳",
    "title": "Asia / Việt Nam / EM",
-   "subtitle": "VN-Index · NHNN · USD/VND · đóng cửa 14/12 · % tuần so với 07/12",
-   "tag": "Việt Nam và Mỹ ký thỏa thuận thương mại tại G20 (rạng sáng 15/12 giờ Việt Nam) nhưng mức thuế Mỹ áp lên hàng Việt Nam chưa được chốt; VN-Index đóng 14/12 ở 1.662,02, NHNN bơm ròng 9.291 tỷ đồng, LNH qua đêm lên 5,11%",
+   "subtitle": "VN-Index · NHNN · USD/VND · đóng cửa 15/12 · % tuần so với 08/12",
+   "tag": "VN-Index −0,17% về 1.659,18 điểm, khối ngoại mua ròng khoảng 128 tỷ đồng trên HOSE; NHNN hút ròng nhẹ 277 tỷ đồng, LNH qua đêm 5,29% và kỳ hạn 1 tháng 8,10%",
    "tagClass": "amber",
-   "level": "1,662.02",
+   "level": "1,659.18",
    "cols": [
     "Chỉ số",
     "% ngày",
@@ -354,45 +390,45 @@ window.MACRO_DATA = {
    ],
    "rows": [
     {
-     "name": "VN-Index (đóng 14/12)",
-     "day": "+0.12%",
-     "dayClass": "up",
-     "week": "+0.25%",
+     "name": "VN-Index (đóng 15/12)",
+     "day": "−0.17%",
+     "dayClass": "down",
+     "week": "+0.99%",
      "weekClass": "up",
      "live": "vnindex"
     },
     {
-     "name": "USD/VND VCB giữa (14/12 23:00)",
-     "day": "25.990",
-     "week": "SBV 25.704 (+15)",
+     "name": "USD/VND VCB giữa (15/12 23:00)",
+     "day": "26.050",
+     "week": "SBV 25.701 (−3)",
      "live": "usdvnd"
     },
     {
-     "name": "OMO ròng 14/12 · dư cầm cố",
-     "day": "+9.291 tỷ",
-     "dayClass": "up",
-     "week": "176.314 tỷ",
-     "weekClass": "up"
+     "name": "OMO ròng 15/12 · dư cầm cố",
+     "day": "−277 tỷ",
+     "dayClass": "down",
+     "week": "176.037 tỷ",
+     "weekClass": "flat"
     },
     {
-     "name": "LNH qua đêm · 1 tháng (11/12)",
-     "day": "5.11%",
+     "name": "LNH qua đêm · 1 tháng (14/12)",
+     "day": "5.29%",
      "dayClass": "up",
-     "week": "7.76%",
+     "week": "8.10%",
      "weekClass": "up"
     }
    ],
    "note": "",
-   "news": "Theo Reuters, ông Trump và Chủ tịch nước Tô Lâm đã ký thỏa thuận thương mại tại hội nghị G20 ở Doral, Florida, theo đó Việt Nam xóa thuế đối với hàng Mỹ, cam kết mua 2,6 tỷ USD nông sản và mua, thuê hàng chục máy bay Boeing; Nhà Trắng cho biết các hợp đồng đã ký trị giá 19,2 tỷ USD, gồm 20 máy bay Boeing 777-9, cùng hợp tác về lò phản ứng hạt nhân mô-đun nhỏ. Tuy vậy, mức thuế cuối cùng Mỹ áp lên hàng Việt Nam chưa được công bố và sẽ phụ thuộc vào cuộc điều tra về dư thừa công suất, dự kiến chỉ chốt vào đầu năm 2027; trước đó Washington từng nói mức trần là 20% nếu có thỏa thuận và 35% nếu đàm phán thất bại. Trong nước, VN-Index đóng cửa 14/12 ở 1.662,02 điểm (+0,12%), NHNN bơm ròng 9.290,88 tỷ đồng qua OMO với lãi suất 4,5%, dư cầm cố 176.313,57 tỷ đồng, còn lãi suất liên ngân hàng phiên 11/12 tăng ở mọi kỳ hạn ngắn: qua đêm 5,11%, 1 tuần 5,12%, 2 tuần 5,37% và 1 tháng 7,76%.",
-   "levelSmall": "VN-Index · đóng 14/12"
+   "news": "VN-Index đóng cửa 15/12 ở 1.659,18 điểm, giảm 2,84 điểm (−0,17%) sau khi có lúc lùi về 1.652 điểm trong phiên sáng; VIC lấy đi 6,32 điểm, còn BID và VPB đóng góp tích cực nhất, trong khi VN30 tăng 0,21% lên 1.769,14 điểm (VietnamPlus, Người Đưa Tin). Giá trị khớp lệnh trên HOSE chỉ khoảng 7.550 tỷ đồng, thấp hơn khoảng 19% so với bình quân 20 phiên, dù tổng giá trị giao dịch đạt 16.302 tỷ đồng nhờ các giao dịch thỏa thuận lớn; khối ngoại mua ròng 128,58 tỷ đồng trên HOSE, chấm dứt ba phiên bán ròng, tập trung vào FPT (135,57 tỷ đồng) và HPG (TBTCVN). Trên thị trường tiền tệ, NHNN bơm 4.701,38 tỷ đồng qua OMO (3.806,19 tỷ kỳ hạn 7 ngày và 895,19 tỷ kỳ hạn 91 ngày, lãi suất 4,5%) nhưng có 4.978,01 tỷ đồng đáo hạn, nên hút ròng 276,63 tỷ đồng và dư cầm cố còn 176.036,94 tỷ đồng (Dữ Liệu Kinh Tế). Lãi suất liên ngân hàng phiên 14/12 tiếp tục tăng: qua đêm 5,29%, 1 tuần 5,29%, 2 tuần 5,57% và 1 tháng 8,10% (NHNN); tỷ giá trung tâm giảm 3 đồng về 25.701 đồng/USD, Vietcombank niêm yết 25.860–26.240 đồng, còn vàng SJC đứng ở 131,5–135,5 triệu đồng/lượng.",
+   "levelSmall": "VN-Index · đóng 15/12"
   },
   {
    "icon": "🌏",
    "title": "Asia Markets",
-   "subtitle": "Nikkei, Kospi đầu phiên 15/12 · Hang Seng, Shanghai đóng cửa 14/12 · % tuần so với đóng cửa 07/12",
-   "tag": "Châu Á mở cửa đi xuống theo Phố Wall: Nikkei −0.51%, Kospi −0.51% lúc mở cửa; Trung Quốc công bố số liệu tháng 11 lúc 09:00 giờ Việt Nam",
+   "subtitle": "Nikkei, Kospi đầu phiên 16/12 · Hang Seng, Shanghai đóng cửa 15/12 · % tuần so với 08/12",
+   "tag": "Châu Á mở cửa giảm mạnh theo Phố Wall: Kospi −2.53%, Nikkei −1.83% vì lo ngại AI và lạm phát Mỹ",
    "tagClass": "red",
-   "level": "Nikkei 58.385",
+   "level": "Nikkei 57.135",
    "cols": [
     "Chỉ số",
     "% ngày",
@@ -401,44 +437,44 @@ window.MACRO_DATA = {
    "rows": [
     {
      "name": "Nikkei 225 (đầu phiên)",
-     "day": "−0.51%",
+     "day": "−1.83%",
      "dayClass": "down",
-     "week": "−2.08%",
+     "week": "−4.79%",
      "weekClass": "down"
     },
     {
      "name": "Kospi (mở cửa)",
-     "day": "−0.51%",
+     "day": "−2.53%",
      "dayClass": "down",
-     "week": "−2.27%",
+     "week": "−8.35%",
      "weekClass": "down"
     },
     {
-     "name": "Hang Seng (14/12)",
-     "day": "+0.47%",
-     "dayClass": "up",
-     "week": "−0.09%",
+     "name": "Hang Seng (15/12)",
+     "day": "−0.92%",
+     "dayClass": "down",
+     "week": "−1.89%",
      "weekClass": "down"
     },
     {
-     "name": "Shanghai Composite (14/12)",
-     "day": "+0.10%",
-     "dayClass": "up",
-     "week": "+0.89%",
-     "weekClass": "up"
+     "name": "Shanghai Composite (15/12)",
+     "day": "−0.14%",
+     "dayClass": "down",
+     "week": "−0.33%",
+     "weekClass": "down"
     }
    ],
    "note": "",
-   "news": "Yonhap cho biết Kospi mở cửa giảm 26,12 điểm (−0,51%) xuống 5.105,12 điểm theo đà giảm của Phố Wall, giữa lo ngại về giao dịch AI và các bước đi tiếp theo của Fed, dù kết quả tốt của Oracle có thể hỗ trợ nhóm công nghệ. Nikkei 225 mở cửa ở 58.385,30 điểm (−0,51%), trong khi lợi suất trái phiếu Nhật 10 năm ở khoảng 2,52% trước cuộc họp BOJ ngày 17–18/12. Hang Seng và Shanghai Composite chưa mở cửa; phiên 14/12 hai chỉ số lần lượt tăng 0,47% và 0,10%.",
-   "levelSmall": "đầu phiên 15/12"
+   "news": "Yonhap cho biết Kospi mở cửa phiên 16/12 giảm 126,73 điểm (−2,53%) xuống 4.883,31 điểm, theo đà giảm của Phố Wall và lo ngại về chi tiêu AI cùng lạm phát Mỹ sau PPI lõi vượt dự báo. Nikkei 225 đầu phiên ở khoảng 57.135,33 điểm (−1,83%), còn lợi suất trái phiếu Nhật 10 năm quanh 2,533% trước cuộc họp BOJ ngày 18/12. Phiên 15/12, Hang Seng giảm 0,92% về 22.126,36 điểm và Shanghai Composite −0,14% về 3.627,564 điểm sau khi số liệu tháng 11 cho thấy nhu cầu nội địa Trung Quốc tiếp tục yếu.",
+   "levelSmall": "đầu phiên 16/12"
   },
   {
    "icon": "🌍",
    "title": "FX — Majors",
-   "subtitle": "~07:22 15/12 · % tuần so với 07/12",
-   "tag": "USD/JPY quanh 161.82, EUR/USD lùi về 1.0739 khi DXY đứng ở đỉnh 21 tháng",
+   "subtitle": "~07:24 16/12 · % tuần so với sáng 09/12",
+   "tag": "USD/JPY 161.77, chững lại dưới kháng cự 162 trước BOJ 18/12; EUR/USD 1.0759 trước ECB 17/12",
    "tagClass": "amber",
-   "level": "USD/JPY 161.82",
+   "level": "USD/JPY 161.77",
    "cols": [
     "Cặp",
     "Mức",
@@ -447,75 +483,75 @@ window.MACRO_DATA = {
    "rows": [
     {
      "name": "EUR/USD",
-     "day": "1.0739",
-     "week": "−1.24%",
+     "day": "1.0759",
+     "week": "−0.92%",
      "weekClass": "down",
      "live": "eurusd"
     },
     {
      "name": "GBP/USD",
-     "day": "1.2841",
-     "week": "−1.19%",
+     "day": "1.2835",
+     "week": "−1.35%",
      "weekClass": "down",
      "live": "gbpusd"
     },
     {
      "name": "USD/JPY",
-     "day": "161.82",
-     "week": "+1.01%",
+     "day": "161.77",
+     "week": "+0.58%",
      "weekClass": "up",
      "live": "usdjpy"
     }
    ],
    "note": "",
-   "news": "Đến khoảng 07:22 giờ Việt Nam, EUR/USD ở 1.0739 (−1,24% so với 07/12), GBP/USD 1.2841 và USD/JPY 161.82 (+1,01% trong cùng giai đoạn). Đồng yên vẫn yếu quanh vùng 161–162 dù BOJ được kỳ vọng tăng lãi suất lên 1,50% vào ngày 18/12, trong khi ECB và BoE cùng được dự báo tăng lãi suất vào 17/12, nên chênh lệch kỳ vọng chính sách trong tuần này sẽ quyết định USD có tiếp tục mạnh hay không.",
-   "levelSmall": "~07:22 15/12"
+   "news": "Đến khoảng 07:24 giờ Việt Nam, USD/JPY ở 161.77, sau khi Reuters ghi nhận cặp tiền này chững lại tại vùng kháng cự 162,00 trong phiên 15/12; thị trường định giá gần như chắc chắn BOJ tăng lãi suất lên 1,5% vào ngày 18/12 và rủi ro can thiệp của Bộ Tài chính Nhật vẫn hiện hữu. EUR/USD ở 1.0759 và GBP/USD ở 1.2835 trước quyết định của ECB và BoE ngày 17/12; so với sáng 09/12, EUR/USD −0,92% và USD/JPY +0,58%.",
+   "levelSmall": "~07:24 16/12"
   }
  ],
  "geoNews": {
   "title": "Địa chính trị · Tin quan trọng",
-  "window": "19:42 14/12 – 07:22 15/12/2026 (GMT+7) · 24 giờ gần nhất",
+  "window": "07:30 15/12 – 07:24 16/12/2026 (GMT+7) · 24 giờ gần nhất",
   "sourceNote": "",
   "items": [
    {
-    "tag": "Hormuz / Iran",
+    "tag": "Iran – Mỹ",
     "tagClass": "oil",
-    "when": "14–15/12",
-    "headline": "Iran nói thêm hai tàu chở dầu được Mỹ hộ tống trúng thủy lôi ở Hormuz, nâng tổng số lên tám tàu trong một ngày",
-    "summary": "Hải quân Vệ binh Cách mạng Iran (IRGC) cho biết chiều 14/12 hai tàu chở dầu đang rời eo Hormuz dưới sự hộ tống của máy bay quân sự Mỹ đã phát nổ và phải dừng lại sau khi trúng thủy lôi ở phía bắc đảo Đại Tunb, đồng thời cảnh báo chủ tàu không nên tin vào bảo đảm an toàn của Bộ Chỉ huy Trung tâm Mỹ (Mehr). Al Jazeera dẫn phía Iran nói tổng cộng tám tàu đã trúng mìn trong 24 giờ qua, bác bỏ tuyên bố của Mỹ rằng tuyến đường thủy an toàn; các con số chưa được xác minh độc lập.",
-    "url": "https://en.mehrnews.com/news/250131/"
-   },
-   {
-    "tag": "Iran – Mỹ / Israel",
-    "tagClass": "oil",
-    "when": "15/12",
-    "headline": "Ông Mohsen Rezaei đe dọa tấn công “bất kỳ địa điểm nào” được Mỹ và Israel dùng để tấn công Iran",
-    "summary": "Theo Al Jazeera, quan chức an ninh Iran Mohsen Rezaei cảnh báo Tehran có thể đánh vào bất kỳ địa điểm nào được Mỹ và Israel sử dụng để tấn công nước này, trong khi ông Trump nói tại G20 rằng ông muốn “giải quyết xong Iran”. Lời đe dọa nối tiếp vụ IRGC tuyên bố tấn công căn cứ Ali Al Salem ở Kuwait hôm 14/12, làm tăng rủi ro với các nước vùng Vịnh có căn cứ Mỹ.",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks"
+    "when": "16/12",
+    "headline": "Iran nói đã bắt đầu các bước nhằm “phá vỡ” lệnh phong tỏa hải quân của Mỹ",
+    "summary": "Al Jazeera dẫn lời Thư ký Hội đồng An ninh Mohsen Rezaei rằng các bước nhằm phá vỡ và vô hiệu hóa lệnh phong tỏa hải quân của Mỹ đang được triển khai, lực lượng vũ trang đã nhận lệnh và sẽ hành động theo lộ trình định sẵn. IRGC đồng thời cáo buộc Mỹ “không cam kết bảo đảm an toàn hàng hải” và gây sức ép buộc chủ tàu chấp nhận rủi ro, làm tăng khả năng leo thang quanh eo Hormuz.",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out"
    },
    {
     "tag": "Houthi – Saudi Arabia",
     "tagClass": "oil",
-    "when": "14/12",
-    "headline": "Liên quân do Saudi dẫn đầu nói đã chặn UAV của Houthi nhắm vào một cơ sở dân sự ở Riyadh",
-    "summary": "Người phát ngôn liên quân Turki Al-Maliki cho biết hệ thống phòng không đã đánh chặn và phá hủy một máy bay không người lái do Houthi phóng về phía một cơ sở dân sự ở thủ đô Riyadh (Arab News, 14/12). Vụ việc nối tiếp các đe dọa của Houthi với cảng Jeddah và tuyến ống Đông – Tây, giữ phần bù rủi ro cho nguồn cung dầu qua Biển Đỏ.",
-    "url": "https://www.arabnews.com/saudi-arabia/coalition-says-attempted-houthi-attack-on-civilian-site-in-riyadh-thwarted-3016456"
+    "when": "15/12",
+    "headline": "Houthi tuyên bố sáu đợt tấn công vào Saudi Arabia, gồm nhà máy lọc dầu ở Riyadh và cảng Jeddah",
+    "summary": "Theo AFP (qua Khaleej Times), phát ngôn viên Houthi Yahya Saree cho biết nhóm đã tấn công một tòa tháp, nhà máy lọc dầu và nhà máy điện ở Riyadh, cảng Jeddah trên Biển Đỏ, một công ty hóa dầu ở Jubail và doanh trại quân đội ở Jazan. Liên quân do Saudi Arabia dẫn đầu cho biết đã đánh chặn một tên lửa đạn đạo nhắm vào Riyadh và sáu máy bay không người lái; xung đột Houthi – Saudi Arabia leo thang kể từ khi thỏa thuận đình chiến bốn năm sụp đổ.",
+    "url": "https://www.khaleejtimes.com/world/gulf/saudi-arabia-houthi-missile-drone-attacks-december-15"
    },
    {
-    "tag": "Mỹ – Việt Nam / G20",
-    "tagClass": "trade",
+    "tag": "Hormuz",
+    "tagClass": "oil",
     "when": "15/12",
-    "headline": "Việt Nam và Mỹ ký thỏa thuận thương mại, nhưng mức thuế Mỹ áp lên hàng Việt Nam chưa được chốt",
-    "summary": "Ông Trump và Chủ tịch nước Tô Lâm ký thỏa thuận tại G20 ở Doral, theo đó Việt Nam xóa thuế với hàng Mỹ, mua 2,6 tỷ USD nông sản và ký các hợp đồng trị giá 19,2 tỷ USD, gồm 20 máy bay Boeing 777-9 (Reuters, AP). Mức thuế cuối cùng với hàng Việt Nam sẽ phụ thuộc vào cuộc điều tra dư thừa công suất của Mỹ, dự kiến chốt đầu năm 2027; Washington từng nêu trần 20% nếu có thỏa thuận và 35% nếu thất bại.",
-    "url": "https://finance.yahoo.com/economy/policy/articles/trump-vietnamese-president-lam-sign-205829807.html"
+    "headline": "UKMTO xác nhận thêm hai vụ tấn công tàu ở eo Hormuz, đàm phán Mỹ – Iran vẫn bế tắc",
+    "summary": "ABC News cho biết Trung tâm Hoạt động Thương mại Hàng hải Anh (UKMTO) phát thêm cảnh báo về hai vụ tấn công tàu xảy ra ngày 14/12 ở eo Hormuz, trong khi Iran tuyên bố hai tàu chở dầu trúng thủy lôi gần Khasab (Anadolu). Đàm phán Mỹ – Iran vẫn đình trệ dù hai bên đã ký biên bản ghi nhớ hồi tháng 6, và Lầu Năm Góc nâng số binh sĩ Mỹ thiệt mạng trong cuộc chiến lên 25 người.",
+    "url": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700"
+   },
+   {
+    "tag": "Dầu / OPEC+",
+    "tagClass": "oil",
+    "when": "15/12",
+    "headline": "Saudi Arabia cắt hơn 10% sản lượng, OPEC+ ngừng đặt hạn ngạch cho đến khi an ninh được bảo đảm",
+    "summary": "Báo cáo OPEC cho thấy Saudi Arabia giảm sản lượng hơn 10% trong tháng 11 khi các vụ tấn công tàu quanh Hormuz kéo dài sang tháng thứ hai, và Bộ trưởng Năng lượng Hoàng tử Abdulaziz bin Salman nói OPEC+ sẽ không đặt hạn ngạch cho đến khi các vấn đề an ninh được giải quyết (CNBC). Iran vẫn tiếp tục bán dầu bất chấp lệnh phong tỏa, nhưng giá dầu vẫn giảm về đáy bốn tháng vì thị trường tin vào kịch bản dư cung năm 2027.",
+    "url": "https://www.cnbc.com/2026/12/15/oil-price-today-wti-brent-hormuz.html"
    },
    {
     "tag": "Mỹ – Trung Quốc",
-    "tagClass": "trade",
+    "tagClass": "blue",
     "when": "15–16/12",
-    "headline": "Ông Trump chiêu đãi ông Tập Cận Bình sau G20 khi thỏa thuận đình chiến thuế quan sắp hết hạn",
-    "summary": "Bloomberg cho biết ông Trump sẽ tổ chức bữa tối riêng với ông Tập Cận Bình vào cuối hội nghị G20 (tối thứ Ba giờ Mỹ, tức sáng 16/12 giờ Việt Nam), cuộc gặp thứ tư giữa hai nhà lãnh đạo, trong khi quan chức Mỹ hạ thấp kỳ vọng về đàm phán hay thông báo mới. Thỏa thuận đình chiến thuế quan hết hạn vào tháng 1, dù ông Trump nói sẽ gia hạn.",
-    "url": "https://news.bloomberglaw.com/international-trade/trump-and-xi-to-dine-after-g20-as-us-officials-downplay-tension"
+    "headline": "Ông Trump gặp ông Tập Cận Bình trong bữa tối riêng khép lại G20, bàn về thương mại và AI",
+    "summary": "AP cho biết Tổng thống Trump kết thúc hội nghị G20 bằng bữa tối riêng với Chủ tịch Tập Cận Bình để thảo luận về AI và khả năng thiết lập “rào chắn” cho công nghệ này; tại họp báo, ông Trump đổ lỗi cho kết quả bầu cử khiến Dow và Nasdaq chuyển sang giảm từ đầu năm. Reuters nhận định G20 bộc lộ chia rẽ rõ rệt khi ông Trump bác bỏ việc quản lý AI ở cấp toàn cầu, còn tuyên bố chung chỉ bày tỏ lo ngại về nguồn cung năng lượng và nông sản.",
+    "url": "https://apnews.com/article/trump-g20-xi-ai-russia-ukraine-f8d79142d5e13539b1661991a771e148"
    }
   ]
  },
@@ -562,93 +598,77 @@ window.MACRO_DATA = {
  },
  "comment": {
   "badge": "Macro Eco · Nhận định",
-  "title": "Bản tin sáng T3 · 15/12/2026 · Khung tin từ 19:42 ngày 14/12 đến ~07:22 ngày 15/12/2026 (giờ Việt Nam, ICT)",
+  "title": "Bản tin sáng T4 · 16/12/2026 · Khung tin từ 07:30 ngày 15/12 đến ~07:24 ngày 16/12/2026 (giờ Việt Nam, ICT)",
   "paragraphs": [
-   "<strong>1) Fed.</strong> Trong khung tin 19:42 14/12 – 07:22 15/12/2026 (giờ Việt Nam), Mỹ không có số liệu kinh tế mới, nhưng thị trường tiếp tục tiêu hóa thông điệp diều hâu từ FOMC 09/12: CNBC dẫn CME FedWatch cho thấy gần 83% khả năng Fed tăng thêm 25 điểm cơ bản vào tháng 1, còn Societe Generale lưu ý 8/18 thành viên Fed dự báo thêm ba lần tăng trong năm 2027. Áp dụng lăng kính dòng tiền Fed, lạm phát vẫn dai dẳng (CPI lõi 2,9%, PPI tháng 10 tăng 6,5% so với cùng kỳ), thị trường lao động đã nguội (NFP tháng 11 −6 nghìn) nhưng Fed vẫn ưu tiên lạm phát, khiến lãi suất thực ở mức cao và điều kiện tài chính thắt lại qua kênh USD mạnh. Điểm đáng chú ý là lợi suất 10 năm giảm về 4,853% trong khi DXY lên 105,92: đây là tín hiệu thị trường bắt đầu lo cho tăng trưởng nhiều hơn lo lạm phát, phù hợp với việc cổ phiếu ngân hàng giảm 11 phiên liên tiếp. Vì vậy, PPI tối nay (dự báo −0,1% so với tháng trước, 6% so với cùng kỳ) là phép thử: nếu đúng hoặc thấp hơn dự báo, xác suất tăng lãi suất tháng 1 có thể hạ nhiệt; nếu nóng hơn, mức định giá trên 80% sẽ được củng cố.",
-   "<strong>2) Trump và Bộ Tài chính.</strong> Tại G20 ở Doral, ông Trump liên tiếp ký thỏa thuận thương mại với Ấn Độ và Việt Nam theo cùng một khuôn mẫu: đối tác xóa thuế, cam kết mua hàng Mỹ (nông sản, Boeing, thiết bị quốc phòng), còn mức thuế Mỹ áp lên hàng của họ được để ngỏ chờ kết quả điều tra dư thừa công suất, dự kiến chốt đầu năm 2027 (Reuters). Cách làm này giúp Nhà Trắng có thêm thành tích về mua hàng nhưng vẫn giữ đòn bẩy thuế quan, nên rủi ro chính sách thương mại chưa thực sự biến mất. Song song, ông Trump nói muốn “giải quyết xong Iran” và sẽ chiêu đãi ông Tập Cận Bình sau hội nghị; với ngân sách tạm thời đã được ký đến 19/3, trọng tâm của chính quyền trong ngắn hạn là thương mại và Trung Đông hơn là tài khóa.",
-   "<strong>3) Việt Nam.</strong> Thỏa thuận thương mại Việt – Mỹ được ký rạng sáng 15/12 (giờ Việt Nam) là tin tích cực về tâm lý, với các hợp đồng 19,2 tỷ USD và cam kết xóa thuế với hàng Mỹ, nhưng điểm mấu chốt cho xuất khẩu là mức thuế Mỹ áp lên hàng Việt Nam vẫn chưa được chốt và có thể chỉ rõ vào đầu năm 2027, nên thị trường nhiều khả năng phản ứng thận trọng thay vì hưng phấn kéo dài. VN-Index đóng cửa 14/12 ở 1.662,02 điểm (+0,12%), cao hơn 0,25% so với 07/12, với khối ngoại bán ròng khoảng 400 tỷ đồng trên HOSE. Về thanh khoản, NHNN bơm ròng 9.290,88 tỷ đồng qua OMO phiên 14/12 (15.541,79 tỷ đồng trúng thầu ở các kỳ hạn 7, 14, 28 và 91 ngày, lãi suất 4,5%; đáo hạn 6.250,91 tỷ đồng), đưa dư cầm cố lên 176.313,57 tỷ đồng. Lãi suất liên ngân hàng phiên 11/12 do NHNN công bố tăng ở mọi kỳ hạn: qua đêm 5,11% (+0,48 điểm phần trăm), 1 tuần 5,12%, 2 tuần 5,37% và 1 tháng 7,76%, cho thấy thanh khoản cuối năm đang căng hơn và lý giải vì sao NHNN quay lại bơm ròng. Theo chuỗi truyền dẫn Fed → lợi suất Mỹ → USD → dòng vốn → USD/VND → dư địa NHNN, việc DXY lên đỉnh 21 tháng tiếp tục gây sức ép lên tỷ giá trung tâm (kỷ lục 25.704 đồng ngày 14/12), nên dư địa nới lỏng lãi suất trong nước vẫn hẹp.",
-   "<strong>4) Nhật Bản.</strong> Nikkei 225 mở cửa giảm 0,51% xuống 58.385,30 điểm sau phiên tăng gần 2% hôm qua, theo đà bán cổ phiếu công nghệ ở Mỹ, trong khi lợi suất trái phiếu chính phủ Nhật 10 năm ở khoảng 2,52%. USD/JPY quanh 161.82 cho thấy kỳ vọng BOJ tăng lãi suất lên 1,50% ngày 18/12, dù đã được củng cố bởi Tankan quý 4 mạnh nhất kể từ năm 1991, vẫn chưa đủ để đảo chiều chênh lệch lãi suất với Mỹ. Nếu BOJ tăng lãi suất kèm tín hiệu tiếp tục thắt chặt, đồng yên có thể hồi mạnh và gây áp lực lên các giao dịch vay yên để đầu tư (carry trade), một rủi ro cần theo dõi với tài sản rủi ro toàn cầu.",
-   "<strong>5) Trung Quốc.</strong> Trung Quốc công bố sản xuất công nghiệp, bán lẻ và đầu tư tài sản cố định tháng 11 lúc 09:00 sáng nay (giờ Việt Nam), sau khi Hang Seng tăng 0,47% và Shanghai Composite tăng 0,10% trong phiên 14/12. Bên lề G20, ông Trump sẽ chiêu đãi ông Tập Cận Bình vào sáng 16/12 giờ Việt Nam, nhưng Bloomberg cho biết quan chức Mỹ hạ thấp kỳ vọng về thông báo mới, trong khi thỏa thuận đình chiến thuế quan hết hạn vào tháng 1. Số liệu tháng 11 yếu sẽ củng cố kỳ vọng Bắc Kinh tăng kích thích, còn nếu cuộc gặp dẫn tới gia hạn đình chiến thì đó sẽ là yếu tố hỗ trợ chuỗi cung ứng châu Á, trong đó có Việt Nam.",
-   "<strong>6) Vĩ mô khác.</strong> Giá dầu gần như đi ngang, với Brent chốt 84,78 USD/thùng và WTI quanh 77,23 USD, khi các vụ tàu trúng thủy lôi ở Hormuz, lời đe dọa của Iran và UAV Houthi nhắm vào Riyadh chỉ đủ cân bằng lo ngại dư cung; so với 07/12, Brent vẫn thấp hơn 5,68%. Vàng giảm về 3.673 USD/oz (−1,52% so với 11/12) và Bitcoin lùi về khoảng 45.624 USD (−4,84% trong 24 giờ), phản ánh việc USD mạnh đang hút dòng tiền khỏi cả tài sản phòng thủ lẫn tài sản đầu cơ. Ở châu Âu, STOXX 600 −0,23% và FTSE −0,31% trong phiên 14/12, trước khi ECB và BoE cùng công bố quyết định vào 17/12 với dự báo tăng 25 điểm cơ bản.",
-   "<strong>7) Kịch bản 24–72 giờ.</strong> Kịch bản cơ sở (khoảng 50%): PPI tối nay giảm nhẹ đúng dự báo, kết quả của Oracle giúp nhóm công nghệ hồi kỹ thuật, lợi suất 10 năm dao động 4,80–4,90% và DXY đi ngang quanh 105,5–106; VN-Index giằng co quanh 1.650–1.680 điểm khi nhà đầu tư cân nhắc thỏa thuận Việt – Mỹ với mức thuế chưa rõ. Kịch bản tích cực (khoảng 25%): PPI giảm sâu hơn dự báo, CME hạ xác suất tăng lãi suất tháng 1 xuống dưới 70%, USD hạ nhiệt và cuộc gặp Trump – Tập phát tín hiệu gia hạn đình chiến, giúp VN-Index thử lại 1.680–1.700 điểm. Kịch bản tiêu cực (khoảng 25%): PPI nóng, DXY vượt 106, cổ phiếu ngân hàng và AI tiếp tục bị bán, hoặc căng thẳng Hormuz leo thang thành tấn công trực tiếp vào cơ sở dầu vùng Vịnh, khiến VN-Index lùi về 1.630–1.645 điểm và áp lực tỷ giá tăng. Các kịch bản chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+   "<strong>1) Fed.</strong> Bức tranh lạm phát đang phân hóa: PPI tổng thể tháng 11 giảm 0,1% nhờ giá xăng lao dốc, nhưng PPI lõi tăng 0,4%, gấp đôi dự báo, và tăng tốc lên 4,9% so với cùng kỳ, trong khi ông Williams cảnh báo đầu tư AI đã trở thành động lực dai dẳng của lạm phát. Vì vậy, CME định giá khoảng 85% khả năng Fed tăng 25 điểm cơ bản lên 4,25–4,50% vào cuối tháng 1, và trọng tâm đã chuyển sang độ dài của chu kỳ thắt chặt. Theo lăng kính dòng tiền, Fed đang ưu tiên lạm phát hơn việc làm (bảng lương tháng 11 giảm 6 nghìn), lãi suất thực vẫn cao và điều kiện tài chính đang tự thắt chặt qua giá cổ phiếu, nên chỉ một cú sốc thị trường lao động hoặc tín dụng mới có thể buộc Fed đổi hướng.",
+   "<strong>2) Trump và Bộ Tài chính.</strong> Ông Trump khép lại G20 bằng bữa tối riêng với ông Tập Cận Bình, nhưng đồng thời bác bỏ việc quản lý AI ở cấp toàn cầu và đổ lỗi cho kết quả bầu cử khiến chứng khoán Mỹ chuyển sang giảm từ đầu năm. Trước đó, Bộ trưởng Bessent đã kêu gọi Fed không thắt chặt thêm và cho rằng sức ép kinh tế lên Iran đang phát huy tác dụng; khoảng cách giữa Nhà Trắng và Fed vì thế đang nới rộng. Lợi suất 10 năm giảm về 4,819% chủ yếu vì nhu cầu trú ẩn, chứ chưa phải vì thị trường tin Fed sẽ nghe theo Bộ Tài chính.",
+   "<strong>3) Việt Nam.</strong> VN-Index giảm nhẹ 0,17% về 1.659,18 điểm trong phiên 15/12, nhưng VN30 tăng 0,21% và khối ngoại mua ròng khoảng 128 tỷ đồng trên HOSE, cho thấy nhóm vốn hóa lớn vẫn có lực đỡ. Điểm cần theo dõi là thanh khoản khớp lệnh chỉ khoảng 7.550 tỷ đồng, còn lãi suất liên ngân hàng tiếp tục leo lên 5,29% ở kỳ hạn qua đêm và 8,10% ở kỳ hạn 1 tháng, dù NHNN gần như trung tính trên kênh OMO (hút ròng 277 tỷ đồng, dư cầm cố khoảng 176.037 tỷ đồng). Theo chuỗi truyền dẫn Fed → USD → tỷ giá → dư địa của NHNN, việc DXY neo quanh 105,7–106 và nhu cầu vốn mùa vụ cuối năm khiến dư địa nới lỏng còn hạn chế; phiên 16/12 nhiều khả năng chịu sức ép mở cửa từ đà giảm của Phố Wall và Kospi.",
+   "<strong>4) Nhật Bản.</strong> Nikkei mở cửa giảm 1,83% theo Phố Wall, trong khi USD/JPY quanh 161.77 và lợi suất JGB 10 năm khoảng 2,533%. Thị trường gần như chắc chắn BOJ tăng lãi suất lên 1,5% ngày 18/12, nên biến số quan trọng là định hướng sau đó: một BOJ diều hâu hơn có thể kéo yên mạnh lên và tạo áp lực thu hẹp các vị thế vay yên để đầu tư tài sản rủi ro toàn cầu.",
+   "<strong>5) Trung Quốc.</strong> Cuộc gặp Trump – Tập diễn ra khi thỏa thuận đình chiến thuế quan còn hạn đến 10/01 và Reuters đưa tin Nvidia tạm dừng giao một số dòng chip AI sang Trung Quốc, nên rủi ro công nghệ vẫn là điểm nóng của quan hệ song phương. Trong nước, số liệu tháng 11 cho thấy sản xuất công nghiệp tăng 4,6% và bán lẻ chỉ tăng 0,5%, khiến Hang Seng giảm 0,92% và Shanghai −0,14% trong phiên 15/12; thị trường chờ tín hiệu kích thích tài khóa rõ ràng hơn.",
+   "<strong>6) Vĩ mô khác.</strong> Brent chốt 83,17 USD/thùng, thấp nhất từ đầu tháng 8, vì kỳ vọng dư cung năm 2027 lấn át việc Saudi Arabia cắt hơn 10% sản lượng, Houthi tấn công nhà máy lọc dầu ở Riyadh và Iran tuyên bố tìm cách phá vỡ lệnh phong tỏa của Mỹ; giá dầu thấp hỗ trợ lạm phát và cán cân thương mại của các nước nhập khẩu như Việt Nam. Vàng giữ quanh 3.687 USD/oz nhờ nhu cầu trú ẩn, còn Bitcoin lùi về khoảng 44.185 USD và đang hướng tới quý 4 tệ nhất lịch sử, phản ánh việc USD mạnh và lãi suất thực cao tiếp tục hút thanh khoản khỏi tài sản đầu cơ.",
+   "<strong>7) Kịch bản 24–72 giờ.</strong> Kịch bản cơ sở (khoảng 50%): thị trường tiếp tục giằng co trong biên hẹp trước doanh số bán lẻ Mỹ tối 16/12 và chuỗi quyết định của ECB, BoE (17/12) và BOJ (18/12); VN-Index dao động quanh 1.640–1.670 điểm với thanh khoản thấp. Kịch bản tích cực (khoảng 20%): doanh số bán lẻ yếu kéo lợi suất và USD giảm, kết quả kinh doanh của Micron trấn an nhóm bán dẫn và tin tích cực từ cuộc gặp Trump – Tập giúp tâm lý hồi phục. Kịch bản tiêu cực (khoảng 30%): Iran hành động thực tế nhằm phá phong tỏa hoặc Houthi đánh trúng hạ tầng dầu lớn làm giá dầu và USD cùng tăng, trong khi bán tháo cổ phiếu AI lan rộng, khiến khối ngoại quay lại bán ròng và lãi suất liên ngân hàng trong nước tiếp tục chịu sức ép. Đây là nhận định kịch bản, không phải khuyến nghị đầu tư."
   ]
  },
  "trading": {
   "badge": "Chiến lược Trading",
-  "title": "Chiến lược Trading · Sáng T3 15/12/2026",
-  "body": "<strong>Bối cảnh:</strong> Việt Nam và Mỹ đã ký thỏa thuận thương mại nhưng mức thuế Mỹ áp lên hàng Việt Nam chưa được chốt; Phố Wall giảm hơn 1% với cổ phiếu ngân hàng và chip bị bán, DXY lên 105,92 (đỉnh 21 tháng), trong khi hợp đồng tương lai Mỹ hồi nhẹ nhờ Oracle. Trong nước, NHNN bơm ròng 9.291 tỷ đồng nhưng lãi suất liên ngân hàng qua đêm đã lên 5,11% và kỳ hạn 1 tháng 7,76%. <strong>Trọng tâm 24–72 giờ:</strong> phản ứng của thị trường với thỏa thuận Việt – Mỹ trong phiên hôm nay, số liệu tháng 11 của Trung Quốc lúc 09:00, PPI Mỹ lúc 20:30, bữa tối Trump – Tập sáng 16/12, rồi ECB, BoE ngày 17/12 và BOJ ngày 18/12. <strong>Việt Nam:</strong> 1.650–1.660 điểm là hỗ trợ gần, 1.630–1.645 là hỗ trợ kế tiếp; 1.680 rồi 1.700 là kháng cự. Nhóm xuất khẩu, khu công nghiệp, cảng biển và hàng không có thể biến động mạnh đầu phiên theo tin thỏa thuận, nhưng do mức thuế chưa rõ, đà tăng cần được xác nhận bằng thanh khoản và dòng tiền khối ngoại; nhóm ngân hàng chịu thêm sức ép từ lãi suất liên ngân hàng tăng. <strong>Quản trị rủi ro:</strong> tránh mua đuổi khi giá mở cửa tăng mạnh theo tin, ưu tiên quan sát 30–60 phút đầu phiên, giữ tỷ trọng vừa phải trước PPI và chuỗi họp ngân hàng trung ương, đặt mức dừng lỗ theo kế hoạch cá nhân và theo dõi sát DXY, tỷ giá trung tâm cùng lãi suất liên ngân hàng. Nội dung chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
+  "title": "Chiến lược Trading · Sáng T4 16/12/2026",
+  "body": "<strong>Bối cảnh:</strong> Phố Wall đóng cửa thấp nhất kể từ tháng 4, Kospi mở cửa giảm 2,5% và Nikkei giảm gần 2%, trong khi PPI lõi nóng củng cố khả năng Fed tăng lãi suất tháng 1; ở trong nước, VN-Index đứng quanh 1.659,18 điểm với khối ngoại mua ròng trở lại nhưng thanh khoản thấp và lãi suất liên ngân hàng tiếp tục tăng. <strong>Trọng tâm 24–72 giờ:</strong> doanh số bán lẻ Mỹ tối 16/12, quyết định của ECB và BoE cùng kết quả kinh doanh của Micron ngày 17/12, BOJ ngày 18/12, diễn biến quanh eo Hormuz và lệnh phong tỏa Iran. <strong>Việt Nam:</strong> vùng 1.650–1.655 điểm (đáy trong phiên 15/12) là hỗ trợ gần, 1.630–1.645 là hỗ trợ kế tiếp; 1.665–1.680 rồi 1.700 là kháng cự. Nhóm được khối ngoại mua như công nghệ, thép và ngân hàng quốc doanh có thể giữ nhịp nếu dòng vốn ngoại duy trì, còn nhóm bất động sản và ngân hàng nhạy cảm với lãi suất liên ngân hàng cần thận trọng hơn. <strong>Quản trị rủi ro:</strong> tránh bán đuổi trong nhịp mở cửa giảm theo thị trường quốc tế cũng như mua đuổi khi hồi kỹ thuật, ưu tiên chờ xác nhận bằng thanh khoản khớp lệnh trên mức bình quân, giữ tỷ trọng vừa phải trước chuỗi họp ngân hàng trung ương và theo dõi sát DXY, tỷ giá Vietcombank cùng lãi suất liên ngân hàng. Nội dung chỉ mang tính tham khảo, không phải khuyến nghị đầu tư."
  },
- "sources": "Nguồn: CNBC, Reuters (qua Yahoo Finance), AP, MarketWatch, Morningstar (Dow Jones), Investing.com, FXStreet, Bloomberg, Al Jazeera, Mehr, Arab News, Yonhap, CME FedWatch (qua CNBC), Ngân hàng Nhà nước (qua tygiachoden.com), Dữ Liệu Kinh Tế, Thời báo Tài chính Việt Nam, VietnamPlus, HOSE, Vietcombank, SJC. Không phải khuyến nghị đầu tư.",
+ "sources": "Nguồn: CNBC, Reuters (qua Yahoo Finance), AP, CoinDesk, ActionForex (qua FinFlash), Cục Thống kê Lao động Mỹ (BLS), Federal Reserve, CME FedWatch, Yonhap, Al Jazeera, AFP (qua Khaleej Times), ABC News, Anadolu, Ngân hàng Nhà nước, Dữ Liệu Kinh Tế, VIRA, VietnamPlus, Người Đưa Tin, Thời báo Tài chính Việt Nam, Thương Trường, HOSE, Vietcombank, SJC. Không phải khuyến nghị đầu tư.",
  "bottomLine": [
   {
-   "text": "Fed 4,00–4,25%; CME gần 83% khả năng tăng 25bp tháng 1; 10Y 4,853% (−3bp so với 11/12); DXY 105,92 (+0,39%), đỉnh 21 tháng.",
+   "text": "Fed 4,00–4,25%; CME ~85% khả năng tăng 25bp tháng 1; Williams: AI là động lực lạm phát dai dẳng, cần tăng thêm năm 2027; 10Y 4,819%, DXY 105,72.",
    "tone": "neg"
   },
   {
-   "text": "Mỹ 14/12: S&P 500 −1,15% (6.984,58), Nasdaq −1,18%, Dow −1,01%, SOX −3,07%; ETF ngân hàng giảm 11 phiên liên tiếp; VIX 24,61.",
+   "text": "PPI tháng 11: −0,1% so với tháng trước, 5,7% so với cùng kỳ (dự báo 6%); PPI lõi +0,4% (dự báo +0,2%), 4,9% so với cùng kỳ.",
    "tone": "neg"
   },
   {
-   "text": "Oracle vượt kỳ vọng (doanh thu 22,09 tỷ USD, +38%; hạ tầng đám mây +146%); hợp đồng tương lai S&P +0,36%, Nasdaq 100 +0,39%; PPI tháng 11 lúc 20:30 tối nay.",
-   "tone": "neu"
-  },
-  {
-   "text": "Brent 84,78 USD (chốt 14/12, đi ngang) dù Iran nói tám tàu trúng mìn ở Hormuz; vàng 3.673 USD/oz (−1,52%); Bitcoin ~45.624 USD (−4,84%).",
-   "tone": "neu"
-  },
-  {
-   "text": "Châu Á mở cửa giảm: Nikkei −0,51%, Kospi −0,51%; Trung Quốc công bố số liệu tháng 11 lúc 09:00.",
+   "text": "Mỹ 15/12: Dow −1,62%, S&P 500 −1,30% (thấp nhất từ tháng 4), Nasdaq −0,87%; Nvidia −3,56%, Oracle +9,86%; Kospi mở cửa −2,53%, Nikkei −1,83%.",
    "tone": "neg"
   },
   {
-   "text": "Việt Nam – Mỹ ký thỏa thuận thương mại (19,2 tỷ USD hợp đồng, Việt Nam xóa thuế hàng Mỹ), mức thuế Mỹ với hàng Việt Nam chờ chốt đầu 2027.",
-   "tone": "pos"
-  },
-  {
-   "text": "VN-Index 1.662,02 (đóng 14/12, +0,12%); NHNN bơm ròng 9.291 tỷ (OMO 14/12, 4,5%), dư cầm cố 176.314 tỷ; LNH 11/12: 5,11 / 5,12 / 5,37 / 7,76%.",
+   "text": "Brent 83,17 USD (−1,9%), thấp nhất từ đầu tháng 8; vàng 3.687 USD; Bitcoin ~44.185 USD (−3,15% so với sáng 15/12).",
    "tone": "neu"
   },
   {
-   "text": "Tỷ giá trung tâm 25.704 (14/12, kỷ lục); Vietcombank 25.800–26.180; vàng SJC 131,5–135,5 triệu đồng/lượng.",
+   "text": "VN-Index 1.659,18 (−0,17%), khớp lệnh HOSE ~7.550 tỷ; khối ngoại mua ròng ~128 tỷ; OMO 15/12 hút ròng 277 tỷ, dư 176.037 tỷ; LNH 14/12: 5,29 / 5,29 / 5,57 / 8,10%.",
+   "tone": "neu"
+  },
+  {
+   "text": "Tỷ giá trung tâm 25.701 (−3); Vietcombank 25.860–26.240; vàng SJC 131,5–135,5 triệu đồng/lượng.",
    "tone": "neu"
   }
  ],
  "catalysts": [
   {
-   "when": "15/12 09:00",
-   "what": "Trung Quốc công bố sản xuất công nghiệp, bán lẻ, đầu tư tháng 11"
-  },
-  {
-   "when": "15/12",
-   "what": "Hết hạn khóa bán cổ phiếu sau IPO của Anthropic (tối đa 229 triệu cổ phiếu)"
-  },
-  {
-   "when": "15/12 20:30",
-   "what": "Mỹ công bố PPI tháng 11 (dự báo −0,1% so với tháng trước, 6% so với cùng kỳ)"
-  },
-  {
-   "when": "16/12 sáng",
-   "what": "Ông Trump chiêu đãi ông Tập Cận Bình sau G20; thỏa thuận đình chiến thuế quan hết hạn tháng 1"
+   "when": "16/12 20:30",
+   "what": "Mỹ công bố doanh số bán lẻ tháng 11"
   },
   {
    "when": "17/12",
    "what": "ECB và BoE công bố quyết định, dự báo cùng tăng 25bp; KQKD Micron"
   },
   {
-   "when": "17–18/12",
-   "what": "BOJ họp chính sách, được kỳ vọng tăng lãi suất lên 1,50%"
+   "when": "18/12",
+   "what": "BOJ công bố quyết định, thị trường định giá gần như chắc chắn tăng lên 1,50%"
+  },
+  {
+   "when": "10/01",
+   "what": "Hết hạn thỏa thuận đình chiến thuế quan Mỹ – Trung"
   },
   {
    "when": "Đầu 2027",
-   "what": "Mỹ dự kiến chốt mức thuế với hàng Việt Nam sau điều tra dư thừa công suất"
+   "what": "Mỹ dự kiến chốt mức thuế với hàng Việt Nam theo thỏa thuận thương mại mới ký"
   },
   {
    "when": "26–27/01",
-   "what": "FOMC tiếp theo; CME định giá gần 83% khả năng tăng 25bp"
+   "what": "FOMC tiếp theo (kết quả 02:00 ngày 28/01 giờ Việt Nam); CME định giá ~85% khả năng tăng 25bp"
   }
  ],
  "footer": {
-  "left": "Macro Eco · Bản tin vĩ mô sáng · 15/12/2026",
+  "left": "Macro Eco · Bản tin vĩ mô sáng · 16/12/2026",
   "source": "Fed · U.S. Treasury · NHNN · HOSE · Vietcombank/SJC — Không phải khuyến nghị đầu tư."
  }
 };
