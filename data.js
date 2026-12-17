@@ -539,38 +539,31 @@ window.MACRO_DATA = {
   "items": [
    {
     "tag": "Chip AI",
-    "when": "15/12",
-    "headline": "FT: Nvidia cho Amazon trả chậm tới một năm khi mua chip AI",
-    "summary": "Theo FT, Nvidia cho Amazon tới 364 ngày để thanh toán lô chip AI trị giá hàng chục tỷ USD, còn Meta được trả chậm 90 ngày trong một thỏa thuận khác; Reuters chưa kiểm chứng độc lập được tin này (Reuters qua Investing.com, 15/12/2026; CoinDesk, 17:21 ICT 15/12/2026). Cổ phiếu Nvidia xuống mức thấp nhất kể từ tháng 5/2025, theo CoinDesk.",
-    "url": "https://www.investing.com/news/stock-market-news/nvidia-offers-amazon-up-to-a-year-to-pay-for-ai-chips-ft-reports-5086412"
+    "when": "16/12",
+    "headline": "Cổ phiếu chip Mỹ hồi mạnh: Nvidia đóng cửa 123,28 USD (+3,4%), AMD tăng 9,3%",
+    "summary": "Lực mua đến từ tin Trump sẵn sàng hợp tác với Trung Quốc về chip. Trong phiên, Nvidia chạm đáy 52 tuần ở 118,25 USD rồi mới hồi lên (Motley Fool, 04:56 ICT 17/12/2026). S&P 500 tăng 1,17%, Nasdaq tăng 1,48%.",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-nvidia-rises-after-beijing-readout-on-expanded-chip-exports/"
    },
    {
     "tag": "Hạ tầng AI",
-    "when": "15/12",
-    "headline": "Nvidia chuyển sang cho thuê máy chủ AI thay vì bán chip cho một số nhà cung cấp cloud",
-    "summary": "Theo TheElec, Nvidia chuyển sang cho thuê máy chủ AI thay vì bán chip cho một số nhà cung cấp cloud, và giữ quyền sở hữu hệ thống suốt vòng đời để theo dõi nơi đặt máy và người dùng cuối. Mô hình này bắt đầu từ nền tảng Vera Rubin (TheElec, 08:46 ICT 15/12/2026). Nguồn không nêu phản ứng giá.",
-    "url": "https://www.thelec.net/news/articleView.html?idxno=16407"
-   },
-   {
-    "tag": "Hạ tầng AI",
-    "when": "15/12",
-    "headline": "Oracle có dòng tiền tự do âm 24,4 tỷ USD trong quý vì chi tiêu vốn lên 30,8 tỷ USD",
-    "summary": "Dòng tiền tự do của Oracle âm 24,4 tỷ USD trong quý vì chi tiêu vốn (capex) lên 30,8 tỷ USD, dù doanh thu quý tăng 38% lên 22,1 tỷ USD (Axios, 15/12/2026). Cổ phiếu Oracle tăng 9,9% nhờ 42 tỷ USD hợp đồng mới với Google và Meta, nhưng không kéo được cả nhóm AI, và S&P 500 vẫn giảm 1,3% (Reuters qua Business Times, 04:38 ICT 16/12/2026).",
-    "url": "https://www.axios.com/2026/12/15/oracle-ai-cash-cloud"
+    "when": "16/12",
+    "headline": "STMicroelectronics ký hợp đồng thứ hai, trị giá nhiều tỷ USD, cung cấp laser cho kết nối quang trong data center AI của AWS",
+    "summary": "ST cấp cho Amazon chứng quyền mua thêm tới 13,6 triệu cổ phiếu, và sẽ đầu tư hơn 250 triệu USD ở nhà máy Tours (Pháp) (WSJ, 15:49 ICT 16/12/2026; Reuters, 16/12/2026). Cổ phiếu ST tăng 5,1% lên 39,27 euro đầu phiên ở Paris.",
+    "url": "https://www.wsj.com/tech/aws-stmicroelectronics-expand-multibillion-dollar-supply-deal-for-ai-data-centers-737879fd"
    },
    {
     "tag": "Chính sách AI",
     "when": "16/12",
-    "headline": "Ông Trump nói rào chắn cho AI có thể là chủ đề quan trọng nhất khi gặp ông Tập",
-    "summary": "Ông Trump nói việc thiết lập rào chắn cho AI có thể là chủ đề quan trọng nhất khi ông gặp Chủ tịch Tập Cận Bình (Reuters qua Devdiscourse, 05:22 ICT 16/12/2026). Theo AP, ông vẫn bác ý tưởng một khung điều tiết AI toàn cầu rộng (AP, 15/12/2026). Nguồn không nêu phản ứng giá.",
-    "url": "https://www.devdiscourse.com/article/international/4021686-trump-says-he-may-set-up-ai-guardrails-with-chinas-xi"
+    "headline": "Dân biểu Greg Landsman đề xuất Đạo luật FAIR, lập cơ quan quản lý AI kiểu FDA",
+    "summary": "Cơ quan gồm năm ủy viên, có quyền cấp và thu hồi giấy phép cho mô hình AI đa dụng, phạt dân sự tới 10 triệu USD và chuyển hồ sơ hình sự. Dự luật phải nộp lại ở Quốc hội khóa mới (CNBC, 19:50 ICT 16/12/2026). Nguồn không nêu phản ứng giá.",
+    "url": "https://www.cnbc.com/2026/12/16/ai-commission-greg-landsman.html"
    },
    {
-    "tag": "Kiểm soát xuất khẩu",
-    "when": "15/12",
-    "headline": "Nvidia ngừng giao một số chip AI hợp chuẩn sang Trung Quốc, gồm L20, RTX Pro 5000 và RTX Pro 6000D",
-    "summary": "Theo hai nguồn tin của Reuters, Nvidia đã ngừng giao một số chip AI đáp ứng quy định xuất khẩu của Mỹ sang Trung Quốc, gồm L20, RTX Pro 5000 và RTX Pro 6000D (Reuters qua CNBC, 12:26 ICT 15/12/2026). Cổ phiếu Nvidia đã thấp hơn 50,2% so với mức đóng cửa kỷ lục đầu tháng 10, theo Reuters.",
-    "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html"
+    "tag": "Pháp lý",
+    "when": "16/12",
+    "headline": "Bốn bang Mỹ (Rhode Island, Kentucky, New Mexico, New Hampshire) kiện các hãng AI lớn của Mỹ và Trung Quốc, xin lệnh cấm phát triển mô hình rủi ro cao khi chưa có giám sát an toàn độc lập",
+    "summary": "Bốn bang Mỹ là Rhode Island, Kentucky, New Mexico và New Hampshire kiện các hãng AI lớn của Mỹ và Trung Quốc, xin lệnh cấm phát triển mô hình rủi ro cao khi chưa có giám sát an toàn độc lập (Reuters, 16/12/2026; CNN, 20:06 ICT 16/12/2026). Nguồn không nêu phản ứng giá.",
+    "url": "https://www.reuters.com/legal/litigation/five-us-states-sue-american-chinese-ai-giants-demand-independent-safety-2026-12-16/"
    }
   ]
  },
