@@ -529,31 +529,38 @@ window.MACRO_DATA = {
     "items": [
       {
         "tag": "Chip AI",
-        "when": "16/12",
-        "headline": "Cổ phiếu chip Mỹ hồi mạnh: Nvidia đóng cửa 123,28 USD (+3,4%), AMD tăng 9,3%",
-        "summary": "Lực mua đến từ tin Trump sẵn sàng hợp tác với Trung Quốc về chip. Trong phiên, Nvidia chạm đáy 52 tuần ở 118,25 USD rồi mới hồi lên (Motley Fool, 04:56 ICT 17/12/2026). S&P 500 tăng 1,17%, Nasdaq tăng 1,48%.",
-        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-nvidia-rises-after-beijing-readout-on-expanded-chip-exports/"
+        "when": "18/12",
+        "headline": "Micron báo doanh thu quý 1 tài khóa 2027 đạt 63,61 tỷ USD nhưng cảnh báo áp lực xuất khẩu và nhu cầu Trung Quốc",
+        "summary": "Doanh thu tăng hơn bốn lần so với cùng kỳ, lợi nhuận điều chỉnh 39,93 USD/cổ phiếu, và hội đồng quản trị tăng hạn mức mua lại cổ phiếu thêm 36 tỷ USD. Tuy nhiên, CEO Sanjay Mehrotra cảnh báo kiểm soát xuất khẩu, quy định và nguồn vốn data center cùng nhu cầu tiêu dùng yếu tại Trung Quốc có thể tác động ở mức một chữ số phần trăm lên tổng nhu cầu ngành chip nhớ trong năm 2027 và 2028 (Reuters qua Investing.com, 06:42 ICT 18/12/2026; CNBC, 04:06 ICT 18/12/2026). Cổ phiếu Micron giảm sau giờ giao dịch (Reuters ghi hơn 6%, CNBC ghi hơn 7%, Dow Jones ghi 5,3%).",
+        "url": "https://www.investing.com/news/stock-market-news/micron-forecasts-secondquarter-revenue-above-estimates-on-steady-memory-chip-demand-5093496"
       },
       {
-        "tag": "Hạ tầng AI",
-        "when": "16/12",
-        "headline": "STMicroelectronics ký hợp đồng thứ hai, trị giá nhiều tỷ USD, cung cấp laser cho kết nối quang trong data center AI của AWS",
-        "summary": "ST cấp cho Amazon chứng quyền mua thêm tới 13,6 triệu cổ phiếu, và sẽ đầu tư hơn 250 triệu USD ở nhà máy Tours (Pháp) (WSJ, 15:49 ICT 16/12/2026; Reuters, 16/12/2026). Cổ phiếu ST tăng 5,1% lên 39,27 euro đầu phiên ở Paris.",
-        "url": "https://www.wsj.com/tech/aws-stmicroelectronics-expand-multibillion-dollar-supply-deal-for-ai-data-centers-737879fd"
+        "tag": "Chip AI",
+        "when": "18/12",
+        "headline": "Nvidia đề xuất mô hình chia sẻ doanh thu với các hãng đám mây ngoài Mỹ cho chip Vera Rubin 200",
+        "summary": "Nvidia giữ quyền sở hữu máy chủ đặt ngoài Mỹ và chia doanh thu thuê GPU theo giờ theo cam kết nhiều năm, nhằm hạn chế rủi ro chuyển hướng chip sang Trung Quốc (Bloomberg qua Yahoo Finance, 01:40 ICT 18/12/2026). Tác động: thay đổi cấu trúc chi phí đầu tư và biên lợi nhuận của các hãng đám mây khu vực ngoài Mỹ.",
+        "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-proposes-revenue-sharing-terms-184055921.html"
       },
       {
         "tag": "Chính sách AI",
-        "when": "16/12",
-        "headline": "Dân biểu Greg Landsman đề xuất Đạo luật FAIR, lập cơ quan quản lý AI kiểu FDA",
-        "summary": "Cơ quan gồm năm ủy viên, có quyền cấp và thu hồi giấy phép cho mô hình AI đa dụng, phạt dân sự tới 10 triệu USD và chuyển hồ sơ hình sự. Dự luật phải nộp lại ở Quốc hội khóa mới (CNBC, 19:50 ICT 16/12/2026). Nguồn không nêu phản ứng giá.",
-        "url": "https://www.cnbc.com/2026/12/16/ai-commission-greg-landsman.html"
+        "when": "18/12",
+        "headline": "Bộ trưởng Thương mại Mỹ Lutnick điều trần hơn ba giờ ở Thượng viện về kiểm soát xuất khẩu chip AI",
+        "summary": "Các thượng nghị sĩ cả hai đảng chất vấn ông về quan hệ với CEO Nvidia Jensen Huang và việc Bộ Thương mại chậm đưa Megaspeed vào danh sách đen (CNBC, 04:15 ICT 18/12/2026). Cổ phiếu Nvidia tăng hơn 11% trong phiên thứ Năm, kéo S&P 500 tăng 3,2% và Nasdaq tăng 4,1%.",
+        "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html"
       },
       {
-        "tag": "Pháp lý",
-        "when": "16/12",
-        "headline": "Bốn bang Mỹ (Rhode Island, Kentucky, New Mexico, New Hampshire) kiện các hãng AI lớn của Mỹ và Trung Quốc, xin lệnh cấm phát triển mô hình rủi ro cao khi chưa có giám sát an toàn độc lập",
-        "summary": "Bốn bang Mỹ là Rhode Island, Kentucky, New Mexico và New Hampshire kiện các hãng AI lớn của Mỹ và Trung Quốc, xin lệnh cấm phát triển mô hình rủi ro cao khi chưa có giám sát an toàn độc lập (Reuters, 16/12/2026; CNN, 20:06 ICT 16/12/2026). Nguồn không nêu phản ứng giá.",
-        "url": "https://www.reuters.com/legal/litigation/five-us-states-sue-american-chinese-ai-giants-demand-independent-safety-2026-12-16/"
+        "tag": "Hạ tầng AI",
+        "when": "17/12",
+        "headline": "FERC cấp phép đường ống khí cho tổ hợp trung tâm dữ liệu Project Jupiter của Oracle xây cho OpenAI ở New Mexico",
+        "summary": "Tuyến ống dài 17,8 dặm do Energy Transfer phát triển, phục vụ dự án đầu tư tới 165 tỷ USD thuộc sáng kiến Stargate. Nút thắt tiếp theo là giấy phép khí thải cho pin nhiên liệu Bloom Energy trong năm 2027 (Bloomberg qua Yahoo Finance, 22:58 ICT 17/12/2026). Cổ phiếu Oracle tăng 5,6% và Bloom Energy tăng 11,7% trong phiên.",
+        "url": "https://finance.yahoo.com/energy/articles/gas-pipe-oracle-openai-mexico-155812814.html"
+      },
+      {
+        "tag": "Chính sách AI",
+        "when": "18/12",
+        "headline": "Ủy ban Ngân hàng Thượng viện Mỹ mời Chủ tịch hội đồng quản trị Nvidia ra điều trần công khai vào tháng 1/2027",
+        "summary": "Thượng nghị sĩ Tim Scott và Elizabeth Warren gửi thư mời Chủ tịch Harvey Jones cùng ba thành viên ủy ban giám sát an ninh quốc gia của hội đồng quản trị, và cảnh báo sẽ phát trát triệu tập nếu từ chối (TechCrunch, 00:42 ICT 18/12/2026). Nguồn không nêu phản ứng giá.",
+        "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"
       }
     ]
   },
