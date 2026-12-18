@@ -1,10 +1,9 @@
-/* Macro Eco Dashboard Data · T6 sáng 18/12/2026 */
 window.MACRO_DATA = {
   "meta": {
     "title": "Macro Markets Dashboard",
     "subtitle": "Theo dõi hàng ngày · Lãi suất · Tỷ giá · Tài sản rủi ro · Châu Á",
-    "dateLabel": "T6 sáng · 18/12/2026",
-    "asOf": "Bản sáng · số liệu tính đến ~07:25 18/12/2026 (giờ VN)",
+    "dateLabel": "T6 tối · 18/12/2026",
+    "asOf": "Bản tối · số liệu tính đến ~19:47 18/12/2026 (giờ VN)",
     "schedule": "Lịch cập nhật: Sáng ~07:30 (T2–T7) · Tối ~19:30 (T2–T6)"
   },
   "cards": [
@@ -12,7 +11,7 @@ window.MACRO_DATA = {
       "icon": "📈",
       "title": "US Rates & Fed",
       "subtitle": "So với kỳ gần nhất (FOMC 09/12 · 28/10)",
-      "tag": "CME ~82,5% tăng 25bp tháng 1 · Trợ cấp thất nghiệp giảm còn 181k",
+      "tag": "Fed giữ lập trường diều hâu sau đợt tăng lên 4,00–4,25% · CME ~82,5% tăng tiếp T1",
       "tagClass": "red",
       "level": "4.00–4.25%",
       "levelSmall": "Fed funds · sau FOMC 09/12",
@@ -72,16 +71,16 @@ window.MACRO_DATA = {
           "weekClass": "flat"
         }
       ],
-      "note": "",
-      "news": "Số đơn xin trợ cấp thất nghiệp lần đầu tại Mỹ công bố tối 17/12 giảm xuống còn 181.000 đơn, củng cố bức tranh thị trường lao động vẫn rất chặt và giữ xác suất Fed tăng lãi suất 25 điểm cơ bản tại cuộc họp tháng 1/2027 trên CME FedWatch quanh 82,5%. Trong chuỗi truyền dẫn tiền tệ của Fed, lãi suất thực cao kết hợp giá dầu tiến sát 90 USD đang kéo lợi suất trái phiếu Kho bạc kỳ hạn 10 năm áp sát ngưỡng tâm lý 5,00%."
+      "note": "So sánh FOMC 09/12 với các kỳ họp/công bố liền trước; CME FedWatch theo định giá mới nhất.",
+      "news": "Sau đợt nâng lãi suất 25 điểm cơ bản ngày 09/12 lên 4,00–4,25% (phiếu 11–1) và phát tín hiệu thêm hai lần tăng trong năm 2027, Chủ tịch Fed Kevin Warsh đang chịu áp lực chính trị trực diện khi Tổng thống Donald Trump công khai bày tỏ “thất vọng” về quyết định thắt chặt này. Dù vậy, thị trường lãi suất vẫn định giá xác suất khoảng 82,5% Fed tiếp tục tăng 25 điểm cơ bản tại kỳ họp ngày 27–28/01/2027, được củng cố bởi số đơn xin trợ cấp thất nghiệp tuần công bố 17/12 chỉ ở mức 181.000 và dự báo PCE lõi năm 2027 của FOMC ở 3,2%. Trong khung truyền dẫn dòng tiền, mặt bằng lãi suất điều hành và kỳ vọng lãi suất thực cao tiếp tục siết điều kiện tài chính và đặt ngưỡng cản lớn cho tài sản rủi ro toàn cầu."
     },
     {
       "icon": "📊",
       "title": "US Bond Yields",
       "subtitle": "2Y · 10Y · ~07:25 18/12 so với tối 17/12 · Δ tuần so với sáng 11/12",
-      "tag": "10Y lên 4.987% áp sát mốc 5,00% · 2Y lên 4.809%",
+      "tag": "UST 10Y giữ sát mốc 5,00% (4.979%) sau quyết định nâng lãi suất của BOJ & ECB",
       "tagClass": "red",
-      "level": "4.99%",
+      "level": "4.979%",
       "levelSmall": "10Y · ~07:25 18/12",
       "cols": [
         "Chỉ số",
@@ -91,39 +90,39 @@ window.MACRO_DATA = {
       "rows": [
         {
           "name": "2Y UST",
-          "day": "+6bp",
-          "dayClass": "down",
+          "day": "−1bp",
+          "dayClass": "up",
           "week": "+7bp",
           "weekClass": "down",
           "live": "ust2y"
         },
         {
           "name": "10Y UST",
-          "day": "+4bp",
-          "dayClass": "down",
-          "week": "+9bp",
+          "day": "−1bp",
+          "dayClass": "up",
+          "week": "+8bp",
           "weekClass": "down",
           "live": "ust10y"
         },
         {
           "name": "2s10s (18bp)",
-          "day": "−2bp",
+          "day": "0bp",
           "dayClass": "flat",
-          "week": "+3bp",
+          "week": "+1bp",
           "weekClass": "flat",
           "live": "ust2s10s"
         }
       ],
-      "note": "",
-      "news": "Lợi suất trái phiếu Kho bạc Mỹ tiếp tục leo thang sau phiên tăng nóng của cổ phiếu công nghệ, dữ liệu trợ cấp thất nghiệp mạnh (181.000 đơn) và động thái tăng lãi suất của ECB: kỳ hạn 10 năm nhích lên 4.987% (+4bp), kỳ hạn 2 năm lên 4.809% (+6bp) và kỳ hạn 30 năm lên 5.375%. Độ dốc đường cong 2s10s thu hẹp nhẹ về 18 điểm cơ bản khi phần đầu đường cong định giá chặt hơn cho chu kỳ tăng lãi suất đầu năm 2027."
+      "note": "Biến động ngày tính so với bản sáng 18/12; biến động tuần tính so với bản tối 11/12. Lợi suất 30Y Mỹ ở 5,377%.",
+      "news": "Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 10 năm neo cao ở 4.979% và kỳ hạn 2 năm ở 4.802% (chênh lệch 2s10s duy trì +18 điểm cơ bản), phản ánh áp lực bán trái phiếu toàn cầu khi cả ECB (nâng lên 2,75%) và BOJ (nâng lên 1,50% — đỉnh 31 năm) đồng loạt thắt chặt cùng Fed. Song song đó, giá dầu giữ quanh vùng $89 do rủi ro hàng hải tại eo biển Hormuz tiếp tục nuôi dưỡng kỳ vọng lạm phát và phần bù kỳ hạn dài. Mốc tâm lý 5,00% của UST 10Y đang là ranh giới then chốt: nếu xuyên thủng dứt khoát trong phiên Mỹ tối nay, định giá cổ phiếu tăng trưởng và dòng vốn thị trường mới nổi sẽ đối mặt áp lực điều chỉnh rõ rệt."
     },
     {
       "icon": "💵",
       "title": "DXY",
       "subtitle": "US Dollar Index · ~07:25 18/12 so với tối 17/12 · % tuần so với sáng 11/12",
-      "tag": "DXY lùi nhẹ về 106.05 sau quyết định tăng lãi suất của ECB",
+      "tag": "DXY nhích nhẹ lên 106.14 (+0.93% tuần) giữa làn sóng nâng lãi suất toàn cầu",
       "tagClass": "amber",
-      "level": "106.05",
+      "level": "106.14",
       "levelSmall": "~07:25 18/12",
       "cols": [
         "Chỉ số",
@@ -133,21 +132,21 @@ window.MACRO_DATA = {
       "rows": [
         {
           "name": "DXY",
-          "day": "−0.20%",
+          "day": "+0.09%",
           "dayClass": "up",
-          "week": "+0.36%",
-          "weekClass": "down",
+          "week": "+0.93%",
+          "weekClass": "up",
           "live": "dxy"
         }
       ],
-      "note": "",
-      "news": "Chỉ số DXY hạ nhiệt nhẹ xuống 106.045 (−0.20% so với tối 17/12; +0.36% trong tuần) khi đồng euro ổn định quanh 1,0724 USD nhờ ECB nâng lãi suất tiền gửi thêm 25 điểm cơ bản lên 2,75% và thị trường chờ quyết định tăng lãi suất dự kiến lên 1,50% của BOJ trong ngày hôm nay. Dù vậy, mặt bằng DXY trên 106 cùng lợi suất 10 năm Mỹ gần 5% vẫn duy trì sức ép tỷ giá lên các đồng tiền châu Á."
+      "note": "Biến động ngày so với bản sáng 18/12; biến động tuần so với bản tối 11/12 (105,16).",
+      "news": "Chỉ số đồng USD (DXY) giao dịch quanh 106.14, tăng nhẹ +0.09% so với bản sáng và tăng +0.93% tính chung cả tuần. Dù ECB và BOJ đều nâng lãi suất 25 điểm cơ bản trong 24 giờ qua, chênh lệch lợi suất thực nghiêng về đồng bạc xanh (UST 10Y sát 5%) cùng rủi ro địa chính trị tại Trung Đông tiếp tục giữ DXY trên vùng 106. Đồng USD mạnh bền vững duy trì lực cản gián tiếp lên tỷ giá các đồng tiền châu Á, trong đó có VND và nhân dân tệ."
     },
     {
       "icon": "🔥",
       "title": "Inflation",
       "subtitle": "Actual · Cons · Prev · CPI tháng 11 (10/12) · PCE tháng 10 · PPI tháng 11 (15/12) xem phần tin",
-      "tag": "CPI tháng 11: −0,1% so với tháng trước, 3,7% so với cùng kỳ; lõi +0,2% (2,9%) – đúng dự báo nhưng lạm phát dịch vụ cốt lõi vẫn nóng",
+      "tag": "CPI T11 3,7% YoY (lõi 2,9%) · PCE lõi T10 3,3% · Rủi ro lạm phát năng lượng từ Hormuz",
       "tagClass": "amber",
       "level": "3.7%",
       "levelSmall": "CPI YoY · T11",
@@ -232,13 +231,13 @@ window.MACRO_DATA = {
         }
       ],
       "note": "",
-      "news": "CPI tháng 11 tăng 3,7% so với cùng kỳ (−0,1% so với tháng trước) với CPI lõi 2,9%, còn PCE lõi tháng 10 ở 3,3%; PPI tháng 11 giảm 0,1% so với tháng trước và tăng 5,7% so với cùng kỳ, nhưng PPI lõi tăng 0,4% và tăng tốc lên 4,9% so với cùng kỳ (BLS). Khảo sát CFO của Đại học Duke cùng Fed Atlanta và Richmond công bố 16/12 cho thấy doanh nghiệp Mỹ dự kiến tăng giá 6% trong năm nay và 4,4% trong năm 2027, cao hơn nhiều so với mức 3,6% dự kiến hồi đầu năm, vì chi phí nguyên liệu, logistics và bảo hiểm y tế vẫn cao dù giá năng lượng đã giảm. Ở Anh, CPI tháng 11 ở 3,6% và BoE dự báo lạm phát đạt đỉnh khoảng 4% vào giữa năm 2027, thấp hơn mức khoảng 5% dự báo hồi tháng 11; giá dầu tăng trở lại vì Hormuz là rủi ro chính khiến lạm phát khó hạ nhanh."
+      "news": "CPI tháng 11 của Mỹ giảm 0,1% so với tháng trước và tăng 3,7% so với cùng kỳ, với CPI lõi tăng 0,2% theo tháng (2,9% theo năm), trong khi thước đo ưa thích của Fed là PCE lõi tháng 10 vẫn neo ở mức 3,3% so với cùng kỳ. Dù đà hạ nhiệt hàng hóa có tín hiệu tích cực, khảo sát CFO của Đại học Duke và các chi nhánh Fed cho thấy doanh nghiệp Mỹ vẫn dự kiến nâng giá 4,4% trong năm 2027. Với việc dầu Brent bật lên vùng $89 do xung đột Hormuz và Bab el-Mandeb, nguy cơ lạm phát chi phí đẩy quay trở lại là lý do chính khiến FOMC giữ lập trường thắt chặt."
     },
     {
       "icon": "🏦",
       "title": "Equities & Risk",
       "subtitle": "Mỹ đóng cửa 17/12 so với 16/12 · % tuần so với đóng cửa 10/12 · hợp đồng tương lai sáng 18/12",
-      "tag": "Nasdaq vọt +4,14%, SOX +8,65% · Futures điều chỉnh nhẹ sau KQKD Micron",
+      "tag": "Sau cú bứt phá 17/12 (S&P +3,19%, SOX +8,65%), Futures tối 18/12 phân hóa nhẹ trước Quadruple Witching",
       "tagClass": "green",
       "level": "7,196.60",
       "levelSmall": "S&P 500 · đóng cửa 17/12",
@@ -249,7 +248,7 @@ window.MACRO_DATA = {
       ],
       "rows": [
         {
-          "name": "S&P 500",
+          "name": "S&P 500 (đóng 17/12)",
           "day": "+3.19%",
           "dayClass": "up",
           "week": "+2.13%",
@@ -257,7 +256,7 @@ window.MACRO_DATA = {
           "live": "spx"
         },
         {
-          "name": "Nasdaq",
+          "name": "Nasdaq (đóng 17/12)",
           "day": "+4.14%",
           "dayClass": "up",
           "week": "+4.65%",
@@ -265,7 +264,7 @@ window.MACRO_DATA = {
           "live": "ndx"
         },
         {
-          "name": "Dow",
+          "name": "Dow (đóng 17/12)",
           "day": "+2.21%",
           "dayClass": "up",
           "week": "−0.36%",
@@ -273,7 +272,7 @@ window.MACRO_DATA = {
           "live": "dji"
         },
         {
-          "name": "Russell 2000",
+          "name": "Russell 2000 (đóng 17/12)",
           "day": "+2.34%",
           "dayClass": "up",
           "week": "+0.56%",
@@ -281,30 +280,30 @@ window.MACRO_DATA = {
           "live": "rut"
         },
         {
-          "name": "SOX",
+          "name": "SOX (đóng 17/12)",
           "day": "+8.65%",
           "dayClass": "up",
-          "week": "Đỉnh mới",
+          "week": "+15.75%",
           "weekClass": "up"
         },
         {
-          "name": "VIX (đóng 17/12)",
-          "day": "−14.26%",
-          "dayClass": "up",
-          "week": "20.38",
+          "name": "VIX (19:40 18/12: 20.73)",
+          "day": "+1.72%",
+          "dayClass": "down",
+          "week": "−18.61%",
           "weekClass": "up"
         }
       ],
-      "note": "",
-      "news": "Chứng khoán Mỹ bùng nổ phiên 17/12 với S&P 500 tăng 3,19% lên 7.196,60 điểm, Nasdaq tăng 4,14% (+971,68 điểm) lên 24.420,18 điểm và Dow tăng 2,21% (+1.057,37 điểm) lên 48.973,79 điểm khi nhóm bán dẫn dẫn sóng (SOX +8,65%, Nvidia +11,75% lên 137,77 USD) sau phiên điều trần tại Thượng viện của Bộ trưởng Thương mại Howard Lutnick làm dịu lo ngại siết thêm xuất khẩu chip AI. Tuy nhiên, sau giờ đóng cửa, dù Micron báo doanh thu quý 1 niên độ 2027 đạt 63,61 tỷ USD và dự báo quý 2 vượt ước tính, cảnh báo về áp lực nhu cầu khiến cổ phiếu MU giảm khoảng 5%, kéo hợp đồng tương lai Nasdaq 100 lùi 0,74% và S&P 500 lùi 0,37% sáng 18/12."
+      "note": "Đóng cửa Mỹ phiên 17/12; tuần so với 11/12. Futures lúc ~19:47 18/12: Dow +0.15%, S&P -0.06%, Nasdaq 100 -0.23%. Chứng khoán châu Âu tăng 0,38%–0,73%.",
+      "news": "Phố Wall vừa trải qua phiên hồi phục bùng nổ ngày 17/12 với S&P 500 tăng 3,19%, Nasdaq tăng 4,14% và chỉ số bán dẫn SOX vọt 8,65% lên 10.180 điểm. Bước sang chiều tối 18/12 (giờ VN), hợp đồng tương lai Mỹ chững lại và phân hóa nhẹ (Dow +0.15%, S&P -0.06%, Nasdaq 100 -0.23%) trong khi VIX nhích lên 20.73 (+1,72%), chịu tác động từ cảnh báo xuất khẩu của Micron, lợi suất 10Y sát 5% và phiên đáo hạn phái sinh quý (Quadruple Witching) tối nay. Tại châu Âu, các chỉ số đồng loạt xanh điểm (DAX +0,73%, STOXX 600 +0,67%, FTSE +0,38%) khi thị trường tiêu hóa xong chuỗi cuộc họp ngân hàng trung ương."
     },
     {
       "icon": "🛢️",
       "title": "Oil & Commodities",
       "subtitle": "Dầu, vàng ~07:25 18/12 so với tối 17/12 · % tuần so với sáng 11/12",
-      "tag": "Brent áp sát $90 (89.66) sau vụ Iran tấn công 8 tàu chở dầu",
+      "tag": "Brent lùi nhẹ về $89.02 (+4.87% tuần) · Vàng giảm về $3,658.43 trước áp lực lợi suất 5%",
       "tagClass": "red",
-      "level": "$89.66",
+      "level": "$89.02",
       "levelSmall": "Brent HĐ T2 · ~07:25 18/12",
       "cols": [
         "Tài sản",
@@ -314,39 +313,39 @@ window.MACRO_DATA = {
       "rows": [
         {
           "name": "WTI (HĐ T1)",
-          "day": "+0.94%",
-          "dayClass": "up",
-          "week": "+0.23%",
+          "day": "−0.63%",
+          "dayClass": "down",
+          "week": "+4.40%",
           "weekClass": "up",
           "live": "wti"
         },
         {
           "name": "Brent (HĐ T2)",
-          "day": "+1.51%",
-          "dayClass": "up",
-          "week": "−0.58%",
-          "weekClass": "down",
+          "day": "−0.71%",
+          "dayClass": "down",
+          "week": "+4.87%",
+          "weekClass": "up",
           "live": "brent"
         },
         {
           "name": "Vàng giao ngay",
-          "day": "+0.09%",
-          "dayClass": "up",
-          "week": "+0.78%",
-          "weekClass": "up",
+          "day": "−0.79%",
+          "dayClass": "down",
+          "week": "−1.88%",
+          "weekClass": "down",
           "live": "gold"
         }
       ],
-      "note": "",
-      "news": "Giá dầu tiếp tục bật tăng mạnh khi các nguồn tin an ninh hàng hải nói với Reuters rằng Iran đã tấn công ít nhất tám tàu chở dầu trên khắp Trung Đông trong vòng 24 giờ, trong đó IRGC tuyên bố hai tàu trúng thủy lôi phía đông eo biển Hormuz; Brent hợp đồng tháng 2 tiến lên 89.66 USD/thùng (+1.51%) và WTI hợp đồng tháng 1 đạt 81.19 USD/thùng (+0.94%). Vàng giao ngay giữ vững quanh 3687.69 USD/ounce (+0.09%) khi nhu cầu trú ẩn địa chính trị cân bằng lại áp lực từ lợi suất Mỹ sát 5%, còn Bitcoin lùi 1,40% về 45.141 USD."
+      "note": "Biến động ngày so với bản sáng 18/12; tuần so với bản tối 11/12. Bitcoin giao dịch quanh $44,466 (−1.50% ngày).",
+      "news": "Giá dầu điều chỉnh kỹ thuật nhẹ trong phiên chiều tối 18/12 với Brent quanh $89.02/thùng (−0.71%) và WTI ở $80.68/thùng (−0.63%), nhưng tính chung cả tuần vẫn tăng mạnh (+4.87% và +4.40%) do phần bù rủi ro địa chính trị tại eo biển Hormuz và Bab el-Mandeb duy trì ở mức cao. Ngược lại, vàng giao ngay lùi về $3,658.43/ounce (−0.79% ngày, −1.88% tuần) khi lợi suất UST 10Y bám sát 5% và DXY đứng trên 106 làm tăng chi phí cơ hội nắm giữ kim loại quý. Trong nhóm tài sản nhạy thanh khoản, Bitcoin giảm xuống quanh $44,466 (−1.50% so với bản sáng)."
     },
     {
       "icon": "🇻🇳",
       "title": "Asia / Việt Nam / EM",
       "subtitle": "VN-Index · NHNN · USD/VND · đóng cửa 17/12 so với 16/12 · % tuần so với 10/12",
-      "tag": "VN-Index 1.648,63 (−0,54%) · OMO 17/12 hút ròng sơ bộ ~3.316 tỷ · Tỷ giá TT kỷ lục 25.717",
+      "tag": "VN-Index 1.643,33 (−0,32%, rút chân >30đ) · OMO 18/12 hút ròng 9.881 tỷ · LNH ON giảm mạnh về 2,16%",
       "tagClass": "amber",
-      "level": "1,648.63",
+      "level": "1,643.33",
       "levelSmall": "VN-Index · đóng 17/12",
       "cols": [
         "Chỉ số",
@@ -355,46 +354,46 @@ window.MACRO_DATA = {
       ],
       "rows": [
         {
-          "name": "VN-Index (đóng 17/12)",
-          "day": "−0.54%",
+          "name": "VN-Index (đóng 18/12)",
+          "day": "−0.32%",
           "dayClass": "down",
-          "week": "−1.40%",
+          "week": "−1.01%",
           "weekClass": "down",
           "live": "vnindex"
         },
         {
-          "name": "USD/VND VCB giữa (23:00 17/12)",
-          "day": "26,100",
-          "dayClass": "flat",
-          "week": "+0.42%",
-          "weekClass": "down",
+          "name": "USD/VND VCB giữa (16:02 18/12)",
+          "day": "26,060",
+          "dayClass": "up",
+          "week": "0.00%",
+          "weekClass": "flat",
           "live": "usdvnd"
         },
         {
-          "name": "OMO ròng 17/12 (sơ bộ) · dư cầm cố",
-          "day": "≈ −3,316 tỷ",
+          "name": "OMO ròng 18/12 · dư cầm cố",
+          "day": "−9,881 tỷ",
           "dayClass": "down",
-          "week": "≈ 171,543 tỷ",
+          "week": "151,853 tỷ",
           "weekClass": "flat"
         },
         {
-          "name": "LNH qua đêm · 1 tháng (16/12)",
-          "day": "3.43%",
+          "name": "LNH qua đêm · 1 tháng (17/12)",
+          "day": "2.16%",
           "dayClass": "up",
-          "week": "7.62%",
-          "weekClass": "flat"
+          "week": "7.46%",
+          "weekClass": "down"
         }
       ],
-      "note": "",
-      "news": "Trước giờ mở cửa phiên thứ Sáu 18/12, VN-Index đứng ở 1.648,63 điểm (−0,54% phiên 17/12, giảm phiên thứ ba liên tiếp) với thanh khoản HOSE đạt gần 12.697 tỷ đồng và khối ngoại bán ròng 747 tỷ đồng, tập trung ở nhóm ngân hàng (TCB, ACB, VCB) và VIC trong khi mua ròng FPT 103 tỷ đồng. Trên thị trường mở phiên 17/12, NHNN không phát sinh khối lượng trúng thầu ở cả bốn kỳ hạn 7, 14, 28 và 91 ngày (bơm 0 tỷ đồng) trong khi có 3.315,97 tỷ đồng đáo hạn (1.909,65 tỷ kỳ hạn 7 ngày, 1.261,40 tỷ kỳ hạn 35 ngày và 144,92 tỷ kỳ hạn 91 ngày), tương ứng mức hút ròng sơ bộ khoảng 3.316 tỷ đồng và đưa số dư cầm cố từ 174.858,55 tỷ đồng (16/12) về ước tính 171.543 tỷ đồng. Lãi suất liên ngân hàng bình quân phiên 16/12 hạ nhiệt ở kỳ hạn ngắn với qua đêm 3,43% (−0,91 điểm %), 1 tuần 4,16% (−0,60), 1 tháng 7,62% (−0,74), riêng 2 tuần tăng lên 6,04% (+0,79), đồng thời giao dịch hoán đổi USD/VND tối đa 1 tỷ USD kỳ hạn 63 ngày có hiệu lực từ 17/12 giúp bổ sung khoảng 24.465 tỷ đồng thanh khoản. Tỷ giá trung tâm ngày 17/12 lập đỉnh mới 25.717 đồng/USD, Vietcombank niêm yết 25.910–26.290 đồng (mua chuyển khoản–bán ra) và vàng miếng SJC giữ ở 131,5–135,5 triệu đồng/lượng."
+      "note": "Tỷ giá TT NHNN 18/12: 25.725 (+8đ, đỉnh mới). VCB bán 26.250; SJC 132,0–136,0 tr (+0,5 tr). LNH 17/12: ON 2,16% (−1,27đ%), 1W 3,05%, 2W 3,35%, 1M 7,46%. Tín phiếu NHNN = 0.",
+      "news": "VN-Index trải qua phiên rung lắc mạnh ngày 18/12 khi có lúc giảm hơn 35 điểm về 1.613,25 trước khi lực cầu bắt đáy giúp chỉ số thu hẹp đà giảm còn −5,30 điểm (−0,32%) xuống 1.643,33 điểm (cả tuần −1,01%). Thanh khoản khớp lệnh trên HoSE tăng gần 30% lên 9.424 tỷ đồng (tổng giao dịch 13.510 tỷ) và khối ngoại đảo chiều mua ròng khoảng 105 tỷ đồng sau hai phiên bán ròng, trong khi nhóm dầu khí bứt phá (PVT +6,85%, BSR +5,52%, PVD +3,83%). Trên thị trường tiền tệ, phiên 18/12 NHNN cho vay cầm cố 4.246,21 tỷ đồng (741,73 tỷ kỳ hạn 28 ngày và 3.504,48 tỷ kỳ hạn 91 ngày ở lãi suất 4,50%) trong khi lượng đáo hạn đạt 14.127,45 tỷ, tương ứng hút ròng 9.881,24 tỷ đồng (cả tuần hút ròng ~15.170 tỷ) và đưa số dư OMO lưu hành về 151.852,86 tỷ đồng. Lãi suất liên ngân hàng ngày 17/12 phân hóa rõ rệt: kỳ hạn ngắn hạ nhiệt sâu (ON 2,16%, 1W 3,05%, 2W 3,35%) nhờ thanh khoản ngắn hạn dồi dào, nhưng kỳ hạn 1–6 tháng vẫn neo cao (1M 7,46%, 3M 8,17%, 6M 8,71%) phản ánh nhu cầu vốn vượt năm. Tỷ giá trung tâm NHNN lập đỉnh mới 25.725 đồng (+8 đồng), VCB niêm yết bán ra 26.250 đồng và vàng miếng SJC tăng lên 132,0–136,0 triệu đồng/lượng."
     },
     {
       "icon": "🌏",
       "title": "Asia Markets",
       "subtitle": "Nikkei & Kospi sáng 18/12 (~09:09 JST) · các thị trường khác đóng cửa 17/12 · % tuần so với 10/12",
-      "tag": "Nikkei 225 vượt 60.370 (+1,01%) trước giờ BOJ · CPI lõi Nhật nhảy lên 2,6%",
+      "tag": "Nikkei 225 vọt +1,20% lên 60.482 (+5,07% tuần) bất chấp BOJ nâng lãi suất lên 1,50%",
       "tagClass": "green",
-      "level": "60,370",
+      "level": "60,482",
       "levelSmall": "Nikkei 225 · sáng 18/12",
       "cols": [
         "Chỉ số",
@@ -403,51 +402,51 @@ window.MACRO_DATA = {
       ],
       "rows": [
         {
-          "name": "Nikkei 225 (sáng 18/12)",
-          "day": "+1.01%",
+          "name": "Nikkei 225 (đóng 18/12)",
+          "day": "+1.20%",
           "dayClass": "up",
-          "week": "+0.93%",
+          "week": "+5.07%",
           "weekClass": "up"
         },
         {
-          "name": "Kospi (sáng 18/12)",
-          "day": "−0.55%",
+          "name": "Kospi (đóng 18/12)",
+          "day": "−0.06%",
           "dayClass": "down",
-          "week": "−4.22%",
-          "weekClass": "down"
+          "week": "+1.70%",
+          "weekClass": "up"
         },
         {
-          "name": "Taiex (đóng 17/12)",
-          "day": "+1.18%",
+          "name": "Taiex (đóng 18/12)",
+          "day": "+0.44%",
           "dayClass": "up",
-          "week": "−1.58%",
+          "week": "+4.41%",
+          "weekClass": "up"
+        },
+        {
+          "name": "Hang Seng (đóng 18/12)",
+          "day": "+0.61%",
+          "dayClass": "up",
+          "week": "−0.99%",
           "weekClass": "down"
         },
         {
-          "name": "Hang Seng (đóng 17/12)",
-          "day": "−0.38%",
-          "dayClass": "down",
-          "week": "−2.46%",
-          "weekClass": "down"
-        },
-        {
-          "name": "Shanghai Composite (đóng 17/12)",
-          "day": "−0.17%",
-          "dayClass": "down",
-          "week": "−1.00%",
+          "name": "Shanghai Comp (đóng 18/12)",
+          "day": "+0.10%",
+          "dayClass": "up",
+          "week": "−0.26%",
           "weekClass": "down"
         }
       ],
-      "note": "",
-      "news": "Mở cửa sáng thứ Sáu 18/12, Nikkei 225 tăng 1,01% lên 60.370,19 điểm theo đà hưng phấn của nhóm công nghệ Mỹ dù lợi suất JGB kỳ hạn 10 năm đã vọt lên 2,709% sau khi dữ liệu vừa công bố cho thấy CPI lõi tháng 11 của Nhật Bản tăng tốc lên 2,6% YoY (cao nhất trong một năm, đúng dự báo, chủ yếu do năng lượng tăng 7,7% và hàng lâu bền tăng 4,3%). Ngược lại, Kospi mở cửa giảm 0,55% về 5.125,33 điểm khi cổ phiếu bộ nhớ chịu sức ép từ phản ứng giảm sau giờ của Micron. Tại Trung Quốc, PBOC ấn định tỷ giá tham chiếu nhân dân tệ ở 6,7087 (mạnh hơn dự báo lần đầu từ tháng 3) và bơm ròng 209 tỷ nhân dân tệ qua OMO ngày 17/12, nhưng đồng nhân dân tệ vẫn đối mặt phiên giảm thứ 11 liên tiếp."
+      "note": "Đóng cửa phiên 18/12 (giờ châu Á); % tuần tính so với đóng cửa thứ Sáu 11/12. Lợi suất JGB 10Y ở 2,70%.",
+      "news": "Chứng khoán châu Á khép tuần tích cực nhờ cú hích từ nhóm bán dẫn Mỹ và việc thị trường đã định giá trước quyết định của BOJ. Tại Nhật Bản, BOJ nâng lãi suất điều hành thêm 25 điểm cơ bản lên 1,50% — mức cao nhất 31 năm và là lần tăng thứ ba trong năm 2026 — nhưng Thống đốc Kazuo Ueda khẳng định điều kiện tài chính vẫn mang tính hỗ trợ, giúp Nikkei 225 tăng 1,20% lên 60.482,35 điểm (+5,07% cả tuần). Tại Trung Quốc, PBOC ấn định tỷ giá trung tâm nhân dân tệ ở 6,7060 — mạnh hơn kỳ vọng thị trường lần đầu tiên kể từ tháng 3 — giúp ổn định tâm lý để Hang Seng tăng 0,61% và Shanghai Composite nhích 0,10% trước thềm công bố LPR tháng 12 vào sáng thứ Hai."
     },
     {
       "icon": "🌍",
       "title": "FX — Majors",
       "subtitle": "~07:25 18/12 · % tuần so với sáng 11/12",
-      "tag": "USD/JPY ở 161.57 chờ quyết định BOJ · EUR/USD 1.0724 sau ECB",
+      "tag": "USD/JPY neo 161.48 sau đợt tăng lãi suất của BOJ · EUR/USD 1.0709 · GBP/USD 1.2797",
       "tagClass": "amber",
-      "level": "USD/JPY 161.57",
+      "level": "USD/JPY 161.48",
       "levelSmall": "~07:25 18/12",
       "cols": [
         "Cặp",
@@ -457,69 +456,69 @@ window.MACRO_DATA = {
       "rows": [
         {
           "name": "EUR/USD",
-          "day": "1.0724",
-          "dayClass": "flat",
-          "week": "−0.40%",
+          "day": "1.0709",
+          "dayClass": "down",
+          "week": "−1.06%",
           "weekClass": "down",
           "live": "eurusd"
         },
         {
           "name": "GBP/USD",
-          "day": "1.2781",
-          "dayClass": "flat",
-          "week": "−1.00%",
+          "day": "1.2797",
+          "dayClass": "up",
+          "week": "−1.21%",
           "weekClass": "down",
           "live": "gbpusd"
         },
         {
           "name": "USD/JPY",
-          "day": "161.57",
-          "dayClass": "flat",
-          "week": "+0.09%",
-          "weekClass": "down",
+          "day": "161.48",
+          "dayClass": "down",
+          "week": "+0.20%",
+          "weekClass": "up",
           "live": "usdjpy"
         }
       ],
-      "note": "",
-      "news": "Thị trường ngoại hối sáng 18/12 giao dịch thận trọng trước quyết định lãi suất của Ngân hàng Trung ương Nhật Bản (BOJ): USD/JPY giữ quanh 161.57 trong khi lợi suất trái phiếu chính phủ Nhật kỳ hạn 10 năm đã vượt 2,70%. EUR/USD ổn định ở 1.0724 sau khi ECB tăng lãi suất tiền gửi thêm 25 điểm cơ bản lên 2,75% để chặn áp lực lạm phát từ xung đột Iran, còn GBP/USD lùi về 1.2781 sau quyết định giữ nguyên lãi suất 4% đầy bất ngờ (tỷ lệ phiếu 5–4) của Ngân hàng Trung ương Anh (BoE)."
+      "note": "Tỷ giá lúc ~19:40 18/12; % tuần so với bản tối 11/12. AUD/USD ở 0,6464.",
+      "news": "Đồng yên Nhật hầu như đi ngang quanh USD/JPY 161.48 sau khi BOJ tăng lãi suất lên 1,50% đúng như dự báo và Thống đốc Ueda không đưa ra lộ trình cố định cho nhịp tăng tiếp theo, dù thừa nhận tỷ giá là nhân tố lớn với lạm phát. EUR/USD giao dịch quanh 1.0709 (giảm 1,06% cả tuần) dù ECB đã nâng lãi suất tiền gửi lên 2,75%, trong khi GBP/USD đứng ở 1.2797 sau khi BoE bất ngờ giữ nguyên lãi suất ở 4,00% với tỷ lệ bỏ phiếu 5–4. Diễn biến cho thấy chênh lệch lợi suất Mỹ với phần còn lại của G7 vẫn là lực kéo chủ đạo giữ đồng USD ở vùng cao."
     }
   ],
   "geoNews": {
     "title": "Địa chính trị · Tin quan trọng",
-    "window": "07:30 17/12 – 07:25 18/12/2026 (GMT+7) · 24 giờ gần nhất",
-    "sourceNote": "",
+    "window": "19:40 17/12 – 19:47 18/12/2026 (GMT+7) · 24 giờ gần nhất",
+    "sourceNote": "Tổng hợp địa chính trị 24h (Al Jazeera, UKMTO, Kpler, Hội đồng EU, Kyodo/NHK)",
     "items": [
       {
         "tag": "Iran – Hormuz",
         "tagClass": "oil",
-        "when": "17–18/12",
-        "headline": "Nguồn tin an ninh hàng hải: Iran tấn công ít nhất 8 tàu chở dầu trong 24 giờ — mức cao nhất từ đầu chiến sự",
-        "summary": "Theo Reuters và Al Jazeera, các nguồn tin an ninh hàng hải cho biết Iran đã đánh trúng ít nhất tám tàu chở dầu trên khắp khu vực Trung Đông trong vòng một ngày, trong khi hải quân IRGC xác nhận hai tàu đang chuyển tải dầu phía đông eo biển Hormuz trúng thủy lôi trong khuôn khổ “giai đoạn quản lý mới” đối với tuyến hàng hải này. Diễn biến đẩy giá dầu Brent lên 89,66 USD/thùng và kích hoạt lại lo ngại sốc nguồn cung năng lượng toàn cầu.",
-        "url": "https://www.reuters.com/business/energy/iran-hits-least-eight-oil-tankers-day-sources-say-2026-12-17/"
-      },
-      {
-        "tag": "Mỹ – Trung Quốc",
-        "tagClass": "geo",
-        "when": "17/12",
-        "headline": "Thượng viện Mỹ triệu tập Bộ trưởng Tài chính Bessent và Đại diện Thương mại Greer sau phiên điều trần gay gắt của Lutnick về chip AI",
-        "summary": "Trong phiên điều trần tại Ủy ban Ngân hàng Thượng viện ngày 17/12 về xuất khẩu chip AI và Nvidia sang Trung Quốc, Bộ trưởng Thương mại Howard Lutnick bác bỏ cáo buộc từ Bộ trưởng Tài chính Scott Bessent và đẩy trách nhiệm sang Bessent cùng USTR Jamieson Greer. Phố Wall lại đón nhận diễn biến này theo hướng tích cực vì giảm nguy cơ lập tức siết thêm xuất khẩu bán dẫn, trong khi trước đó Nhà Trắng khẳng định bữa tối Trump–Tập bên lề G20 Miami không làm thay đổi chính sách về Đài Loan hay chip.",
-        "url": "https://nypost.com/2026/12/17/us-news/senate-calling-scott-bessent-us-trade-rep-jamieson-greer-to-testify-after-lutnick-testimony/"
-      },
-      {
-        "tag": "Châu Âu – Năng lượng",
-        "tagClass": "macro",
-        "when": "17/12",
-        "headline": "ECB tăng lãi suất lần thứ ba lên 2,75% vì rủi ro lạm phát từ xung đột Iran",
-        "summary": "Ngân hàng Trung ương châu Âu (ECB) ngày 17/12 nâng lãi suất chủ chốt thêm 25 điểm cơ bản lên 2,75% nhằm ngăn cú sốc giá năng lượng từ chiến sự Trung Đông lan sang kỳ vọng lạm phát, tương phản rõ rệt với việc BoE giữ nguyên lãi suất ở 4% với tỷ lệ phiếu sít sao 5–4.",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-17/ecb-hikes-for-third-time-to-combat-iran-war-boost-to-inflation"
-      },
-      {
-        "tag": "Nhật Bản – BOJ",
-        "tagClass": "macro",
         "when": "18/12",
-        "headline": "CPI lõi Nhật Bản tháng 11 tăng vọt lên 2,6% ngay trước giờ BOJ ra quyết định lãi suất",
-        "summary": "Dữ liệu công bố sáng 18/12 cho thấy CPI lõi tháng 11 của Nhật Bản tăng tốc lên 2,6% so với cùng kỳ (cao nhất trong một năm, năng lượng tăng 7,7%), củng cố kỳ vọng Ngân hàng Trung ương Nhật Bản sẽ nâng lãi suất chính sách lên 1,50% — mức cao nhất trong 31 năm — ngay trong phiên hôm nay.",
-        "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+        "headline": "Iran tuyên bố phá vòng phong tỏa hải quân Mỹ tại Hormuz; UKMTO ghi nhận 10 vụ tấn công hàng hải trong tuần",
+        "summary": "Thư ký Hội đồng An ninh Quốc gia Tối cao Iran Mohsen Rezaei cho biết lực lượng vũ trang đã nhận lệnh phá vòng phong tỏa của Mỹ theo từng giai đoạn, sau khi IRGC tuyên bố đánh trúng 8 tàu chở dầu trong một ngày. Cơ quan UKMTO xác nhận 10 vụ tấn công tàu thuyền tại Vịnh Ba Tư, Biển Ả Rập và Biển Đỏ từ Chủ nhật (8 vụ nhằm vào tàu chở dầu), giữ giá dầu Brent neo cao quanh $89,02/thùng dù điều chỉnh nhẹ từ đỉnh $89,66.",
+        "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade"
+      },
+      {
+        "tag": "Biển Đỏ – Saudi",
+        "tagClass": "oil",
+        "when": "18/12",
+        "headline": "Sản lượng bốc xếp dầu thô của Ả Rập Xê Út qua tuyến Bab el-Mandeb giảm gần một nửa sau các vụ tấn công của Houthi",
+        "summary": "Theo dữ liệu theo dõi hàng hải của Kpler, lưu lượng bốc xếp dầu thô của Ả Rập Xê Út đi qua eo biển Bab el-Mandeb đã giảm gần 50% sau loạt vụ tấn công của lực lượng Houthi nhằm vào tàu liên quan đến Riyadh. Dù hành lang hàng hải vẫn duy trì mở nhờ tuyến đường ống sang Biển Đỏ, rủi ro gián đoạn kép tại cả Hormuz lẫn Bab el-Mandeb tiếp tục duy trì phần bù chiến tranh lớn trong giá dầu và cước vận tải.",
+        "url": "https://www.kpler.com/blog/bab-el-mandeb-saudi-crude-loadings-cut-roughly-in-half-after-houthi-attacks-on-saudi-linked-shipping----but-the-corridor-stays-open"
+      },
+      {
+        "tag": "EU – Nga · VN",
+        "tagClass": "geo",
+        "when": "18/12",
+        "headline": "EU chính thức thông qua gói trừng phạt thứ 22 với Nga, gia hạn đến 2029 và áp lệnh cấm giao dịch lên 63 định chế tài chính gồm cả nước thứ ba",
+        "summary": "Hội đồng Liên minh châu Âu thông qua gói trừng phạt thứ 22 bổ sung 163 danh mục, gia hạn khung trừng phạt kinh tế cốt lõi đến cuối năm 2029 và đóng băng tài sản thêm 6 ngân hàng Nga. Đáng chú ý, gói trừng phạt áp lệnh cấm giao dịch đối với 63 định chế tín dụng và tài chính tại Nga và các nước thứ ba — trong đó thông cáo nêu đích danh Kyrgyzstan, Serbia và Việt Nam — làm gia tăng rủi ro tuân thủ thanh toán quốc tế.",
+        "url": "https://www.business-standard.com/world-news/eu-adopts-22nd-sanctions-package-on-russia-extends-curbs-through-2029-126121800327_1.html"
+      },
+      {
+        "tag": "NHTW Toàn cầu",
+        "tagClass": "geo",
+        "when": "18/12",
+        "headline": "BOJ nâng lãi suất lên đỉnh 31 năm (1,50%) nối tiếp ECB (2,75%), xác lập chu kỳ lãi suất cao kéo dài toàn cầu",
+        "summary": "Chỉ 24 giờ sau khi ECB nâng lãi suất tiền gửi lần thứ ba trong năm lên 2,75% và BoE bất ngờ giữ nguyên ở 4,00%, Ngân hàng Trung ương Nhật Bản đã nâng lãi suất chính sách lên 1,50% — nhịp tăng ba lần trong một năm nhanh nhất từ năm 1989. Thống đốc Kazuo Ueda cảnh báo tác động từ chiến sự Trung Đông và đồng yên yếu khiến kiểm soát lạm phát khó khăn hơn, đồng thời mở ngỏ khả năng tăng tiếp.",
+        "url": "https://english.kyodonews.net/articles/-/94956"
       }
     ]
   },
@@ -565,74 +564,70 @@ window.MACRO_DATA = {
     ]
   },
   "comment": {
-    "badge": "Macro Eco · Nhận định",
-    "title": "Bản tin sáng T6 · 18/12/2026 · Khung tin 19:39 17/12 – 07:25 18/12/2026 (giờ VN)",
+    "badge": "MACRO ECO · NHẬN ĐỊNH TỐI",
+    "title": "Bản tin tối T6 · 18/12/2026 · Khung tin 07:25 – 19:47 18/12/2026 (giờ VN)",
     "paragraphs": [
-      "<strong>1) Fed.</strong> Dữ liệu đơn xin trợ cấp thất nghiệp lần đầu của Mỹ giảm xuống còn 181.000 đơn trong tối 17/12 tiếp tục xác nhận thị trường lao động chưa hề hạ nhiệt, qua đó giữ xác suất Fed tăng lãi suất 25 điểm cơ bản tại cuộc họp tháng 1/2027 trên CME FedWatch ở mức khoảng 82,5%. Xét theo lăng kính dòng tiền của Fed, khi ưu tiên chính sách vẫn nghiêng hẳn về kiểm soát lạm phát trong bối cảnh giá dầu Brent áp sát 90 USD/thùng, lãi suất thực cao đang đẩy lợi suất trái phiếu Kho bạc kỳ hạn 10 năm lên 4,987% (sát ngưỡng tâm lý 5,00%) và kỳ hạn 2 năm lên 4,809%. Trạng thái này có nghĩa là điều kiện tài chính qua kênh trái phiếu và chi phí vốn USD đang thắt chặt trở lại, ngay cả khi cổ phiếu công nghệ vừa có một phiên tăng rất mạnh nhờ yếu tố riêng của ngành bán dẫn.",
-      "<strong>2) Trump và Bộ Tài chính.</strong> Tâm điểm chính sách tại Washington trong 24 giờ qua là phiên điều trần căng thẳng của Bộ trưởng Thương mại Howard Lutnick trước Ủy ban Ngân hàng Thượng viện liên quan đến quản lý xuất khẩu chip AI sang Trung Quốc và mối liên hệ với Nvidia. Việc Lutnick công khai bác bỏ cáo buộc từ Bộ trưởng Tài chính Scott Bessent và đẩy trách nhiệm sang Bessent cùng Đại diện Thương mại Jamieson Greer đã khiến Thượng viện lập tức lên kế hoạch triệu tập hai quan chức này, bộc lộ sự rạn nứt nội bộ trong khối kinh tế–thương mại của chính quyền Trump. Tuy nhiên, Phố Wall lại giải tỏa áp lực bán nhóm bán dẫn vì kịch bản siết thêm ngay lập tức kiểm soát xuất khẩu chip chưa xảy ra, trong khi Nhà Trắng vẫn giữ nguyên lập trường về Đài Loan và công nghệ sau cuộc gặp bên lề G20 Miami giữa ông Trump và Chủ tịch Tập Cận Bình.",
-      "<strong>3) Việt Nam.</strong> Trước phiên giao dịch thứ Sáu 18/12, VN-Index đang đứng ở 1.648,63 điểm (−0,54% phiên 17/12, chuỗi ba phiên giảm liên tiếp) với thanh khoản HOSE ở mức thận trọng gần 12.697 tỷ đồng và khối ngoại tiếp tục bán ròng 747 tỷ đồng tập trung vào nhóm ngân hàng. Trên kênh điều hành tiền tệ, phiên 17/12 ghi nhận NHNN không bơm mới trên thị trường mở (trúng thầu 0 tỷ đồng ở cả bốn kỳ hạn 7, 14, 28 và 91 ngày) trong khi có 3.315,97 tỷ đồng đáo hạn, tương ứng mức hút ròng sơ bộ khoảng 3.316 tỷ đồng và kéo số dư cầm cố từ 174.858,55 tỷ đồng về ước tính 171.543 tỷ đồng; bù lại, lãi suất liên ngân hàng bình quân ngày 16/12 đã hạ rõ ở kỳ hạn ngắn (qua đêm 3,43%, 1 tuần 4,16%, 1 tháng 7,62%, riêng 2 tuần ở 6,04%) và giao dịch hoán đổi USD/VND tối đa 1 tỷ USD kỳ hạn 63 ngày bắt đầu phát huy tác dụng bổ sung thanh khoản VND. Theo chuỗi truyền dẫn từ Fed sang thị trường mới nổi, việc lợi suất 10 năm Mỹ áp sát 5% và DXY giữ trên 106 vẫn buộc NHNN phải ưu tiên neo ổn định tỷ giá (tỷ giá trung tâm lập đỉnh 25.717 đồng/USD, Vietcombank bán ra 26.290 đồng), qua đó thu hẹp dư địa nới lỏng tín dụng ngắn hạn và tiếp tục kìm hãm dòng vốn ngoại trên HOSE.",
-      "<strong>4) Nhật Bản.</strong> Nhật Bản là tâm điểm lớn nhất của phiên châu Á hôm nay khi dữ liệu vừa công bố sáng 18/12 cho thấy CPI lõi tháng 11 tăng tốc lên 2,6% so với cùng kỳ — mức cao nhất trong một năm và khớp dự báo, với giá năng lượng tăng 7,7% và hàng lâu bền tăng 4,3%. Con số này gần như khóa chặt kỳ vọng Ngân hàng Trung ương Nhật Bản (BOJ) sẽ nâng lãi suất lần thứ ba trong năm nay lên 1,50% (mức cao nhất trong 31 năm) vào trưa nay, đẩy lợi suất trái phiếu chính phủ Nhật kỳ hạn 10 năm lên 2,709%. Dù Nikkei 225 sáng nay mở cửa tăng 1,01% vượt mốc 60.370 điểm nhờ lực kéo từ cổ phiếu chip Mỹ, cặp USD/JPY quanh 161,57 có thể biến động rất mạnh tùy thuộc vào định hướng lãi suất năm 2027 của Thống đốc Ueda trong buổi họp báo chiều nay.",
-      "<strong>5) Trung Quốc.</strong> Thị trường Trung Quốc tiếp tục phân hóa với châu Á khi Shanghai Composite đóng cửa phiên 17/12 giảm 0,17% về 3.616,04 điểm và Hang Seng giảm 0,38% về 21.872,67 điểm do thiếu chất xúc tác tăng trưởng nội địa. Ngân hàng Nhân dân Trung Quốc (PBOC) đã phát tín hiệu bảo vệ tỷ giá rõ hơn khi ấn định tỷ giá tham chiếu nhân dân tệ ở 6,7087 (mạnh hơn ước tính thị trường lần đầu tiên kể từ tháng 3) đồng thời bơm ròng 209 tỷ nhân dân tệ qua thị trường mở ngày 17/12 để giữ thanh khoản cuối năm. Tuy vậy, sức ép từ chênh lệch lợi suất Mỹ–Trung mở rộng và đồng USD mạnh vẫn khiến đồng nhân dân tệ đối mặt chuỗi 11 phiên suy yếu liên tiếp, qua đó hạn chế khẩu vị rủi ro của dòng vốn quốc tế đối với nhóm cổ phiếu Đại lục và Hồng Kông.",
-      "<strong>6) Vĩ mô khác.</strong> Ngân hàng Trung ương châu Âu (ECB) tối 17/12 đã chính thức nâng lãi suất chủ chốt thêm 25 điểm cơ bản lên 2,75% — lần tăng thứ ba trong chu kỳ này — nhằm chặn trước tác động lan tỏa lạm phát từ giá năng lượng tăng vọt vì xung đột Iran, đối lập với động thái giữ nguyên lãi suất ở 4% đầy bất ngờ (phiếu bầu 5–4) của Ngân hàng Trung ương Anh (BoE). Trên thị trường năng lượng, thông tin từ các nguồn an ninh hàng hải cho biết Iran tấn công ít nhất tám tàu chở dầu trong 24 giờ đã đẩy dầu Brent lên 89,66 USD/thùng và WTI lên 81,19 USD/thùng, làm gia tăng rõ rệt rủi ro lạm phát chi phí đẩy toàn cầu trong quý 1/2027. Tại Phố Wall, bất chấp đà tăng bùng nổ của phiên chính thức (S&P 500 +3,19%, Nasdaq +4,14%, SOX +8,65%), phản ứng giảm khoảng 5% sau giờ của Micron dù doanh thu đạt 63,61 tỷ USD cho thấy định giá nhóm bán dẫn đang rất nhạy cảm với bất kỳ tín hiệu nào về tăng trưởng chậm lại.",
-      "<strong>7) Kịch bản 24–72 giờ.</strong> Kịch bản cơ sở (khoảng 50%): BOJ tăng lãi suất đúng dự báo lên 1,50% với giọng điệu thận trọng và không cam kết lộ trình tăng dồn dập, giúp USD/JPY biến động có kiểm soát quanh 159–162, lợi suất 10 năm Mỹ dao động giằng co sát ngưỡng 5,00%, dầu Brent giữ vùng 88–92 USD/thùng và VN-Index hồi phục kỹ thuật nhẹ theo tâm lý chứng khoán Mỹ nhưng vẫn bị cản bởi thanh khoản thấp và áp lực bán ròng của khối ngoại. Kịch bản tích cực (khoảng 25%): Căng thẳng tàu chở dầu quanh eo biển Hormuz không xuất hiện thêm vụ tấn công mới trong cuối tuần giúp dầu Brent hạ nhiệt về dưới 86 USD, lợi suất 10 năm Mỹ lùi khỏi 5,00% về vùng 4,85–4,90%, tạo điều kiện cho dòng tiền quay lại cổ phiếu châu Á và giúp VN-Index kiểm định lại vùng 1.665–1.675 điểm. Kịch bản tiêu cực (khoảng 25%): Xung đột tại Hormuz leo thang mạnh hơn kéo Brent vượt dứt khoát 92–95 USD/thùng đúng lúc BOJ phát tín hiệu diều hâu cho năm 2027, khiến lợi suất trái phiếu Mỹ và Nhật đồng loạt bứt phá (10Y Mỹ vượt 5,05%), kích hoạt nhịp bán chốt lời trên nhóm công nghệ Mỹ sau báo cáo Micron và tạo thêm áp lực lên tỷ giá USD/VND cũng như mốc hỗ trợ 1.630–1.640 điểm của VN-Index."
+      "1) Fed & lãi suất Mỹ (lăng kính dòng tiền): Mặt bằng giá vốn toàn cầu tiếp tục bị siết chặt khi Fed duy trì lập trường diều hâu sau đợt nâng lãi suất ngày 09/12 lên 4,00–4,25% và thị trường CME vẫn định giá khoảng 82,5% khả năng tăng thêm 25 điểm cơ bản vào cuối tháng 1/2027. Áp dụng chuỗi truyền dẫn dòng tiền từ kinh tế thực sang chính sách tiền tệ, số đơn xin trợ cấp thất nghiệp chỉ ở mức 181.000 cùng PCE lõi tháng 10 ở 3,3% và rủi ro giá dầu quanh $89 khiến ưu tiên số một của FOMC vẫn là ghìm kỳ vọng lạm phát thay vì hỗ trợ tăng trưởng. Hệ quả trực tiếp thể hiện trên thị trường trái phiếu khi lợi suất UST 10 năm neo ở 4.979% (áp sát ngưỡng tâm lý 5,00%) và kỳ hạn 2 năm ở 4.802%, đẩy lãi suất thực lên cao và giữ chỉ số DXY vững trên 106,14. Trong ngắn hạn 24–72 giờ, kịch bản cơ sở là UST 10Y dao động giằng co vùng 4,90–5,05% trong phiên đáo hạn phái sinh quý tối nay; kịch bản tích cực chỉ mở ra nếu lợi suất hạ nhiệt dưới 4,90% nhờ giá dầu dịu xuống, còn kịch bản bất lợi là lợi suất 10Y phá vỡ dứt khoát mốc 5,00% khiến điều kiện tín dụng và đòn bẩy toàn cầu thu hẹp nhanh hơn.",
+      "2) Trump, Bộ Tài chính & Thương mại: Căng thẳng giữa Nhà Trắng và Fed tiếp tục gia tăng khi Tổng thống Donald Trump công khai bày tỏ “thất vọng” đối với Chủ tịch Fed Kevin Warsh sau quyết định nâng lãi suất tháng 12 và tín hiệu siết thêm trong năm 2027. Ở chiều chính sách thương mại và công nghệ, Ủy ban Ngân hàng Thượng viện Mỹ đã triệu tập Bộ trưởng Tài chính Scott Bessent và Đại diện Thương mại Jamieson Greer sau phiên điều trần căng thẳng của Bộ trưởng Thương mại Howard Lutnick về quy định xuất khẩu chip AI. Sự kết hợp giữa rủi ro thuế quan, kiểm soát công nghệ và bất đồng chính trị xoay quanh tính độc lập của Fed làm tăng phần bù kỳ hạn trên đường cong lợi suất dài hạn của Mỹ (UST 30Y lên 5,377%), qua đó củng cố mặt bằng chi phí vốn cao hơn cho doanh nghiệp toàn cầu.",
+      "3) Việt Nam (VN-Index, NHNN OMO, LNH, Tỷ giá & Vàng): Thị trường chứng khoán trong nước khép lại tuần giao dịch đầy biến động khi VN-Index có lúc rơi hơn 35 điểm về 1.613,25 trong phiên 18/12 trước khi lực cầu bắt đáy giúp chỉ số rút chân, đóng cửa giảm nhẹ 5,30 điểm (−0,32%) xuống 1.643,33 điểm (cả tuần giảm 1,01%). Điểm sáng là thanh khoản khớp lệnh trên HoSE tăng gần 30% lên 9.424 tỷ đồng, khối ngoại đảo chiều mua ròng khoảng 105 tỷ đồng sau hai phiên xả mạnh, và nhóm dầu khí bứt phá theo giá dầu (PVT +6,85%, BSR +5,52%, PVD +3,83%). Trên kênh điều hành tiền tệ, phiên 18/12 NHNN cho vay cầm cố 4.246,21 tỷ đồng (gồm 741,73 tỷ kỳ hạn 28 ngày và 3.504,48 tỷ kỳ hạn 91 ngày ở lãi suất 4,50%/năm) trong khi lượng OMO đáo hạn đạt 14.127,45 tỷ, tương ứng hút ròng 9.881,24 tỷ đồng (cả tuần hút ròng khoảng 15.170 tỷ) và đưa số dư cầm cố lưu hành giảm về 151.852,86 tỷ đồng (tín phiếu lưu hành bằng 0). Lãi suất liên ngân hàng ngày 17/12 ghi nhận sự phân hóa rất rõ: kỳ hạn ngắn hạ nhiệt mạnh (qua đêm 2,16%, 1 tuần 3,05%, 2 tuần 3,35%) nhờ thanh khoản ngắn hạn dồi dào, nhưng kỳ hạn 1–6 tháng vẫn neo cao ở 7,46%–8,71% do nhu cầu vốn vượt năm. Theo kênh truyền dẫn Fed → USD → tỷ giá, việc DXY trên 106 và UST 10Y sát 5% tiếp tục tạo sức ép lên tỷ giá khi NHNN nâng tỷ giá trung tâm ngày 18/12 lên đỉnh mới 25.725 đồng (+8 đồng), VCB bán ra ở 26.250 đồng và vàng miếng SJC tăng lên 132,0–136,0 triệu đồng/lượng; đồng thời các ngân hàng cần theo dõi sát rủi ro tuân thủ sau khi gói trừng phạt thứ 22 của EU đề cập lệnh cấm giao dịch với một số định chế tại nước thứ ba gồm Việt Nam.",
+      "4) Nhật Bản (BOJ): Ngân hàng Trung ương Nhật Bản đã chính thức nâng lãi suất chính sách thêm 25 điểm cơ bản từ 1,25% lên 1,50% trong phiên 18/12 — mức cao nhất 31 năm và là lần tăng thứ ba trong năm 2026, đánh dấu nhịp thắt chặt nhanh nhất kể từ năm 1989. Tại buổi họp báo, Thống đốc Kazuo Ueda khẳng định điều kiện tài chính vẫn còn nới lỏng và BOJ sẽ tiếp tục điều chỉnh lãi suất nếu kinh tế và lạm phát diễn biến theo kịch bản cơ sở, đồng thời nhấn mạnh biến động tỷ giá yên và chiến sự Trung Đông là những rủi ro lớn cần giám sát chặt. Do quyết định đã được thị trường định giá trước và ông Ueda không cam kết tốc độ tăng cụ thể, đồng yên hầu như không tăng mạnh mà neo quanh USD/JPY 161.48 với lợi suất JGB 10 năm ở 2,70%, giúp Nikkei 225 bật tăng 1,20% lên 60.482,35 điểm (+5,07% cả tuần).",
+      "5) Trung Quốc: Ngân hàng Nhân dân Trung Quốc (PBOC) phát tín hiệu bảo vệ tỷ giá rõ rệt khi ấn định tỷ giá trung tâm nhân dân tệ ngày 18/12 ở mức 6,7060 — mạnh hơn kỳ vọng thị trường lần đầu tiên kể từ tháng 3 — nhằm chặn đà giảm tuần mạnh nhất sáu tháng của đồng nội tệ. Động thái ổn định tỷ giá giúp tâm lý cổ phiếu đại lục và Hồng Kông khởi sắc trở lại với Hang Seng tăng 0,61% lên 22.006,64 điểm và Shanghai Composite nhích 0,10% lên 3.619,74 điểm. Trọng tâm tiếp theo của thị trường Trung Quốc sẽ dồn vào kỳ công bố lãi suất cơ bản cho vay LPR kỳ hạn 1 năm và 5 năm vào sáng thứ Hai 21/12, nơi dư địa nới lỏng của Bắc Kinh tiếp tục bị ràng buộc bởi chênh lệch lợi suất lớn với đồng USD.",
+      "6) Vĩ mô khác (Châu Âu, Dầu, Vàng & Crypto): Tại châu Âu, bức tranh chính sách phân hóa khi ECB nâng lãi suất tiền gửi thêm 25 điểm cơ bản lên 2,75% (lần tăng thứ ba trong năm 2026) để ghìm dự báo lạm phát, trong khi Ngân hàng Trung ương Anh (BoE) bất ngờ giữ nguyên lãi suất ở 4,00% với tỷ lệ bỏ phiếu sát nút 5–4 nhưng vẫn bỏ ngỏ khả năng tăng vào tháng 2. Chứng khoán châu Âu phản ứng tích cực với DAX tăng 0,73% và STOXX 600 tăng 0,67%, còn đồng euro lùi nhẹ về 1,0709 USD. Trên thị trường hàng hóa, dầu Brent hạ nhiệt kỹ thuật về $89.02/thùng (−0,71%) và WTI về $80.68/thùng (−1,02%) nhưng vẫn tăng gần 5% trong tuần do rủi ro hàng hải tại Hormuz và Bab el-Mandeb; vàng giao ngay giảm gần 1% về $3,658.43/ounce trước áp lực lợi suất Mỹ sát 5%, còn Bitcoin giảm 3,43% xuống quanh $44,466.",
+      "7) Kịch bản 24–72 giờ tới (tổng hợp Vĩ mô & Địa chính trị): Ở kịch bản cơ sở, phiên đáo hạn phái sinh quý tại Mỹ tối 18/12 gây rung lắc kỹ thuật khi UST 10Y kiểm định quanh 4,95–5,02% và Brent dao động vùng $86–91, từ đó VN-Index bước vào đầu tuần sau với xu hướng tích lũy giằng co trong biên độ 1.620–1.665 điểm cùng dòng tiền phân hóa sang dầu khí và cổ phiếu hưởng lợi câu chuyện riêng. Ở kịch bản tích cực, nếu căng thẳng tàu dầu tại Hormuz không xuất hiện thêm sự cố mới cuối tuần và UST 10Y hạ nhiệt dưới 4,90%, áp lực tỷ giá USD/VND sẽ dịu lại, tạo điều kiện cho VN-Index hồi phục kiểm định vùng kháng cự 1.665–1.680 điểm. Ở kịch bản bất lợi, nếu Iran mở rộng phá phong tỏa tại Hormuz hoặc Houthi siết thêm tuyến Bab el-Mandeb đẩy Brent vượt $92–95, lợi suất UST 10Y có thể bứt phá dứt khoát trên 5,00% và kéo DXY lên vùng 107+, buộc NHNN duy trì mặt bằng lãi suất liên ngân hàng kỳ hạn trung cao và đẩy VN-Index kiểm định lại vùng hỗ trợ 1.600–1.615 điểm. Nội dung chỉ nhằm mục đích phân tích thông tin, không phải khuyến nghị đầu tư."
     ]
   },
   "trading": {
-    "badge": "Chiến lược Trading",
-    "title": "Chiến lược Trading · Sáng T6 18/12/2026",
-    "body": "<strong>Bối cảnh:</strong> Phiên Mỹ tăng bùng nổ nhờ nhóm chip (S&P 500 +3,19%, Nasdaq +4,14%, SOX +8,65%) nhưng hợp đồng tương lai sáng nay đang điều chỉnh nhẹ (Nasdaq 100 −0,74%) sau cảnh báo nhu cầu của Micron; trong khi đó, rủi ro vĩ mô lại tăng lên rõ rệt với lợi suất 10 năm Mỹ chạm 4,987%, dầu Brent áp sát 90 USD do Iran tấn công 8 tàu chở dầu và BOJ chuẩn bị công bố quyết định lãi suất trưa nay. <strong>Khung theo dõi cho Việt Nam (HOSE/HNX, khung swing):</strong> Phiên thứ Sáu 18/12 có khả năng xuất hiện nhịp hồi kỹ thuật đầu phiên theo hiệu ứng Phố Wall, nhưng đây chưa phải bối cảnh thuận lợi để mua đuổi hay tăng đòn bẩy khi tỷ giá trung tâm đang ở đỉnh 25.717 đồng, lợi suất Mỹ sát 5% và khối ngoại chưa dừng bán ròng. Nên ưu tiên quan sát phản ứng giá và thanh khoản quanh vùng 1.640–1.665 điểm của VN-Index, đặc biệt là diễn biến nhóm ngân hàng (TCB, VCB, ACB) và nhóm dầu khí–vận tải biển hưởng lợi ngắn hạn từ giá dầu tăng, đồng thời giữ tỷ trọng tiền mặt linh hoạt trước hai biến số lớn cuối tuần là thông điệp họp báo của BOJ và diễn biến an ninh tại eo biển Hormuz. <em>Đây là khung phân tích kịch bản thị trường, không phải khuyến nghị mua/bán.</em>"
+    "badge": "CHIẾN LƯỢC TRADING · GÓC NHÌN CẤU TRÚC",
+    "title": "Quản trị rủi ro cuối tuần quanh mốc 5,00% của UST 10Y và vùng rút chân 1.613–1.643 của VN-Index",
+    "body": "Phiên rút chân mạnh hơn 30 điểm kèm thanh khoản khớp lệnh tăng 30% và khối ngoại quay lại mua ròng 105 tỷ ngày 18/12 cho thấy lực cầu phòng thủ tại vùng 1.610–1.620 điểm của VN-Index vẫn hiện hữu. Tuy nhiên, hai biến số vĩ mô lớn nhất cho khung giao dịch swing 1–2 tuần tới vẫn đang ở trạng thái nhạy cảm là lợi suất UST 10Y áp sát 5,00% và rủi ro hàng hải tại eo biển Hormuz giữ giá dầu Brent gần $90, đồng thời tỷ giá trung tâm NHNN tiếp tục lập đỉnh mới 25.725 đồng. Do đó, chiến lược hợp lý theo cấu trúc thị trường hiện tại là ưu tiên giữ tỷ trọng tiền mặt chủ động, hạn chế mua đuổi trong các nhịp hồi kỹ thuật khi VN-Index tiệm cận vùng cản 1.660–1.675 điểm, và chỉ cân nhắc giải ngân thăm dò từng phần ở các nhịp kiểm định lại vùng hỗ trợ khi UST 10Y hạ nhiệt dưới 4,90% hoặc tỷ giá VCB bán ra ngừng leo thang. Về nhóm ngành, cổ phiếu dầu khí đang hưởng lợi trực tiếp từ phần bù rủi ro năng lượng nhưng cần quản trị rủi ro đảo chiều nhanh nếu tin tức Trung Đông hạ nhiệt cuối tuần, trong khi nhóm ngân hàng và chứng khoán cần theo dõi thêm độ bền của lãi suất liên ngân hàng kỳ hạn 1–3 tháng (hiện vẫn ở 7,46%–8,17%) trước khi xác nhận xu hướng mới. Không phải khuyến nghị đầu tư."
   },
-  "sources": "CNBC (báo giá trực tiếp ~07:25 18/12 & CPI Nhật Bản tháng 11), Reuters (Iran tấn công 8 tàu chở dầu, ECB, BOJ, Micron, chứng khoán Mỹ), Bloomberg (ECB tăng lãi suất lên 2,75%, phiên điều trần Lutnick, PBOC), Al Jazeera, New York Post, Economic Times, CME FedWatch, MNI, Vietcombank API, NHNN / Dữ Liệu Kinh Tế / Tỷ giá chợ đen, HOSE / Fili / Tin nhanh chứng khoán.",
+  "sources": "Nguồn dữ liệu: CNBC (lợi suất Mỹ, DXY, dầu Brent/WTI, vàng, ngoại hối, Bitcoin, chỉ số châu Á & châu Âu ~19:40 18/12/2026); HOSE & DFF.vn (VN-Index, thanh khoản & khối ngoại phiên 18/12); NHNN qua Dữ liệu Kinh tế & Tỷ giá Chợ Đen (OMO 18/12, LNH 17/12, tỷ giá trung tâm 18/12); Vietcombank (tỷ giá 16:02 18/12); SJC (11:25 18/12); Kyodo News, NHK World (BOJ nâng lãi suất lên 1,50%); Chatham Financial (ECB & BoE); Bloomberg/MNI (PBOC tỷ giá tham chiếu 6,7060); Al Jazeera, UKMTO, Kpler (Hormuz & Bab el-Mandeb); Hội đồng EU / Business Standard (gói trừng phạt thứ 22 với Nga). Chỉ nhằm mục đích tổng hợp thông tin vĩ mô, không phải khuyến nghị đầu tư.",
   "bottomLine": [
     {
-      "text": "S&P 500 +3,19% (7.196,60), Nasdaq +4,14%, SOX +8,65% nhờ điều trần Lutnick và trợ cấp thất nghiệp 181k; futures sáng 18/12 lùi nhẹ sau KQKD Micron.",
+      "text": "BOJ nâng lãi suất thêm 25bp lên 1,50% (đỉnh 31 năm, lần tăng thứ ba năm 2026); Nikkei 225 vẫn tăng +1,20% lên 60.482 (+5,07% tuần), USD/JPY neo 161,48.",
+      "tone": "warn"
+    },
+    {
+      "text": "UST 10Y giữ sát 5,00% (4.979%), 2Y 4.802%, DXY 106.14; Mỹ chuẩn bị bước vào phiên đáo hạn phái sinh quý (Quadruple Witching) tối 18/12.",
+      "tone": "neg"
+    },
+    {
+      "text": "VN-Index rút chân hơn 30 điểm đóng cửa 1.643,33 (−0,32%, tuần −1,01%), thanh khoản khớp lệnh +30% (9.424 tỷ), khối ngoại trở lại mua ròng ~105 tỷ; dầu khí dẫn sóng.",
       "tone": "pos"
     },
     {
-      "text": "UST 10Y vọt lên 4.987% áp sát mốc 5,00%, 2Y 4.809%, CME ~82,5% Fed tăng 25bp tháng 1; DXY 106.05.",
-      "tone": "neg"
-    },
-    {
-      "text": "Iran tấn công ít nhất 8 tàu chở dầu trong 24h đẩy Brent lên $89.66 và WTI $81.19; ECB nâng lãi suất lên 2,75%.",
-      "tone": "neg"
-    },
-    {
-      "text": "CPI lõi Nhật tháng 11 nhảy lên 2,6% ngay trước quyết định tăng lãi suất lên 1,50% của BOJ hôm nay; JP10Y 2.709%, Nikkei +1,01% (60.370).",
+      "text": "NHNN OMO 18/12 hút ròng 9.881 tỷ (bơm 4.246 tỷ kỳ hạn 28N/91N ở 4,50%, đáo hạn 14.127 tỷ; dư cầm cố 151.853 tỷ); LNH 17/12 ON giảm mạnh về 2,16% nhưng 1M vẫn 7,46%; tỷ giá TT đỉnh mới 25.725.",
       "tone": "warn"
     },
     {
-      "text": "Việt Nam: VN-Index 1.648,63 (−0,54%), khối ngoại −747 tỷ; OMO 17/12 hút ròng sơ bộ ~3.316 tỷ (dư ~171.543 tỷ); LNH 16/12 ON 3,43%; tỷ giá TT đỉnh 25.717.",
-      "tone": "warn"
+      "text": "Iran tuyên bố phá vòng phong tỏa Hormuz, Kpler ghi nhận dầu Saudi qua Bab el-Mandeb giảm gần 50%; Brent neo $89.02 (+4,87% tuần), vàng lùi về $3,658.43, BTC $44,466.",
+      "tone": "neg"
     }
   ],
   "catalysts": [
     {
-      "when": "18/12 ~10:00–13:30",
-      "what": "BOJ công bố quyết định lãi suất (dự báo tăng 25bp lên 1,50% — đỉnh 31 năm) và họp báo Thống đốc Ueda"
-    },
-    {
-      "when": "18/12 09:00–14:45",
-      "what": "Phiên giao dịch cuối tuần HOSE + cập nhật NHNN OMO 18/12 & lãi suất LNH 17/12"
-    },
-    {
       "when": "18/12 tối (giờ VN)",
-      "what": "Đáo hạn quyền chọn quý Mỹ (Quadruple Witching) & phản ứng phiên Mỹ với KQKD Micron"
+      "what": "Phiên đáo hạn quyền chọn quý Mỹ (Quadruple Witching) & kiểm định mốc 5,00% của lợi suất UST 10Y"
     },
     {
-      "when": "18–20/12",
-      "what": "Diễn biến an ninh hàng hải eo biển Hormuz sau loạt vụ tấn công 8 tàu chở dầu"
+      "when": "19–20/12 (cuối tuần)",
+      "what": "Diễn biến an ninh hàng hải tại eo biển Hormuz và Bab el-Mandeb sau tuyên bố phá phong tỏa của Iran"
     },
     {
-      "when": "21/12 sáng",
-      "what": "PBOC công bố lãi suất cơ bản cho vay LPR 1 năm & 5 năm tháng 12"
+      "when": "21/12 sáng (08:15 VN)",
+      "what": "PBOC công bố lãi suất cơ bản cho vay LPR kỳ hạn 1 năm & 5 năm tháng 12"
+    },
+    {
+      "when": "21–25/12",
+      "what": "Thanh khoản tiền đồng giai đoạn cận cuối năm trên kênh OMO & lãi suất LNH kỳ hạn 1–3 tháng tại Việt Nam"
     },
     {
       "when": "27–28/01/2027",
-      "what": "Cuộc họp FOMC tháng 1/2027 (CME định giá ~82,5% tăng 25bp lên 4,25–4,50%)"
+      "what": "Cuộc họp FOMC tháng 1/2027 (CME định giá ~82,5% khả năng tăng 25bp lên 4,25–4,50%)"
     }
   ],
   "footer": {
-    "left": "Macro Eco · Bản tin vĩ mô sáng · 18/12/2026",
-    "source": "Fed · U.S. Treasury · ECB · BOJ · NHNN · HOSE · Vietcombank/SJC — Không phải khuyến nghị đầu tư."
+    "left": "Macro Eco · Bản tin vĩ mô tối · 18/12/2026",
+    "source": "Fed · U.S. Treasury · ECB · BOJ · PBOC · NHNN · HOSE · Vietcombank/SJC — Không phải khuyến nghị đầu tư."
   }
 };
