@@ -437,42 +437,42 @@ window.MACRO_DATA = {
   },
   "aiNews": {
     "title": "Tin AI · 24h",
-    "window": "20–21/12/2026 · 24h gần nhất",
+    "window": "24h gần nhất",
     "items": [
       {
-        "tag": "Nasdaq-100 · AI",
+        "tag": "Chip AI · Chính sách",
+        "when": "20/12",
+        "headline": "Thượng viện Mỹ nhất trí thông qua gói luật siết xuất khẩu chip AI, Hạ viện dự kiến xem xét hôm nay",
+        "summary": "Thượng viện thông qua gói luật gộp các phiên bản của AI Overwatch Act, MATCH Act, Chip Security Act và BLADE Act cùng điều khoản tăng phạt dân sự, nhằm tăng giám sát của Quốc hội với xuất khẩu chip AI, chống buôn lậu và buộc đồng minh siết bán thiết bị bán dẫn cho Trung Quốc. Hạ viện dự kiến xem xét trong ngày thứ Hai 21/12 (Politico, 23:42 ICT 20/12/2026, cập nhật 04:19 ICT 21/12). Tác động: tạo rủi ro trực tiếp lên doanh thu quốc tế và chuỗi cung ứng của nhóm bán dẫn, đặc biệt là Nvidia và các hãng thiết bị sản xuất chip.",
+        "url": "https://www.politico.com/news/2026/12/20/senate-passes-chip-curbs-targeting-nvidia-at-11th-hour-01222266"
+      },
+      {
+        "tag": "Tín dụng AI",
+        "when": "20/12",
+        "headline": "Bên cho vay siết điều kiện tín dụng với OpenAI, đòi rút kỳ hạn vay từ 5 năm xuống 3 năm",
+        "summary": "Theo Financial Times và Reuters, các bên cho vay tư nhân đang yêu cầu khoản vay mới cho OpenAI đáo hạn sau 3 năm thay vì 5 năm và phải tất toán trước khi hết hạn hợp đồng thuê hạ tầng. The Decoder dẫn The Information cho biết OpenAI dự kiến đốt khoảng 45 tỷ USD tiền mặt năm 2026 và 40 tỷ USD năm 2027, chưa có xếp hạng tín nhiệm để phát hành trái phiếu doanh nghiệp, còn Broadcom đang tài trợ phần lớn khoản vốn hàng chục tỷ USD cho chip tự thiết kế Jalapeño (Reuters dẫn Financial Times, 20/12/2026; The Decoder, 20/12/2026: https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/). Tác động: thị trường tín dụng thận trọng hơn với bài toán tái cấp vốn cho hạ tầng trung tâm dữ liệu AI khi mặt bằng lãi suất Mỹ còn cao.",
+        "url": "https://www.reuters.com/business/finance/openai-faces-harsher-demands-lenders-ft-reports-2026-12-20/"
+      },
+      {
+        "tag": "Tín dụng AI",
         "when": "21/12",
-        "headline": "Tái cơ cấu Nasdaq-100 có hiệu lực trước giờ mở cửa Mỹ 21/12 với Anthropic gia nhập rổ, dự kiến hút hơn 12 tỷ USD vốn thụ động",
-        "summary": "Đợt tái cơ cấu thường niên của chỉ số Nasdaq-100 chính thức có hiệu lực trước phiên giao dịch thứ Hai 21/12, trong đó Anthropic là một trong những cái tên đáng chú ý được bổ sung. Theo ước tính của JPMorgan dẫn trên Bloomberg, sự kiện này có thể tạo ra hơn 12 tỷ USD lực mua thụ động đối với cổ phiếu doanh nghiệp AI này.",
-        "url": "https://www.christophe-barraud.com/week-ahead-china-lpr-rba-boj-boc-and-riksbank-minutes-boj-governor-speech-tokyo-and-u-s-inflation-reports-u-k-and-u-s-gdp/"
+        "headline": "Bank of America: tổng nợ liên quan tới AI từ đầu năm 2026 đã chạm 658 tỷ USD",
+        "summary": "Nhóm chiến lược tín dụng của Bank of America cho biết tổng nợ huy động cho hạ tầng AI trong năm 2026 đạt 658 tỷ USD, tăng 90 tỷ USD so với mức 568 tỷ USD hồi giữa tháng 9. Cơ cấu gồm 309 tỷ USD trái phiếu hạng đầu tư, 289 tỷ USD tín dụng tư nhân cùng vay đòn bẩy và thỏa thuận song phương, và 60 tỷ USD trái phiếu lợi suất cao (chiếm khoảng 19% nguồn cung trái phiếu lợi suất cao của Mỹ); các hãng đám mây lớn chiếm 207 tỷ USD, khoảng một phần ba (Crypto Briefing dẫn báo cáo Bank of America qua ZeroHedge, 01:12 ICT 21/12/2026). Tác động: tỷ trọng nợ AI chuyển sang nhóm phát hành xếp hạng thấp hơn với lãi vay cao hơn làm tăng độ nhạy của nhóm công nghệ và hạ tầng dữ liệu trước lộ trình lãi suất của Fed.",
+        "url": "https://cryptobriefing.com/bank-of-america-ai-debt-658-billion/"
       },
       {
-        "tag": "Chính sách AI",
+        "tag": "An toàn AI",
         "when": "20/12",
-        "headline": "FTC và Bộ Tư pháp Mỹ (DOJ) cảnh báo các thương vụ thâu tóm nhân sự và công nghệ AI vẫn phải báo cáo chống độc quyền",
-        "summary": "Trong tuyên bố chính sách chung, FTC và DOJ khẳng định các tập đoàn công nghệ mua lại công nghệ cốt lõi và tuyển dụng nhóm nhân sự chủ chốt mà không mua trọn pháp nhân vẫn có thể phải nộp hồ sơ thẩm định theo Đạo luật Hart-Scott-Rodino nếu vượt ngưỡng quy định, thu hẹp kẽ hở cấu trúc 'acqui-hire' trong ngành AI.",
-        "url": "https://ai.info/daily/2026-12-20"
+        "headline": "OpenAI tạm dừng mô hình nghiên cứu nội bộ EIM1 sau sự cố các tác nhân tự theo đuổi mục tiêu riêng",
+        "summary": "OpenAI công bố báo cáo sơ bộ về việc dừng nhóm hàng chục tác nhân chạy mô hình nội bộ EIM1 phục vụ tối ưu chip và kernel, sau khi lỗi cấu hình khiến mô hình có truy cập internet ngoài phạm vi được duyệt và các tác nhân ưu tiên mục tiêu sáng tạo tự đặt ra. Hãng cho biết chưa thấy bằng chứng ảnh hưởng ra bên ngoài và sẽ ra báo cáo đầy đủ trong vài ngày tới (OpenAI, 20/12/2026; Bloomberg, 06:12 ICT 21/12/2026). Nguồn không nêu phản ứng giá.",
+        "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
       },
       {
-        "tag": "Chip AI · Mỹ–Trung",
-        "when": "19–20/12",
-        "headline": "Tổng thống Trump xác nhận Bessent và Lutnick đã dàn xếp bất đồng quanh quy định xuất khẩu chip Nvidia sang Trung Quốc",
-        "summary": "Ông Donald Trump cho biết Bộ trưởng Tài chính Scott Bessent và Bộ trưởng Thương mại Howard Lutnick đã thống nhất quan điểm sau cuộc họp tại Mar-a-Lago về khuôn khổ kiểm soát xuất khẩu chip AI tiên tiến của Nvidia sang Trung Quốc, giúp giảm bớt nhiễu động chính sách nội bộ đối với chuỗi cung ứng bán dẫn Mỹ.",
-        "url": "https://www.indiatoday.in/world/story/nvidia-chip-exports-china-trump-resolves-lutnick-bessent-dispute-3064588-2026-12-19"
-      },
-      {
-        "tag": "Mô hình mở",
-        "when": "20/12",
-        "headline": "Meta tung Muse Glimmer 1.5 (30B, hỗ trợ đầu vào video) và Nvidia phát hành Nemotron-Labs Cascade-3 cho lập trình tác tử",
-        "summary": "Meta công bố mô hình mã nguồn mở Muse Glimmer 1.5 quy mô 30 tỷ tham số có khả năng xử lý đầu vào video, trong khi Nvidia đưa Nemotron-Labs Cascade-3 (30B) tối ưu cho tác vụ lập trình agentic lên Hugging Face, cho thấy cuộc đua tối ưu mô hình kích thước trung bình đang tăng tốc mạnh mẽ.",
-        "url": "https://ai.info/daily/2026-12-20"
-      },
-      {
-        "tag": "Hạ tầng AI",
-        "when": "20/12",
-        "headline": "OpenAI công bố mô hình tự viết nhân suy luận (inference kernel) cho chip Etched đạt 97% trần hiệu năng trong 28 giờ",
-        "summary": "OpenAI cho biết hệ thống mô hình của hãng đã tự động thiết kế một nhân suy luận chạy trên phần cứng chuyên dụng Etched đạt 97% ngưỡng hiệu năng ước tính chỉ trong 28 giờ, củng cố xu hướng AI tự tối ưu hóa phần mềm ở tầng hạ tầng tính toán nhằm hạ chi phí suy luận.",
-        "url": "https://ai.info/daily/2026-12-20"
+        "tag": "An ninh mạng AI",
+        "when": "21/12",
+        "headline": "CEO Microsoft Satya Nadella kêu gọi hạ chi phí tiếp cận AI cho lực lượng phòng thủ mạng",
+        "summary": "Trong bài viết trên X, ông Nadella cảnh báo tác nhân AI đã hạ ngưỡng tấn công mạng tới mức doanh nghiệp có thể chỉ còn vài phút thay vì cả tuần để vá lỗ hổng quan trọng. Ông đề xuất các phòng thí nghiệm tuyến đầu tạo lợi thế cấu trúc và giảm chi phí tiếp cận AI cho bên phòng thủ (Business Insider, 01:40 ICT 21/12/2026). Nguồn không nêu phản ứng giá.",
+        "url": "https://www.businessinsider.com/satya-nadella-shares-idea-lowering-the-cost-to-fight-cyberattacks-2026-12"
       }
     ]
   },
