@@ -2,8 +2,8 @@ window.MACRO_DATA = {
   "meta": {
     "title": "Macro Markets Dashboard",
     "subtitle": "Theo dõi hàng ngày · Lãi suất · Tỷ giá · Tài sản rủi ro · Châu Á",
-    "dateLabel": "T2 tối · 21/12/2026",
-    "asOf": "Bản tối · số liệu tính đến ~19:45 21/12/2026 (giờ VN)",
+    "dateLabel": "T3 sáng · 22/12/2026",
+    "asOf": "Bản sáng · số liệu tính đến ~07:23 22/12/2026 (giờ VN)",
     "schedule": "Lịch cập nhật: Sáng ~07:30 (T2–T7) · Tối ~19:30 (T2–T6)"
   },
   "cards": [
@@ -38,9 +38,9 @@ window.MACRO_DATA = {
         },
         {
           "name": "CME: tăng 25bp T1 (chờ PCE 23/12)",
-          "day": "~82.5%",
+          "day": "~84.0%",
           "dayClass": "down",
-          "week": "~81.5%",
+          "week": "~82.5%",
           "weekClass": "flat"
         },
         {
@@ -70,33 +70,30 @@ window.MACRO_DATA = {
       "title": "US Bond Yields",
       "cols": [
         "Chỉ số",
-        "Δ tối 21/12",
+        "Δ 21/12–sáng 22/12",
         "Δ tuần trước"
       ],
       "rows": [
         {
-          "name": "2Y UST (4.815%)",
-          "day": "−0.2bp",
-          "dayClass": "up",
+          "name": "2Y UST (4.858%)",
+          "day": "+4.1bp (vs 18/12)",
+          "dayClass": "down",
           "week": "+9bp",
-          "weekClass": "down",
-          "live": "ust2y"
+          "weekClass": "down"
         },
         {
-          "name": "10Y UST (4.995%)",
-          "day": "+1.6bp",
+          "name": "10Y UST (5.018%)",
+          "day": "+3.9bp (vs 18/12)",
           "dayClass": "down",
           "week": "+8bp",
-          "weekClass": "down",
-          "live": "ust10y"
+          "weekClass": "down"
         },
         {
-          "name": "2s10s (+18.0bp)",
-          "day": "+1.8bp",
+          "name": "2s10s (+16.0bp)",
+          "day": "−0.2bp (vs 18/12)",
           "dayClass": "flat",
           "week": "−1bp",
-          "weekClass": "down",
-          "live": "ust2s10s"
+          "weekClass": "down"
         }
       ]
     },
@@ -104,17 +101,16 @@ window.MACRO_DATA = {
       "title": "DXY",
       "cols": [
         "Chỉ số",
-        "% tối 21/12",
+        "% sáng 22/12",
         "% tuần trước"
       ],
       "rows": [
         {
-          "name": "DXY (106.15)",
-          "day": "−0.13%",
+          "name": "DXY (106.16)",
+          "day": "−0.13% (vs 18/12)",
           "dayClass": "up",
           "week": "+1.22%",
-          "weekClass": "down",
-          "live": "dxy"
+          "weekClass": "down"
         }
       ]
     },
@@ -205,48 +201,48 @@ window.MACRO_DATA = {
       "title": "Equities & Risk",
       "cols": [
         "Chỉ số",
-        "% ngày (18/12)",
+        "% ngày (21/12)",
         "% tuần trước"
       ],
       "rows": [
         {
-          "name": "S&P 500 (đóng 18/12: 7,301.33)",
-          "day": "+1.46%",
+          "name": "S&P 500 (đóng 21/12: 7,349.16)",
+          "day": "+0.66%",
           "dayClass": "up",
           "week": "+3.62%",
           "weekClass": "up"
         },
         {
-          "name": "Nasdaq (đóng 18/12: 24,888.18)",
-          "day": "+1.92%",
+          "name": "Nasdaq (đóng 21/12: 25,017.28)",
+          "day": "+0.52%",
           "dayClass": "up",
           "week": "+6.66%",
           "weekClass": "up"
         },
         {
-          "name": "Dow (đóng 18/12: 49,574.63)",
-          "day": "+1.23%",
+          "name": "Dow (đóng 21/12: 49,799.83)",
+          "day": "+0.45%",
           "dayClass": "up",
           "week": "+0.87%",
           "weekClass": "up"
         },
         {
-          "name": "Russell 2000 (đóng 18/12: 2,687.17)",
-          "day": "+0.72%",
+          "name": "Russell 2000 (đóng 21/12: 2,695.66)",
+          "day": "+0.32%",
           "dayClass": "up",
           "week": "+1.29%",
           "weekClass": "up"
         },
         {
-          "name": "SOX (đóng 18/12)",
-          "day": "+0.14%",
-          "dayClass": "up",
+          "name": "SOX (đóng 21/12: 10,125.62)",
+          "day": "−0.68%",
+          "dayClass": "down",
           "week": "+15.91%",
           "weekClass": "up"
         },
         {
-          "name": "VIX (đóng 18/12: 17.39)",
-          "day": "−14.67%",
+          "name": "VIX (đóng 21/12: 17.00)",
+          "day": "−2.24%",
           "dayClass": "up",
           "week": "−31.72%",
           "weekClass": "up"
@@ -257,33 +253,30 @@ window.MACRO_DATA = {
       "title": "Oil & Commodities",
       "cols": [
         "Tài sản",
-        "% tối 21/12",
+        "% sáng 22/12",
         "% tuần trước"
       ],
       "rows": [
         {
-          "name": "WTI HĐ T1 ($81.98 · đáo hạn 21/12)",
-          "day": "+0.90%",
+          "name": "WTI HĐ T2 ($81.83 · kỳ hạn chính)",
+          "day": "+0.20%",
           "dayClass": "down",
           "week": "+5.59%",
-          "weekClass": "down",
-          "live": "wti"
+          "weekClass": "down"
         },
         {
-          "name": "Brent HĐ T2 ($90.21)",
-          "day": "+0.21%",
+          "name": "Brent HĐ T2 ($90.61)",
+          "day": "+0.66% (vs 18/12)",
           "dayClass": "down",
           "week": "+6.04%",
-          "weekClass": "down",
-          "live": "brent"
+          "weekClass": "down"
         },
         {
-          "name": "Vàng COMEX ($3,656.70)",
-          "day": "−0.58%",
-          "dayClass": "down",
+          "name": "Vàng COMEX ($3,642.00)",
+          "day": "+0.17%",
+          "dayClass": "up",
           "week": "−1.91%",
-          "weekClass": "down",
-          "live": "gold"
+          "weekClass": "down"
         }
       ]
     },
@@ -331,19 +324,19 @@ window.MACRO_DATA = {
       "title": "Asia Markets",
       "cols": [
         "Chỉ số",
-        "% ngày",
+        "% phiên gần nhất",
         "% tuần trước"
       ],
       "rows": [
         {
-          "name": "Nikkei 225 (đóng 21/12: 61,438.76)",
-          "day": "+1.58%",
-          "dayClass": "up",
+          "name": "Nikkei 225 (mở 22/12: 61,437.57 · 21/12 +1.58%)",
+          "day": "0.00%",
+          "dayClass": "flat",
           "week": "+5.07%",
           "weekClass": "up"
         },
         {
-          "name": "Kospi (21/12: 5,290.34)",
+          "name": "Kospi (đóng 21/12: 5,290.34)",
           "day": "+2.72%",
           "dayClass": "up",
           "week": "+1.70%",
@@ -376,81 +369,78 @@ window.MACRO_DATA = {
       "title": "FX — Majors",
       "cols": [
         "Cặp",
-        "Mức tối 21/12",
+        "Mức sáng 22/12",
         "% tuần trước"
       ],
       "rows": [
         {
           "name": "EUR/USD",
-          "day": "1.0706",
-          "dayClass": "up",
+          "day": "1.0697",
+          "dayClass": "flat",
           "week": "−1.47%",
-          "weekClass": "down",
-          "live": "eurusd"
+          "weekClass": "down"
         },
         {
           "name": "GBP/USD",
-          "day": "1.2785",
-          "dayClass": "up",
+          "day": "1.2767",
+          "dayClass": "down",
           "week": "−1.41%",
-          "weekClass": "down",
-          "live": "gbpusd"
+          "weekClass": "down"
         },
         {
           "name": "USD/JPY",
-          "day": "161.56",
-          "dayClass": "up",
+          "day": "161.73",
+          "dayClass": "down",
           "week": "+0.39%",
-          "weekClass": "down",
-          "live": "usdjpy"
+          "weekClass": "down"
         }
       ]
     }
   ],
   "geoNews": {
     "title": "Địa chính trị · Tin quan trọng",
-    "window": "19:50 20/12 – 19:45 21/12/2026 (GMT+7) · 24 giờ gần nhất",
-    "sourceNote": "Tổng hợp địa chính trị 24h (UKMTO/Reuters qua Jerusalem Post, CENTCOM qua Israel National News, Arab News/SPA, Reuters/AFP qua Express Tribune & Al Jazeera, Không quân Ukraine qua Ukrainska Pravda & RBC-Ukraine, DW qua Inquirer, Bộ Ngoại giao Trung Quốc, Roll Call, Guardian)",
+    "window": "07:30 21/12 – 07:23 22/12/2026 (GMT+7) · 24 giờ gần nhất",
+    "sourceNote": "Tổng hợp địa chính trị 24h (BBC Verify/UKMTO, UANI, Roll Call/Reuters/Axios, Jerusalem Post, Arab News/SPA, Reuters Trung Đông)",
     "items": [
       {
         "tag": "Iran – Hormuz",
         "tagClass": "oil",
-        "when": "21/12 · UKMTO (Reuters đăng 03:27 giờ Jerusalem ≈ 08:27 ICT, cập nhật 08:34 ≈ 13:34 ICT); CENTCOM 11:23 ICT",
-        "headline": "UKMTO ghi nhận một tàu hàng rời và một tàu chở dầu bị vật thể lạ tấn công gây cháy tại eo biển Hormuz; CENTCOM cho biết đã chuyển hướng 174 tàu trong chiến dịch phong tỏa Iran",
-        "summary": "Cơ quan Tác chiến Thương mại Hàng hải Anh (UKMTO) cho biết trong hai vụ việc riêng biệt tại eo biển Hormuz, thuyền trưởng một tàu hàng rời báo bị vật thể lạ đánh trúng mạn phải phía đuôi gây cháy, còn thuyền trưởng một tàu chở dầu báo bị đánh trúng mũi tàu gây cháy và đã được dập tắt, không có thương vong hay sự cố môi trường. Trước đó, Bộ Tư lệnh Trung tâm Mỹ (CENTCOM) cập nhật tính đến 20/12 lực lượng Mỹ đã chuyển hướng 174 tàu thương mại, vô hiệu hóa 7 tàu cố vượt phong tỏa và cho 122 tàu đi qua vì lý do nhân đạo. Rủi ro an ninh hàng hải tại Hormuz vì thế vẫn neo cao, giữ Brent quanh $90/thùng.",
-        "url": "https://www.jpost.com/middle-east/article-918828"
+        "when": "21/12 · BBC Verify (dữ liệu UKMTO) & UANI",
+        "headline": "Số vụ tấn công tàu thuyền tại eo biển Hormuz lập kỷ lục tuần mới với ít nhất 13 tàu bị đánh trúng; thêm tàu chở dầu trúng vật thể lạ ngoài khơi Oman",
+        "summary": "Phân tích của BBC Verify từ dữ liệu UKMTO cho thấy ít nhất 13 tàu thương mại — phần lớn là tàu chở dầu — đã bị tấn công quanh eo biển Hormuz trong tuần 14–20/12, mức cao nhất theo tuần kể từ khi xung đột Mỹ–Israel với Iran bùng phát tháng 2. Sang ngày 21/12, các vụ tấn công tiếp diễn gồm tàu hàng rời và tàu chở dầu bị đánh trúng gây cháy, trong đó có một tàu chở dầu bị trúng vật thể lạ cách Sohar (Oman) 8 hải lý; trong khi Mỹ duy trì phong tỏa hải quân và đã chuyển hướng 174 tàu (UANI/CENTCOM). Dù dòng dầu qua Hormuz chưa đứt gãy hoàn toàn, phần bù rủi ro hàng hải vẫn neo Brent quanh $90,6/thùng.",
+        "url": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o"
+      },
+      {
+        "tag": "Mỹ – Iran",
+        "tagClass": "oil",
+        "when": "21/12 · Cập nhật quân sự khu vực eo biển Hormuz",
+        "headline": "Quân đội Iran tuyên bố bắn hạ hai UAV của Mỹ gần eo biển Hormuz giữa lúc chiến dịch phong tỏa và hộ tống tàu dầu tiếp diễn",
+        "summary": "Quân đội Iran ngày 21/12 tuyên bố đã bắn hạ hai thiết bị bay không người lái của Mỹ gồm một chiếc MQ-1C Gray Eagle ở phía đông và một chiếc MQM-170 ở phía tây eo biển Hormuz, đồng thời công bố hình ảnh mảnh vỡ. Diễn biến này xảy ra ngay khi Washington đẩy mạnh hộ tống các đoàn tàu dầu qua Vịnh Ba Tư và duy trì lệnh phong tỏa xuất khẩu dầu của Tehran, khiến nguy cơ va chạm quân sự trực tiếp Mỹ–Iran và phí bảo hiểm chiến tranh hàng hải tiếp tục ở mức cao.",
+        "url": "https://www.unitedagainstnucleariran.com/analysis/iran-shipping-update-december-21-2026"
+      },
+      {
+        "tag": "Mỹ – Trung · Chip AI",
+        "tagClass": "tech",
+        "when": "21/12 · 18:40 ET (06:40 ICT 22/12) · Roll Call / Reuters / Axios",
+        "headline": "Hạ viện Mỹ thông qua với tỷ lệ 331–0 gói luật siết xuất khẩu chip AI và thiết bị bán dẫn sang Trung Quốc, chuyển lên bàn Tổng thống Trump ký",
+        "summary": "Hạ viện Mỹ tối 21/12 (giờ Mỹ) đã thông qua với tỷ lệ áp đảo 331–0 theo thủ tục rút gọn gói luật kiểm soát xuất khẩu chip AI tiên tiến và thiết bị sản xuất bán dẫn sang Trung Quốc do Chủ tịch Ủy ban Tình báo Thượng viện Tom Cotton đề xuất, sau khi Thượng viện thông qua theo đồng thuận sáng 20/12. Đạo luật gộp nhiều biện pháp từng nằm trong dự luật NDAA tài khóa 2027 đang bị đình trệ và ngay lập tức gây sức ép lên nhóm thiết bị bán dẫn Mỹ (SOX −0,68%, AMAT −3,20%, LRCX −3,07%) dù Phố Wall chung vẫn tăng điểm.",
+        "url": "https://www.rollcall.com/2026/12/21/chips-export-package-cleared-for-trumps-signature"
       },
       {
         "tag": "Saudi – Houthi",
         "tagClass": "oil",
-        "when": "20–21/12 · Arab News 02:38 giờ Ả Rập ≈ 06:38 ICT 21/12 (cập nhật 12:35 ≈ 16:35 ICT)",
-        "headline": "Houthi tấn công cầu cảng Jazan khiến 1 người chết, 2 người bị thương; nhóm này nhận tấn công cơ sở khí đốt Jeddah và một trạm bơm trên đường ống Đông – Tây của Saudi Arabia",
-        "summary": "Một nguồn tin Bộ Năng lượng Saudi Arabia cho biết một công nhân người Philippines đã thiệt mạng và hai người khác bị thương khi một vật thể phóng thù địch đánh trúng cầu cảng tại cảng Jazan hôm Chủ nhật 20/12, và liên quân do Saudi Arabia dẫn đầu xác định Houthi là thủ phạm. Trước đó, UAV của Houthi đã tấn công cơ sở khí dầu mỏ hóa lỏng của Công ty Khí đốt Khazeen tại Jeddah, điều mà liên quân xác nhận và tuyên bố sẽ đáp trả cứng rắn. Houthi còn tuyên bố tấn công cảng Jazan và một trạm bơm trên tuyến ống dầu Đông – Tây, nhưng giới chức Saudi chưa xác nhận hai tuyên bố này. Diễn biến làm tăng nguy cơ gián đoạn kép đối với cả Hormuz lẫn hành lang xuất khẩu dầu của Saudi qua Biển Đỏ.",
-        "url": "https://www.arabnews.com/saudi-arabia/one-dead-two-injured-in-houthi-attack-on-jazan-port-3017215"
+        "when": "20–21/12 · Arab News / UANI",
+        "headline": "Rủi ro hạ tầng năng lượng Saudi Arabia duy trì cao sau vụ Houthi tấn công cầu cảng Jazan làm 1 người chết và đe dọa tuyến Biển Đỏ",
+        "summary": "Bộ Năng lượng Saudi Arabia xác nhận một công nhân thiệt mạng và hai người bị thương trong vụ tấn công bằng vật thể phóng nhằm vào cầu cảng Jazan mà liên quân do Riyadh dẫn đầu cáo buộc Houthi thực hiện, nối tiếp các tuyên bố nhắm vào cơ sở khí đốt Jeddah và đường ống Đông–Tây. Báo cáo vận tải biển ngày 21/12 của UANI cảnh báo mối đe dọa từ Houthi tại Biển Đỏ đang gia tăng trở lại song song với điểm nóng Hormuz, làm tăng rủi ro gián đoạn chuỗi cung ứng năng lượng.",
+        "url": "https://www.unitedagainstnucleariran.com/analysis/iran-shipping-update-december-21-2026"
       },
       {
-        "tag": "Nga – Ukraine",
-        "tagClass": "geo",
-        "when": "21/12 · Không quân Ukraine 07:30 giờ Kyiv ≈ 12:30 ICT (Ukrainska Pravda 07:41 ≈ 12:41 ICT)",
-        "headline": "Nga phóng 126 UAV vào Ukraine trong đêm 20–21/12, phòng không Ukraine bắn hạ hoặc chế áp 101 chiếc",
-        "summary": "Theo Không quân Ukraine, Nga đã phóng 126 UAV tấn công gồm Shahed (113 chiếc chạy bằng động cơ phản lực), Gerbera cùng UAV mồi nhử Parodiya vào đêm 20 rạng sáng 21/12, xuất phát từ Oryol, Millerovo và Hvardiiske thuộc Crimea. Tính đến 07:30 giờ địa phương, lực lượng phòng không đã bắn hạ hoặc chế áp 101 UAV, trong đó có 88 Shahed phản lực; UAV đã đánh trúng 10 địa điểm và mảnh vỡ rơi tại 5 địa điểm khác. Xung đột Nga – Ukraine tiếp tục là nguồn rủi ro địa chính trị song song với Trung Đông trong tuần lễ Giáng sinh.",
-        "url": "https://www.pravda.com.ua/eng/news/2026/12/21/8068674/"
-      },
-      {
-        "tag": "Trung Quốc – Nhật – Đài Loan",
-        "tagClass": "geo",
-        "when": "21/12 · DW/Inquirer 16:03 giờ Philippines ≈ 15:03 ICT; họp báo Bộ Ngoại giao TQ cập nhật 18:10 giờ Bắc Kinh ≈ 17:10 ICT",
-        "headline": "Trung Quốc yêu cầu Nhật Bản “ngừng vượt lằn ranh” sau thỏa thuận khung kinh tế Nhật – Đài Loan và cảnh báo về kế hoạch tăng chi tiêu quốc phòng của Tokyo",
-        "summary": "DW ngày 21/12 đưa tin Trung Quốc phản ứng gay gắt với việc Nhật Bản ký thỏa thuận khung kinh tế mới với Đài Loan (về bán dẫn, AI và khả năng chống chịu chuỗi cung ứng), yêu cầu Tokyo “ngừng vượt lằn ranh” và ngừng thách thức tuyên bố chủ quyền của Bắc Kinh đối với hòn đảo; nhà phân tích International Crisis Group nhận định Bắc Kinh coi đây là “lằn ranh đỏ”. Cùng ngày, người phát ngôn Bộ Ngoại giao Trung Quốc Quách Gia Khôn chỉ trích kế hoạch nâng chi tiêu quốc phòng thêm 54% lên mức kỷ lục của Nhật, cho rằng động thái này vi phạm chính sách “chuyên thủ quốc phòng” và kêu gọi cộng đồng quốc tế ngăn chặn nỗ lực “tái quân sự hóa” của Nhật. Căng thẳng Trung – Nhật tiếp tục là yếu tố rủi ro với đồng yên, chuỗi cung ứng bán dẫn và tâm lý thị trường châu Á.",
-        "url": "https://globalnation.inquirer.net/353381/china-warns-japan-to-stop-crossing-the-line-on-taiwan"
-      },
-      {
-        "tag": "Mỹ – Quốc hội · Chip",
-        "tagClass": "policy",
-        "when": "21/12 · Roll Call 06:24 giờ ET ≈ 18:24 ICT; Guardian cập nhật 07:24 ET ≈ 19:24 ICT",
-        "headline": "Hạ viện Mỹ dự kiến bỏ phiếu trong ngày 21/12 (giờ Mỹ) về gói luật siết kiểm soát xuất khẩu chip tiên tiến sang Trung Quốc mà Thượng viện đã thông qua",
-        "summary": "Sau khi Thượng viện Mỹ thông qua hôm Chủ nhật gói luật gộp các đề xuất AI Overwatch Act, Chip Security Act và MATCH Act, Hạ viện dự kiến xem xét gói này vào thứ Hai 21/12 theo thủ tục rút gọn (suspension of the rules), vốn đòi hỏi đa số 2/3. Dự luật sẽ trao cho Quốc hội quyền giám sát xuất khẩu chip tiên tiến, buộc doanh nghiệp truy vết chip để chống buôn lậu và yêu cầu đồng minh hạn chế bán thiết bị sản xuất chip cho Trung Quốc, trong đó có máy quang khắc DUV của ASML. Tính đến tối 21/12 giờ Việt Nam (sáng giờ Mỹ), kết quả bỏ phiếu chưa được công bố; nếu được thông qua, gói luật sẽ được trình Tổng thống Trump ký ban hành.",
-        "url": "https://www.rollcall.com/2026/12/21/this-week-house-seeks-to-wrap-up-its-year-with-curbs-on-chip-exports-to-china/"
+        "tag": "Trung Đông · Gaza",
+        "tagClass": "conflict",
+        "when": "21/12 · Reuters",
+        "headline": "Đạn pháo Israel đánh trúng kho hàng Liên Hợp Quốc tại Gaza làm 3 người thiệt mạng, giữ căng thẳng Levant song hành cùng điểm nóng Vịnh Ba Tư",
+        "summary": "Lực lượng phòng vệ dân sự Gaza ngày 21/12 cho biết đạn pháo của Israel đã đánh trúng một kho hàng của Liên Hợp Quốc tại dải Gaza khiến ba người thiệt mạng. Diễn biến giao tranh dai dẳng tại Gaza cùng các điểm nóng Hormuz và Biển Đỏ cho thấy mặt bằng rủi ro địa chính trị Trung Đông chưa có dấu hiệu hạ nhiệt rõ rệt trước kỳ nghỉ cuối năm.",
+        "url": "https://www.reuters.com/world/middle-east/israeli-shells-hit-un-warehouse-gaza-killing-three-gaza-civil-defence-says-2026-12-21/"
       }
     ]
   },
@@ -496,54 +486,50 @@ window.MACRO_DATA = {
     ]
   },
   "comment": {
-    "badge": "MACRO ECO · NHẬN ĐỊNH TỐI",
-    "title": "Bản tin tối T2 · 21/12/2026 · VN-Index giảm 1,50% về 1.618,66 khi khối ngoại bán ròng 765 tỷ, UST 10Y áp sát 5,00% và Trung Đông tiếp tục nóng",
+    "badge": "MACRO ECO · NHẬN ĐỊNH SÁNG",
+    "title": "Bản tin sáng T3 · 22/12/2026 · UST 10Y vượt mốc 5,00% lên 5,018%, S&P 500 tăng phiên thứ tư và Hạ viện Mỹ thông qua luật siết chip sang Trung Quốc",
     "paragraphs": [
-      "1) Fed và truyền dẫn dòng tiền USD: Bước sang buổi tối thứ Hai 21/12/2026, trọng tâm của thị trường toàn cầu vẫn là lộ trình lãi suất của Cục Dự trữ Liên bang Mỹ, khi Fed duy trì lãi suất quỹ liên bang ở 4,00–4,25% sau đợt tăng ngày 09/12 và thị trường CME vẫn định giá khoảng 82,5% khả năng tăng thêm 25 điểm cơ bản tại kỳ họp tháng 1/2027. Bằng chứng từ dữ liệu cho thấy áp lực lạm phát chưa giảm đủ để Fed xoay trục, với PCE lõi ở 3,3%, PCE toàn phần ở 3,8% và đơn xin trợ cấp thất nghiệp chỉ 181 nghìn, trong khi giá dầu Brent vẫn neo trên $90/thùng vì rủi ro Trung Đông. Các kênh truyền dẫn thể hiện rõ trên thị trường trái phiếu khi lợi suất UST 10 năm tối nay nhích thêm khoảng 1,6 điểm cơ bản lên 4,995%, gần như chạm ngưỡng tâm lý 5,00%, còn UST 2 năm đi ngang ở 4,815%, khiến chênh lệch 2s10s nới lên khoảng 18 điểm cơ bản; chỉ số DXY dù giảm nhẹ 0,13% vẫn đứng cao ở 106,15. Trong 24–72 giờ tới, kịch bản cơ sở là lợi suất 10 năm dao động sát vùng 4,95–5,05% trước báo cáo PCE lõi và GDP quý III của Mỹ tối 23/12 (20:30 giờ VN); kịch bản tích cực mở ra nếu PCE lõi thấp hơn dự báo +0,2% theo tháng giúp lợi suất lùi dưới 4,90%, còn kịch bản bất lợi là giá dầu tiếp tục leo thang đẩy lợi suất vượt dứt khoát 5,00% và làm điều kiện tài chính toàn cầu thắt chặt thêm.",
-      "2) Chính quyền Trump và Bộ Tài chính Mỹ: Tâm điểm chính sách tại Washington trong 24 giờ qua chuyển sang Quốc hội, nơi Hạ viện Mỹ dự kiến bỏ phiếu ngay trong ngày thứ Hai 21/12 (giờ Mỹ) về gói luật siết kiểm soát xuất khẩu chip tiên tiến sang Trung Quốc mà Thượng viện đã thông qua hôm Chủ nhật, sau khi dự luật quốc phòng NDAA bị chặn cuối tuần trước. Gói luật gộp các đề xuất AI Overwatch Act, Chip Security Act và MATCH Act, dự kiến được xem xét theo thủ tục rút gọn đòi hỏi đa số 2/3, và tính đến tối nay giờ Việt Nam kết quả bỏ phiếu chưa được công bố. Ở chiều ngân sách, Bộ Tài chính Mỹ bước vào đợt đấu thầu trái phiếu kỳ hạn 20 năm (13 tỷ USD) cùng TIPS 5 năm vào thứ Ba 22/12, một phép thử trực tiếp đối với nhu cầu hấp thụ trái phiếu dài hạn khi lợi suất 30 năm đã lên 5,393%. Nếu gói kiểm soát chip được thông qua, rủi ro chính sách với nhóm bán dẫn và chuỗi cung ứng công nghệ châu Á sẽ tăng lên, qua đó có thể làm gia tăng biến động của dòng vốn vào các thị trường mới nổi.",
-      "3) Việt Nam (VN-Index, OMO, liên ngân hàng và tỷ giá): Phiên đầu tuần 21/12 khép lại tiêu cực khi VN-Index giảm 24,67 điểm (−1,50%) xuống 1.618,66 điểm, có lúc lùi về vùng 1.607–1.608 điểm trong phiên chiều, với 270 mã giảm trên HOSE và thanh khoản đạt khoảng 14.722 tỷ đồng. Áp lực bán tập trung ở nhóm ngân hàng, bất động sản và chứng khoán, còn khối ngoại bán ròng khoảng 765 tỷ đồng trên HOSE, trong đó VJC bị bán ròng gần 525 tỷ đồng, trong khi FPT được mua ròng gần 114 tỷ đồng. Về thanh khoản hệ thống, NHNN ngày 21/12 hút ròng 2.103,89 tỷ đồng trên kênh thị trường mở khi bơm 1.897,12 tỷ đồng (kỳ hạn 28 ngày và 91 ngày, lãi suất 4,5%) so với 4.001,01 tỷ đồng đáo hạn, đưa dư nợ cầm cố lưu hành về 149.748,97 tỷ đồng. Lãi suất liên ngân hàng theo VIRA chốt 18/12 phân hóa mạnh với qua đêm 1,50% và 1 tuần 1,90% nhưng 2 tuần 8,10% và 1 tháng 8,40%, trong khi số liệu NHNN ngày 17/12 ghi nhận 2,16%, 3,05%, 3,35% và 7,46% ở các kỳ hạn tương ứng, cho thấy vốn ngắn hạn dồi dào nhưng cầu vốn kỳ hạn dài vẫn căng trước cuối năm. Tỷ giá trung tâm ngày 21/12 giảm 5 đồng về 25.720, còn Vietcombank lúc 17:29 niêm yết 25.960–26.340 đồng (mua tiền mặt 25.930) và vàng SJC tại TP.HCM đi ngang ở 131,5–135,5 triệu đồng/lượng; chuỗi truyền dẫn từ lợi suất Mỹ cao sang tỷ giá và chi phí vốn trong nước vì vậy vẫn là lực cản chính đối với nhóm cổ phiếu tài chính.",
-      "4) Nhật Bản và đồng Yên: Thị trường Tokyo tiếp tục khởi sắc khi Nikkei 225 đóng cửa ngày 21/12 tăng 1,58% lên 61.438,76 điểm, trong khi lợi suất trái phiếu chính phủ Nhật kỳ hạn 10 năm tăng lên 2,727%. Thị trường vẫn đang hấp thụ quyết định nâng lãi suất lên 1,50% của Ngân hàng Trung ương Nhật Bản hôm 18/12, còn đồng yên nhích nhẹ khi USD/JPY tối nay ở 161,56 (−0,14%). Tuy nhiên, rủi ro địa chính trị gia tăng khi Trung Quốc ngày 21/12 vừa yêu cầu Nhật Bản “ngừng vượt lằn ranh” sau thỏa thuận khung kinh tế Nhật – Đài Loan, vừa chỉ trích kế hoạch nâng chi tiêu quốc phòng của Tokyo, điều có thể ảnh hưởng tới tâm lý đối với đồng yên và chuỗi cung ứng công nghệ Nhật Bản. Trong ngắn hạn, đồng yên nhiều khả năng tiếp tục giao dịch quanh vùng 161–162, và các mốc cần theo dõi là CPI Tokyo cùng phát biểu của Thống đốc Ueda trong tuần này.",
-      "5) Trung Quốc và phản ứng sau quyết định LPR: Đúng như kỳ vọng, Ngân hàng Nhân dân Trung Quốc ngày 21/12 giữ nguyên lãi suất cơ bản cho vay LPR kỳ hạn 1 năm ở 3,0% và kỳ hạn 5 năm ở 3,5%, đánh dấu tháng thứ 19 liên tiếp không thay đổi. Phản ứng thị trường khá tích cực khi Shanghai Composite tăng nhẹ 0,12% lên 3.624,26 điểm, Hang Seng tăng 0,95% và chỉ số Hang Seng Tech tăng 2,53%, còn USD/CNY đi ngang quanh 6,704. Dù vậy, Bắc Kinh ngày 21/12 lên tiếng phản đối gói luật kiểm soát xuất khẩu chip của Thượng viện Mỹ, cho thấy rủi ro công nghệ Mỹ – Trung vẫn hiện hữu khi Hạ viện bỏ phiếu. Nếu Hạ viện thông qua gói luật này, nhóm bán dẫn và công nghệ châu Á có thể chịu áp lực điều chỉnh ngắn hạn, còn nếu dự luật bị trì hoãn, tâm lý rủi ro khu vực sẽ được hỗ trợ thêm.",
-      "6) Vĩ mô và địa chính trị khác: Rủi ro địa chính trị trong 24 giờ qua tiếp tục tập trung ở năng lượng Trung Đông, khi UKMTO ghi nhận một tàu hàng rời và một tàu chở dầu bị vật thể lạ tấn công gây cháy tại eo biển Hormuz, còn Houthi tấn công cầu cảng Jazan khiến một người chết và nhận tấn công cơ sở khí đốt Jeddah cùng một trạm bơm trên đường ống Đông – Tây của Saudi Arabia. Song song, Nga phóng 126 UAV vào Ukraine trong đêm 20–21/12, còn chứng khoán châu Á vẫn tăng mạnh với Kospi +2,72% và Taiex +2,82%, trong khi châu Âu đi lên với DAX +1,21% và hợp đồng tương lai S&P 500 tăng 0,51%. Qua kênh dầu mỏ, Brent tối nay ở $90,21/thùng (+0,21%), còn qua kênh lãi suất và USD, vàng COMEX giảm 0,58% về $3.656,70/ounce và Bitcoin giảm 3,59% về $45.036, cho thấy dòng tiền trú ẩn đang thận trọng hơn là đổ vào tài sản phòng hộ. Chừng nào các sự cố hàng hải tại Hormuz và Biển Đỏ chưa lắng xuống, phần bù rủi ro trong giá dầu sẽ tiếp tục giữ áp lực lên kỳ vọng lạm phát và lợi suất trái phiếu.",
-      "7) Kịch bản 24–72 giờ tới: Trong kịch bản cơ sở, Brent dao động trong vùng $88–93/thùng và UST 10 năm kiểm định vùng 4,95–5,05% khi thị trường chờ kết quả đấu thầu trái phiếu 20 năm ngày 22/12 cùng báo cáo PCE và GDP Mỹ tối 23/12; qua chuỗi truyền dẫn dầu – USD – lợi suất sang tỷ giá và lãi suất trong nước, VN-Index nhiều khả năng tích lũy giằng co trong vùng 1.600–1.640 điểm với dòng tiền phân hóa. Trong kịch bản tích cực, căng thẳng tại Hormuz và Biển Đỏ hạ nhiệt, kết quả đấu thầu trái phiếu Mỹ thuận lợi và PCE lõi không cao hơn dự báo, giúp UST 10 năm lùi dưới 4,90% và DXY suy yếu, qua đó giảm áp lực tỷ giá và mở đường cho VN-Index hồi phục về vùng 1.640–1.655 điểm. Trong kịch bản bất lợi, các vụ tấn công tàu thuyền tại Hormuz hoặc hạ tầng năng lượng Saudi Arabia đẩy Brent vượt $95/thùng, khiến UST 10 năm vượt dứt khoát 5,00% và DXY tiến lên vùng 107, buộc lãi suất liên ngân hàng kỳ hạn 1 tháng trong nước duy trì ở mức cao và đẩy VN-Index kiểm định lại vùng hỗ trợ 1.580–1.600 điểm. Các kịch bản trên chỉ nhằm phục vụ theo dõi vĩ mô, không phải khuyến nghị đầu tư."
+      "1) Fed và truyền dẫn dòng tiền USD: Trong khung giờ theo dõi từ 07:30 ngày 21/12 đến 07:23 sáng thứ Ba 22/12/2026 (giờ VN), tâm điểm vĩ mô toàn cầu là việc lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 10 năm chính thức vượt ngưỡng tâm lý 5,00% lên 5,018% (+3,9bp so với chốt 18/12) và kỳ hạn 2 năm tăng lên 4,858% (+4,1bp), thu hẹp nhẹ chênh lệch 2s10s về +16,0bp. Theo lăng kính truyền dẫn dòng tiền của Fed, lãi suất quỹ liên bang đang ở vùng 4,00–4,25% sau đợt tăng ngày 09/12, trong khi xác suất CME định giá khả năng tăng thêm 25bp tại kỳ họp 26–27/01/2027 đã nhích lên 84% (từ 82,5% tối 21/12) do lạm phát PCE lõi còn 3,3%, PCE toàn phần 3,8%, đơn trợ cấp thất nghiệp chỉ 181 nghìn và giá dầu Brent neo trên $90,6/thùng. Dù NY Fed vẫn duy trì hoạt động mua quản trị dự trữ ngắn hạn quy mô nhỏ ($4,2 tỷ tín phiếu đợt 15/12) để giữ thanh khoản hệ thống ổn định dịp cuối năm, điều kiện tài chính qua kênh lợi suất thực và đồng USD vẫn thắt chặt với DXY giữ cao quanh 106,16. Trong 24–72 giờ tới, kịch bản cơ sở là UST 10Y dao động vùng 4,95–5,08% khi thị trường hấp thụ phiên đấu thầu 20Y ($13 tỷ) tối nay và chờ báo cáo PCE – GDP Mỹ tối 23/12; kịch bản tích cực xuất hiện nếu PCE lõi thấp hơn dự báo +0,2% MoM kéo 10Y lùi dưới 4,95%, còn kịch bản bất lợi là đấu thầu yếu kết hợp sốc dầu đẩy 10Y tiến lên 5,10%+.",
+      "2) Trump, Bộ Tài chính Mỹ và địa chính trị thương mại: Tối 21/12 (giờ Mỹ), Hạ viện Mỹ đã thông qua với tỷ lệ lưỡng đảng áp đảo 331–0 gói luật siết chặt kiểm soát xuất khẩu chip AI tiên tiến và thiết bị sản xuất bán dẫn sang Trung Quốc, chuyển thẳng lên bàn Tổng thống Trump ký ban hành sau khi Thượng viện thông qua sáng 20/12. Động thái lập pháp này lập tức tạo phân hóa trên Phố Wall khi nhóm thiết bị và sản xuất chip chịu áp lực bán (SOX −0,68%, Applied Materials −3,20%, Lam Research −3,07%, AMD −1,54%), dù nhóm công nghệ nền tảng vẫn giữ đà tăng. Song song đó, áp lực cung trái phiếu của Bộ Tài chính Mỹ tiếp tục là biến số then chốt khi thị trường bước vào phiên đấu thầu trái phiếu 20 năm ($13 tỷ) và TIPS 5 năm trong ngày 22/12 giữa lúc thâm hụt ngân sách, thuế quan và chi phí năng lượng từ xung đột Iran vẫn được giới hoạch định chính sách nhắc tới như các nguồn gây dai dẳng cho lạm phát.",
+      "3) Việt Nam — VN-Index, thanh khoản OMO và truyền dẫn tỷ giá: Bước vào phiên giao dịch sáng thứ Ba 22/12, thị trường Việt Nam chịu đồng thời hai lực kéo trái chiều là đà tăng phiên thứ tư liên tiếp của chứng khoán Mỹ và sức ép mới từ việc UST 10 năm vượt 5,00% cùng DXY giữ trên 106. Kết phiên 21/12, VN-Index giảm 1,50% (−24,67 điểm) xuống 1.618,66 điểm với thanh khoản HOSE đạt khoảng 14.722 tỷ đồng và khối ngoại bán ròng khoảng 765 tỷ đồng, cho thấy tâm lý dòng vốn ngoại vẫn nhạy cảm với chênh lệch lãi suất USD–VND. Trên kênh thị trường mở ngày 21/12, NHNN hút ròng 2.103,89 tỷ đồng (bơm mới 1.897,12 tỷ đồng ở các kỳ hạn 28 ngày và 91 ngày với lãi suất 4,5%/năm, trong khi có 4.001,01 tỷ đồng đáo hạn), đưa số dư cầm cố xuống 149.748,97 tỷ đồng. Trên liên ngân hàng, số liệu VIRA ngày 18/12 ghi nhận sự phân kỳ rõ giữa kỳ hạn rất ngắn và kỳ hạn qua Tết dương lịch với ON ở 1,50%, 1W ở 1,90% nhưng 2W lên tới 8,10% và 1M đạt 8,40% (số liệu NHNN ngày 17/12 lần lượt 2,16% / 3,05% / 3,35% / 7,46%). Ở kênh tỷ giá và vàng trong nước, tỷ giá trung tâm ngày 21/12 đứng ở 25.720 đồng (−5 đồng), Vietcombank chốt cuối ngày ở 25.960–26.340 đồng và vàng miếng SJC TP.HCM ở 131,5–135,5 triệu đồng/lượng; nếu UST 10Y duy trì trên 5,00%, dư địa nới lỏng ngắn hạn của NHNN sẽ tiếp tục bị ràng buộc mềm bởi mục tiêu ổn định tỷ giá.",
+      "4) Nhật Bản — BOJ 1,50% và áp lực tỷ giá yên: Dù Ngân hàng Trung ương Nhật Bản (BOJ) vừa nâng lãi suất điều hành thêm 25bp lên 1,50% — mức cao nhất kể từ năm 1995 — với tỷ lệ phiếu 7–2 nhằm ứng phó lạm phát lõi 2,6%, đồng yên sáng 22/12 vẫn suy yếu nhẹ lên 161,73 JPY đổi 1 USD. Nguyên nhân trực tiếp là lợi suất UST 10 năm vượt mốc 5,00% đã làm rộng lại chênh lệch lợi suất Mỹ–Nhật, lấn át hiệu ứng tăng lãi suất của BOJ. Trên thị trường cổ phiếu, chỉ số Nikkei 225 mở cửa sáng 22/12 đi ngang quanh 61.437,57 điểm (0,00%) sau khi tăng 1,58% hôm qua, trong khi giới đầu tư theo dõi sát khả năng Bộ Tài chính Nhật Bản phát tín hiệu can thiệp bằng lời nói nếu USD/JPY tiến sâu trên vùng 162.",
+      "5) Trung Quốc — PBOC giữ LPR, bơm ròng OMO và sức ép xuất khẩu chip: Ngân hàng Nhân dân Trung Quốc (PBOC) ngày 21/12 giữ nguyên lãi suất cho vay cơ bản LPR kỳ hạn 1 năm ở 3,0% và 5 năm ở 3,5% tháng thứ 19 liên tiếp, đồng thời bơm ròng 149,5 tỷ nhân dân tệ qua kênh OMO và ấn định tỷ giá tham chiếu quanh 6,7083 để ổn định thanh khoản cuối năm. Tuy nhiên, việc lợi suất trái phiếu chính phủ Trung Quốc rơi xuống mức thấp kỷ lục dưới 1,5% phản ánh kỳ vọng tăng trưởng nội địa và nhu cầu tín dụng vẫn yếu dưới sức nặng của khu vực bất động sản, hoàn toàn tương phản với mặt bằng lợi suất trên 5% tại Mỹ. Trong bối cảnh đó, việc Hạ viện Mỹ thông qua luật siết xuất khẩu chip AI và thiết bị bán dẫn với tỷ lệ 331–0 tạo thêm lực cản mới cho nhóm công nghệ Trung Quốc sau phiên tăng nhẹ hôm qua (Hang Seng +0,95%, Shanghai Composite +0,12%).",
+      "6) Vĩ mô khác — Phố Wall, dầu thô, vàng và crypto: Phiên Mỹ ngày 21/12 khép lại tích cực bất chấp UST 10Y vượt 5,00%, với S&P 500 tăng phiên thứ tư liên tiếp (+0,66% lên 7.349,16 điểm), Nasdaq vượt mốc 25.000 (+0,52% lên 25.017,28 điểm), Dow Jones tăng +0,45% lên 49.799,83 điểm, Russell 2000 tăng +0,32% lên 2.695,66 điểm và chỉ số biến động VIX giảm −2,24% xuống 17,00. Động lực dẫn dắt tập trung vào các mã vốn hóa siêu lớn (Alphabet +2,72%, Amazon +1,98%, Microsoft +1,46%, Apple +1,26%, Broadcom +2,24%) trong khi nhóm thiết bị bán dẫn điều chỉnh theo tin luật chip. Trên thị trường hàng hóa và tài sản số sáng 22/12, dầu Brent HĐ T2 neo cao ở $90,61/thùng (+0,66% so với chốt 18/12) và WTI HĐ T2 ở $81,83/thùng (+0,20%) do số vụ tấn công tàu tại Hormuz lập kỷ lục tuần mới; vàng COMEX hồi nhẹ +0,17% lên $3.642,00/oz; còn Bitcoin giảm −3,80% về $44.939,20 khi tài sản nhạy cảm thanh khoản chịu áp lực từ lợi suất Mỹ trên 5%.",
+      "7) Kịch bản 24–72 giờ tới: Trong kịch bản cơ sở, dầu Brent dao động trong vùng $89–93/thùng và UST 10 năm kiểm định vùng 4,95–5,08% qua phiên đấu thầu trái phiếu 20 năm tối 22/12 trước khi đón báo cáo PCE lõi và GDP quý III Mỹ tối 23/12 (20:30 giờ VN); qua kênh truyền dẫn lợi suất – USD – khối ngoại, VN-Index nhiều khả năng giằng co kiểm định cung cầu trong vùng 1.600–1.640 điểm. Trong kịch bản tích cực, phiên đấu thầu trái phiếu Mỹ diễn ra suôn sẻ, căng thẳng tàu thuyền tại Hormuz không leo thang thêm và PCE lõi tối 23/12 không vượt dự báo +0,2% MoM, kéo UST 10Y trở lại dưới 4,95% và tạo nhịp hồi phục cho VN-Index hướng về vùng 1.640–1.655 điểm. Trong kịch bản bất lợi, va chạm Mỹ–Iran quanh Hormuz hoặc tấn công hạ tầng năng lượng Saudi đẩy Brent vượt $95/thùng, khiến UST 10Y bứt phá trên 5,10% và DXY tiến lên 107, làm gia tăng áp lực bán ròng khối ngoại, giữ lãi suất LNH 1 tháng trên vùng 8% và đẩy VN-Index kiểm định vùng hỗ trợ 1.580–1.600 điểm. Các kịch bản trên chỉ phục vụ theo dõi vĩ mô, không phải khuyến nghị đầu tư."
     ]
   },
   "trading": {
     "badge": "CHIẾN LƯỢC TRADING · GÓC NHÌN CẤU TRÚC",
-    "title": "Thận trọng sau phiên VN-Index mất 1,50% về 1.618,66, theo dõi vùng hỗ trợ 1.600–1.608 khi UST 10Y áp sát 5,00%",
-    "body": "Phiên 21/12 cho thấy cấu trúc thị trường trong nước yếu đi khi VN-Index giảm 1,50% xuống 1.618,66 điểm, có lúc thủng 1.620 điểm và lùi về vùng 1.607–1.608 điểm, với độ rộng tiêu cực 270 mã giảm so với 63 mã tăng và khối ngoại bán ròng khoảng 765 tỷ đồng trên HOSE. Ở bên ngoài, UST 10 năm nhích lên 4,995% sát ngưỡng 5,00%, DXY vẫn trên 106, Brent neo quanh $90,2/thùng và lãi suất liên ngân hàng kỳ hạn 1 tháng theo VIRA còn ở 8,40%, trong khi chứng khoán châu Á và hợp đồng tương lai Mỹ vẫn tăng. Với phương pháp giao dịch swing theo biểu đồ cuối ngày, cách tiếp cận thận trọng là chờ tín hiệu cân bằng trở lại quanh vùng hỗ trợ 1.600–1.608 điểm thay vì bắt đáy sớm, đồng thời quan sát phản ứng của vùng kháng cự 1.640–1.645 điểm nếu có nhịp hồi kỹ thuật. Nhóm dầu khí có thể tiếp tục được hỗ trợ bởi giá Brent trên $90 nhưng biến động phụ thuộc lớn vào tin tức Trung Đông, còn nhóm ngân hàng, chứng khoán và bất động sản cần thêm xác nhận từ việc khối ngoại giảm bán ròng và lợi suất Mỹ hạ nhiệt trước báo cáo PCE tối 23/12. Nội dung chỉ mang tính tổng hợp cấu trúc thị trường, không phải khuyến nghị đầu tư."
+    "title": "Giữ kỷ luật quản trị rủi ro quanh vùng 1.600–1.620 khi UST 10Y vượt 5,00% đối nghịch với đà hồi của Phố Wall",
+    "body": "Cấu trúc thị trường sáng 22/12 xuất hiện tín hiệu phân kỳ đáng chú ý: chứng khoán Mỹ vừa tăng phiên thứ tư liên tiếp (S&P 500 +0,66%, Nasdaq vượt 25.000, VIX lùi về 17,00), nhưng các biến số vĩ mô quyết định dòng vốn ngoại vào thị trường cận biên lại nghiêng về phía thận trọng hơn khi UST 10 năm vượt mốc 5,00% lên 5,018%, DXY neo quanh 106,16, Bitcoin giảm 3,80% và dầu Brent giữ trên $90,6/thùng. Với VN-Index vừa đóng cửa 21/12 tại 1.618,66 điểm (−1,50%, khối ngoại bán ròng 765 tỷ trên HOSE) và lãi suất liên ngân hàng kỳ hạn 2W–1M theo VIRA còn cao ở mức 8,10–8,40%, nhà giao dịch swing theo biểu đồ cuối ngày nên ưu tiên quan sát phản ứng giá và thanh khoản quanh vùng hỗ trợ 1.600–1.608 điểm thay vì mở vị thế đuổi giá trong nhịp hồi đầu phiên, đồng thời theo dõi vùng cản 1.635–1.645 điểm. Nhóm dầu khí và vận tải biển có lợi thế ngắn hạn theo giá Brent trên $90 nhưng biến động mạnh theo tin Hormuz; nhóm ngân hàng, chứng khoán và bất động sản cần tín hiệu khối ngoại giảm bán ròng và UST 10Y hạ nhiệt sau dữ liệu PCE tối 23/12 để xác nhận đáy ngắn hạn. Nội dung chỉ mang tính tổng hợp cấu trúc thị trường, không phải khuyến nghị đầu tư."
   },
-  "sources": "Nguồn dữ liệu: CNBC (~19:41 tối thứ Hai 21/12 giờ VN: DXY, UST 2Y/10Y/30Y, WTI, Brent, vàng COMEX, EUR/USD, GBP/USD, AUD/USD, USD/JPY, Bitcoin, chỉ số châu Á – châu Âu 21/12, hợp đồng tương lai Mỹ & chốt Phố Wall 18/12); HOSE & Tạp chí Thương trường (VN-Index 1.618,66, −1,50%, thanh khoản HOSE ~14.722 tỷ, khối ngoại bán ròng ~765 tỷ trên HOSE); NHNN & Dữ Liệu Kinh Tế (OMO 21/12 hút ròng 2.103,89 tỷ, dư cầm cố 149.748,97 tỷ, tỷ giá trung tâm 25.720); Tin nhanh chứng khoán/VIRA & Thời báo Ngân hàng (lãi suất liên ngân hàng 18/12 và 17/12); Vietcombank (tỷ giá USD 17:29 21/12); SJC (vàng miếng TP.HCM 13:48 21/12); UKMTO/Reuters qua Jerusalem Post, CENTCOM qua Israel National News, Arab News/SPA, Reuters/AFP qua Express Tribune & Al Jazeera (Hormuz, Saudi – Houthi); Không quân Ukraine qua Ukrainska Pravda & RBC-Ukraine; DW qua Inquirer & Bộ Ngoại giao Trung Quốc (Trung – Nhật – Đài Loan); Roll Call & Guardian (Hạ viện Mỹ bỏ phiếu kiểm soát xuất khẩu chip); Tân Hoa xã qua Global Times (LPR Trung Quốc 21/12). Chỉ nhằm mục đích tổng hợp thông tin vĩ mô, không phải khuyến nghị đầu tư.",
+  "sources": "Nguồn dữ liệu: CNBC (~07:23 sáng thứ Ba 22/12 giờ VN: đóng cửa Phố Wall 21/12 S&P 500, Nasdaq, Dow, Russell 2000, SOX, VIX; lợi suất UST 2Y/10Y, DXY, WTI HĐ T2, Brent HĐ T2, vàng COMEX, EUR/USD, GBP/USD, AUD/USD, USD/JPY, Bitcoin, Nikkei 225 mở cửa 22/12); Portfolio Terminal (chi tiết đóng cửa Mỹ 21/12); Frenzy Capital / CME Fed Funds Futures (xác suất tăng 25bp FOMC T1/2027 ở mức 84% lúc 19:21 ET 21/12); HOSE & Tạp chí Thương trường (VN-Index 21/12: 1.618,66, −1,50%, thanh khoản ~14.722 tỷ, khối ngoại −765 tỷ); NHNN & Dữ Liệu Kinh Tế (OMO 21/12 hút ròng 2.103,89 tỷ, dư cầm cố 149.748,97 tỷ, tỷ giá TT 25.720); VIRA & Thời báo Ngân hàng (LNH 18/12 và 17/12); Vietcombank (17:29 21/12) & SJC (13:48 21/12); BBC Verify/UKMTO, UANI, Roll Call/Reuters/Axios (gói luật siết chip AI 331–0), Arab News/SPA, Reuters Trung Đông, MNI (PBOC bơm ròng OMO 149,5 tỷ NDT 21/12). Chỉ nhằm mục đích tổng hợp thông tin vĩ mô, không phải khuyến nghị đầu tư.",
   "bottomLine": [
     {
-      "text": "VN-Index đóng cửa 21/12 tại 1.618,66 điểm (−24,67 điểm, −1,50%), có lúc về 1.607–1.608 điểm; khối ngoại bán ròng ~765 tỷ trên HOSE, thanh khoản HOSE ~14.722 tỷ.",
+      "text": "Phố Wall tăng phiên thứ tư liên tiếp ngày 21/12: S&P 500 +0,66% (7.349,16), Nasdaq +0,52% vượt mốc 25.000 (25.017,28), Dow +0,45%, VIX −2,24% (17,00); riêng SOX −0,68% sau khi Hạ viện Mỹ thông qua gói luật siết xuất khẩu chip sang Trung Quốc với tỷ lệ 331–0.",
+      "tone": "pos"
+    },
+    {
+      "text": "UST 10Y vượt ngưỡng tâm lý 5,00% lên 5,018% (+3,9bp vs 18/12), UST 2Y 4,858% (+4,1bp), DXY 106,16; xác suất CME tăng 25bp kỳ họp FOMC tháng 1/2027 nhích lên 84% trước đấu thầu UST 20Y tối 22/12 và PCE – GDP Mỹ tối 23/12.",
       "tone": "neg"
     },
     {
-      "text": "NHNN OMO 21/12 hút ròng 2.103,89 tỷ (bơm 1.897,12 tỷ kỳ hạn 28N/91N @4,5%, đáo hạn 4.001,01 tỷ; dư cầm cố 149.748,97 tỷ); LNH VIRA 18/12 ON 1,50% nhưng 1M 8,40%; tỷ giá TT 25.720 (−5đ), VCB 25.960–26.340.",
+      "text": "Địa chính trị tiếp tục căng thẳng: số vụ tấn công tàu tại Hormuz lập kỷ lục tuần mới (ít nhất 13 tàu, BBC Verify/UKMTO), Iran tuyên bố bắn hạ 2 UAV Mỹ; dầu Brent neo $90,61, WTI HĐ T2 $81,83, vàng COMEX $3.642,00, BTC giảm −3,80% về $44.939.",
+      "tone": "neg"
+    },
+    {
+      "text": "Việt Nam trước giờ mở cửa 22/12: VN-Index chốt 21/12 tại 1.618,66 (−1,50%, KN −765 tỷ HOSE); OMO 21/12 hút ròng 2.103,89 tỷ (dư cầm cố 149.748,97 tỷ); LNH VIRA 18/12 ON 1,50% / 1W 1,90% / 2W 8,10% / 1M 8,40%; tỷ giá TT 25.720, VCB 25.960–26.340.",
       "tone": "warn"
     },
     {
-      "text": "UST 10Y nhích lên 4,995% (+1,6bp) sát mốc 5,00%, UST 2Y 4,815%, DXY 106,15 (−0,13%); thị trường chờ đấu thầu UST 20Y ngày 22/12 và PCE – GDP Mỹ tối 23/12.",
-      "tone": "neg"
-    },
-    {
-      "text": "UKMTO ghi nhận 2 tàu bị tấn công gây cháy tại Hormuz; Houthi tấn công cầu cảng Jazan (1 người chết) và cơ sở khí đốt Jeddah; Brent $90,21 (+0,21%), vàng COMEX $3.656,70 (−0,58%), BTC $45.036 (−3,59%).",
-      "tone": "neg"
-    },
-    {
-      "text": "Châu Á tăng mạnh: Nikkei +1,58%, Kospi +2,72%, Taiex +2,82%, Hang Seng +0,95%; PBOC giữ nguyên LPR 3,0%/3,5% tháng thứ 19; Hạ viện Mỹ dự kiến bỏ phiếu gói siết xuất khẩu chip sang Trung Quốc trong ngày 21/12 (giờ Mỹ).",
-      "tone": "pos"
+      "text": "Châu Á: USD/JPY suy yếu lên 161,73 dù BOJ vừa nâng lãi suất lên 1,50%, Nikkei mở cửa sáng 22/12 đi ngang 61.437,57; PBOC giữ LPR 3,0%/3,5% và bơm ròng 149,5 tỷ NDT qua OMO nhưng lợi suất trái phiếu Trung Quốc xuống dưới 1,5%.",
+      "tone": "warn"
     }
   ],
   "catalysts": [
     {
-      "when": "21/12 tối – 22/12 sáng (giờ VN)",
-      "what": "Hạ viện Mỹ bỏ phiếu gói luật siết kiểm soát xuất khẩu chip sang Trung Quốc (cần đa số 2/3) & diễn biến an ninh hàng hải Hormuz – Biển Đỏ"
-    },
-    {
-      "when": "22/12 (thứ Ba)",
-      "what": "Biên bản RBA, GDP quý III Anh, niềm tin tiêu dùng Mỹ CB & đấu thầu UST 20Y ($13 tỷ) + TIPS 5Y"
+      "when": "22/12 (thứ Ba · hôm nay)",
+      "what": "Diễn biến phiên HOSE & thanh khoản OMO/LNH cuối năm; biên bản RBA, GDP quý III Anh, niềm tin tiêu dùng Mỹ CB & đấu thầu UST 20Y ($13 tỷ) + TIPS 5Y"
     },
     {
       "when": "23/12 tối (20:30 VN)",
@@ -551,15 +537,15 @@ window.MACRO_DATA = {
     },
     {
       "when": "22–25/12",
-      "what": "Thanh khoản VND trên kênh OMO & lãi suất LNH kỳ hạn 2 tuần – 1 tháng trước cuối năm; CPI Tokyo & phát biểu Ueda"
+      "what": "Diễn biến an ninh hàng hải Hormuz – Biển Đỏ, khả năng ông Trump ký luật siết xuất khẩu chip sang Trung Quốc, CPI Tokyo & tín hiệu can thiệp tỷ giá yên quanh 162"
     },
     {
       "when": "27–28/01/2027",
-      "what": "Cuộc họp FOMC tháng 1/2027 (CME định giá ~82,5% khả năng tăng 25bp)"
+      "what": "Cuộc họp FOMC tháng 1/2027 (thị trường định giá ~84% khả năng tăng thêm 25bp)"
     }
   ],
   "footer": {
-    "left": "Macro Eco · Bản tin vĩ mô tối · 21/12/2026",
+    "left": "Macro Eco · Bản tin vĩ mô sáng · 22/12/2026",
     "source": "Fed · U.S. Treasury · ECB · BOJ · PBOC · NHNN · HOSE · Vietcombank/SJC — Không phải khuyến nghị đầu tư."
   }
 };
