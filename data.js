@@ -426,32 +426,39 @@ window.MACRO_DATA = {
     "window": "24h gần nhất",
     "items": [
       {
-        "tag": "Chip AI · Chính sách",
-        "when": "21/12",
-        "headline": "Hạ viện Mỹ thông qua luật siết xuất khẩu chip AI với 331 phiếu thuận, 0 phiếu chống",
-        "summary": "Hạ viện Mỹ ngày 21/12 thông qua nhất trí Đạo luật Hiện đại hóa Kiểm soát Xuất khẩu, tiếp nối Thượng viện để chuyển lên bàn Tổng thống Donald Trump. Dự luật siết chặt cấp phép xuất khẩu chip AI mạnh nhất sang Trung Quốc, đặt trần tỷ lệ xuất khẩu và yêu cầu cơ chế theo dõi chống chuyển hướng chip, đồng thời mở rộng yêu cầu với thiết bị sản xuất chip từ đồng minh (The Guardian, 04:56 ICT 22/12/2026, cập nhật 05:29 ICT; CNBC, 02:15 ICT 22/12/2026: https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html). Tác động: cổ phiếu bán dẫn phân hóa ngay trong phiên 21/12 trước giờ Hạ viện biểu quyết; theo AInvest (02:06 ICT 22/12/2026), giữa phiên AMD giảm 2,5% về 499,92 USD và KLA giảm 5,5%, trong khi Nvidia tăng 0,58% và Broadcom tăng 0,55% (AInvest: https://www.ainvest.com/news/amd-fell-2-point-5-percent-while-nvidia-rose-on-the-same-chip-bill-2612/).",
-        "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips"
+        "tag": "Chip AI · Tín nhiệm",
+        "when": "22/12",
+        "headline": "S&P hạ xếp hạng tín nhiệm dài hạn của Nvidia xuống AA- với triển vọng tiêu cực",
+        "summary": "S&P Global Ratings ngày 22/12 hạ xếp hạng tín nhiệm dài hạn của Nvidia một bậc từ AA xuống AA-, nêu rủi ro từ khả năng vi phạm kiểm soát xuất khẩu, các cuộc điều tra đang diễn ra và thiếu sót trong giám sát của ban điều hành, dù nền tảng kinh doanh vẫn mạnh. Cùng ngày, ông Jensen Huang cho biết trên podcast No Priors rằng Nvidia đã lập một nhóm điều hành tạm thời để đảm bảo kế nhiệm nếu ông đột ngột không thể lãnh đạo (CNBC, 00:12 ICT 23/12/2026: https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html ; Reuters, 22/12/2026: https://www.reuters.com/business/nvidia-ceo-huang-details-compliance-overhaul-rebuild-trust-curb-export-leaks-2026-12-22/). Tác động: Cổ phiếu Nvidia đóng cửa giảm 4,6%, lợi suất trái phiếu 4,5% đáo hạn năm 2031 tăng gần 8 điểm cơ bản lên 5,71% và chênh lệch CDS 5 năm ở khoảng 126,9 điểm cơ bản; CNBC dẫn nhận định cảnh báo nếu bị hạ thêm, chi phí vay của các doanh nghiệp AI dựa vào tài trợ từ Nvidia có thể tăng.",
+        "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
       },
       {
-        "tag": "Mô hình AI · Trung Quốc",
-        "when": "21/12",
-        "headline": "DeepSeek công bố mô hình mã nguồn mở DeepSeek-V4.1-Flash-1214 huấn luyện chung trên chip Nvidia và Huawei",
-        "summary": "DeepSeek ngày 21/12 ra mắt mô hình trọng số mở DeepSeek-V4.1-Flash-1214 theo giấy phép MIT, được huấn luyện đồng thời trên GPU Nvidia và chip Ascend 950DT của Huawei, với giá gọi API ngoài giờ thấp điểm 0,15 USD mỗi triệu token đầu vào và 0,60 USD mỗi triệu token đầu ra. Công ty cũng lần đầu xác nhận đang nghiên cứu hướng AI tự cải tiến (RSI) bằng cách thử nghiệm tự viết mã kernel tối ưu cho Ascend 950DT, đồng thời tự công bố mô hình vượt M4 của MiniMax ở cả 5 bài kiểm tra lập trình, toán và dùng máy tính nhưng vẫn sau các mô hình đóng hàng đầu (The Star dẫn South China Morning Post, 15:30 ICT 21/12/2026). Tác động: cho thấy các hãng AI Trung Quốc đang đẩy nhanh việc kết hợp phần cứng nội địa Huawei với phần mềm mã nguồn mở để giảm phụ thuộc vào chip Mỹ ngay khi Quốc hội Mỹ siết thêm kiểm soát xuất khẩu. Nguồn không nêu phản ứng giá.",
-        "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/21/deepseek-reveals-new-ai-model-trained-on-both-huawei-and-nvidia-chips"
+        "tag": "Chip AI · Trung Quốc",
+        "when": "22/12",
+        "headline": "Reuters: Ba tập đoàn Trung Quốc cam kết mua hơn 2 triệu chip AI Crescent Island của Intel",
+        "summary": "Reuters dẫn các nguồn tin cho biết Alibaba, ByteDance và Tencent nằm trong số các khách hàng Trung Quốc cam kết mua hơn 2 triệu chip tăng tốc AI Crescent Island của Intel, với giá trị tiềm năng khoảng 16 đến 22 tỷ USD. Tuy vậy, mức độ ràng buộc của các cam kết chưa rõ và Intel vẫn đối mặt rủi ro về năng lực sản xuất cũng như kiểm soát xuất khẩu của Mỹ (Reuters qua CTV News, 17:49 ICT 22/12/2026; Reuters qua The Star, 06:03 ICT 23/12/2026: https://www.thestar.com.my/business/2026/12/23/sp-500-nasdaq-fall-on-chip-curbs-nvidia-downgrade). Tác động: Cổ phiếu Intel đóng cửa giảm gần 4% trong phiên 22/12 khi dự luật siết xuất khẩu chip vừa qua Hạ viện Mỹ phủ bóng không chắc chắn lên các thỏa thuận này.",
+        "url": "https://www.ctvnews.ca/sci-tech/article/intel-wins-major-china-ai-chip-commitments-as-nvidia-falters-reuters-exclusive/"
       },
       {
-        "tag": "An ninh mạng AI",
-        "when": "21/12",
-        "headline": "OpenAI ra mắt GPT-6.2 Cyber qua Amazon Bedrock và mở sáng kiến Voyager",
-        "summary": "OpenAI ngày 21/12 cung cấp mô hình an ninh mạng GPT-6.2 Cyber cho nhóm khách hàng được thẩm định trong chương trình Daybreak Red, bao gồm qua nền tảng Amazon Bedrock, với khả năng tự tìm lỗ hổng, vá lỗi nhị phân và kiểm thử bản vá không cần mã nguồn. Cùng ngày, OpenAI mở chương trình Voyager cho một số doanh nghiệp và viện nghiên cứu chọn lọc tiếp cận mô hình nội bộ GPT-Ada. Mọi kết quả thử nghiệm đều do OpenAI tự công bố (The Register, 04:18 ICT 22/12/2026; The Next Web, 04:47 ICT 22/12/2026: https://thenextweb.com/news/openai-gpt-6-2-cyber-binary-patching-daybreak). Tác động: chưa có biến động giá cổ phiếu riêng được ghi nhận, nhưng việc phân phối qua Amazon Bedrock và mở quyền tiếp cận mô hình nội bộ cho thấy OpenAI đang đẩy nhanh thương mại hóa mảng doanh nghiệp và an ninh mạng. Nguồn không nêu phản ứng giá.",
-        "url": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047"
+        "tag": "Bộ nhớ AI · Trung Quốc",
+        "when": "22/12",
+        "headline": "Trung Quốc triệu tập CXMT và YMTC báo cáo tồn kho máy quang khắc DUV",
+        "summary": "Financial Times và Reuters ngày 22/12 cho biết Ủy ban Cải cách và Phát triển Quốc gia Trung Quốc (NDRC) đã triệu tập hai hãng chip nhớ lớn là CXMT và YMTC từ tuần trước để báo cáo lượng tồn kho máy quang khắc DUV và linh kiện thay thế, trong lúc cân nhắc biện pháp đáp trả dự luật kiểm soát chip mới của Mỹ (hiện chờ ông Trump ký). Reuters lưu ý chưa tự xác minh được thông tin từ FT (AI Weekly, 14:59 ICT 22/12/2026: https://aiweekly.co/alerts/ndrc-orders-cxmt-ymtc-to-report-duv-and-spare-parts-stocks ; Reuters dẫn FT, 22/12/2026; Reuters, 22/12/2026: https://www.reuters.com/world/china/new-us-chip-bill-threatens-widen-tech-war-pain-suppliers-allies-2026-12-22/). Tác động: Theo AI Weekly, cổ phiếu CXMT giảm 3,1%, còn Reuters ghi nhận các hãng thiết bị chip Lam Research, KLA và Applied Materials giảm hơn 5% trong phiên, kéo chỉ số bán dẫn SOX giảm 5,6% trong phiên (chỉ số bán dẫn rộng chốt phiên giảm 4,6%).",
+        "url": "https://www.reuters.com/world/china/china-summons-chipmakers-over-threat-new-us-export-controls-ft-reports-2026-12-22/"
       },
       {
-        "tag": "Bộ nhớ AI · Bán dẫn",
-        "when": "21/12",
-        "headline": "TSMC được cho là đang đánh giá gia công bộ nhớ 3D DRAM theo đề nghị của Nvidia",
-        "summary": "Theo Taiwan News và TrendForce dẫn báo Commercial Times (Đài Loan) ngày 21/12 từ các nguồn tin ngành, Nvidia và một số khách hàng lớn đã đề nghị TSMC đánh giá khả năng sản xuất bộ nhớ 3D DRAM xếp chồng trực tiếp lên chip logic bằng công nghệ SoIC, đồng thời đề nghị Samsung, SK Hynix và Micron để TSMC gia công phần đế logic tiến trình 3nm cho bộ nhớ NVHBM thế hệ mới. Hiện chưa có doanh nghiệp nào liên quan xác nhận chính thức thông tin này (Taiwan News dẫn Commercial Times, 15:20 ICT 21/12/2026; TrendForce dẫn Commercial Times, 21/12/2026: https://www.trendforce.com/news/2026/12/21/news-tsmc-reportedly-explores-3d-memory-foundry-role-through-capacitorless-designs-and-vertical-stacking/). Tác động: nếu được thương mại hóa theo lộ trình 2029, mô hình gia công bộ nhớ 3D sẽ mở rộng vai trò của TSMC vào phân khúc bộ nhớ AI vốn do Samsung, SK Hynix và Micron chi phối, tác động tới phân chia biên lợi nhuận trong chuỗi cung ứng chip AI. Nguồn không nêu phản ứng giá.",
-        "url": "https://www.taiwannews.com.tw/en/news/6491237"
+        "tag": "Chip AI · Kiểm soát xuất khẩu",
+        "when": "23/12",
+        "headline": "New York Times: Tình báo Mỹ tìm thấy chip Nvidia trong drone Iran dùng tấn công lực lượng Mỹ",
+        "summary": "Các nguồn dẫn New York Times cho biết tình báo Mỹ phát hiện mô-đun Nvidia Jetson Orin và Jetson Thor trong các drone do Iran sản xuất dùng để tấn công lực lượng Mỹ và đồng minh ở Trung Đông trong sáu tháng qua, và số linh kiện này đi vào Iran năm nay qua trung gian ở Đông Nam Á và Trung Quốc. Đây là thông tin báo chí dẫn nguồn ẩn danh, chưa có xác nhận công khai từ chính phủ Mỹ hay Nvidia (Benzinga dẫn New York Times, 04:42 ICT 23/12/2026, cập nhật 04:44 ICT; Raw Story dẫn New York Times, 06:25 ICT 23/12/2026: https://www.rawstory.com/trump-iran-chips/). Tác động: Nguồn không nêu phản ứng giá.",
+        "url": "https://www.benzinga.com/news/26/12/64393909/u-s-chips-powered-iranian-drones-that-attacked-american-forces-new-york-times"
+      },
+      {
+        "tag": "Hạ tầng AI",
+        "when": "22/12",
+        "headline": "Israel ký hợp đồng 6 năm trị giá khoảng 778 đến 780 triệu USD thuê năng lực tính toán AI từ Nebius",
+        "summary": "Cục AI Quốc gia và Bộ Tài chính Israel ký thỏa thuận 6 năm với Nebius để thuê năng lực tính toán dùng chip Nvidia thay vì tự mua chip và vận hành trung tâm dữ liệu, mở cho giới học thuật, khu vực công và doanh nghiệp từ tháng 11/2027. Times of Israel ghi giá trị khoảng 2,59 tỷ shekel (778 triệu USD), còn Reuters ghi khoảng 780 triệu USD (The Times of Israel, 00:58 ICT 23/12/2026; Reuters, 22/12/2026: https://www.reuters.com/world/middle-east/israel-signs-780-million-deal-with-nebius-ai-computing-power-2026-12-22/). Tác động: Nguồn không nêu phản ứng giá.",
+        "url": "https://www.timesofisrael.com/israel-inks-nis-2-6-billion-deal-with-nebius-for-nvidia-ai-computing-power/"
       }
     ]
   },
