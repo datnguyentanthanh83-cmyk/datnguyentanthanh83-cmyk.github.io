@@ -423,42 +423,42 @@ window.MACRO_DATA = {
   },
   "aiNews": {
     "title": "Tin AI · 24h",
-    "window": "Khung 18:45 ICT 23/12 – 06:45 ICT 24/12 (5 tin kiểm chứng từ Geo Pulse)",
+    "window": "24h gần nhất",
     "items": [
       {
-        "tag": "Bán dẫn · Chính sách",
+        "tag": "Chip nhớ · Đầu tư AI",
         "when": "24/12",
-        "headline": "ASML lên kế hoạch vận động hành lang chống dự luật kiểm soát chip AI Mỹ; ông Trump đứng trước ngã rẽ ký hay phủ quyết",
-        "summary": "CNBC đưa tin ASML chuẩn bị vận động hành lang phản đối dự luật kiểm soát xuất khẩu chip AI nhằm bảo vệ các hệ thống máy quang khắc trị giá tới 100 triệu USD mỗi chiếc đã bán tại Trung Quốc. Reuters nhấn mạnh Tổng thống Donald Trump đang phải chọn ký ban hành, phủ quyết hoặc không hành động trong bối cảnh tranh chấp đất hiếm còn treo lơ lửng.",
-        "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html"
+        "headline": "SK Hynix công bố đầu tư 10 tỷ USD vào quỹ AI và bán dẫn",
+        "summary": "Tập đoàn chip nhớ Hàn Quốc SK Hynix thông báo qua hồ sơ công bố ngày 24/12 sẽ góp 10 tỷ USD tiền mặt theo từng đợt trong vòng một năm tới vào một quỹ đầu tư bên ngoài tập trung cho AI và bán dẫn. Công ty cho biết tổng mức cam kết và thời hạn giải ngân có thể điều chỉnh tùy theo điều kiện kinh doanh bên ngoài (Yonhap News Agency, 06:17 ICT 24/12/2026: https://en.yna.co.kr/view/AEN20261224000800320). Tác động: Nguồn không nêu phản ứng giá. Thông tin cho thấy dòng vốn dài hạn vẫn đổ mạnh vào hạ tầng AI và chuỗi cung ứng bán dẫn châu Á, dù tiến độ giải ngân thực tế còn phụ thuộc điều kiện thị trường.",
+        "url": "https://en.yna.co.kr/view/AEN20261224000800320"
       },
       {
-        "tag": "Quản trị AI · Mỹ",
-        "when": "24/12",
-        "headline": "CEO OpenAI Sam Altman đề xuất lập cơ quan liên bang Mỹ chuyên quản lý AI tiên tiến",
-        "summary": "Trên X rạng sáng 24/12, ông Sam Altman đề xuất thành lập cơ quan liên bang giám sát các phòng thí nghiệm AI hàng đầu có nguy cơ gây thiệt hại thảm họa, bao gồm đặt giới hạn năng lực chung và yêu cầu hồ sơ chứng minh an toàn trước khi nâng cấp mô hình.",
-        "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+        "tag": "Bán dẫn · Chính sách",
+        "when": "23/12",
+        "headline": "Ông Trump chưa chốt quyết định với dự luật kiểm soát chip AI có thể tác động tới ASML và ASMI",
+        "summary": "Tổng thống Mỹ Donald Trump cho biết vẫn đang xem xét dự luật kiểm soát xuất khẩu bán dẫn (Export Controls Modernization Act, gồm cả MATCH Act) mà Quốc hội Mỹ thông qua đầu tuần, và chưa quyết định ký hay phủ quyết. Ông cảnh báo dự luật có thể gây thiệt hại cho ngành chip Mỹ, gây áp lực lên cổ phiếu công nghệ và châm ngòi xung đột thương mại lớn với Trung Quốc, trong khi các hãng thiết bị chip Hà Lan như ASML và ASMI chịu rủi ro bị siết hoạt động bán và bảo trì máy tại Trung Quốc (NL Times, 17:29 ICT 23/12/2026: https://nltimes.nl/2026/12/23/donald-trump-still-undecided-chip-export-law-hit-dutch-firms-asml-asmi). Tác động: Giữ rủi ro chính sách treo trên nhóm cổ phiếu thiết bị bán dẫn châu Âu như ASML và ASMI, dù cổ phiếu bán dẫn Mỹ đã hồi phục trong phiên 23/12.",
+        "url": "https://nltimes.nl/2026/12/23/donald-trump-still-undecided-chip-export-law-hit-dutch-firms-asml-asmi"
       },
       {
         "tag": "Hạ tầng AI · Big Tech",
         "when": "23/12",
-        "headline": "Oracle được cho là cân nhắc cắt giảm hơn 41.000 việc làm để dồn vốn cho kế hoạch trung tâm dữ liệu AI 95 tỷ USD",
-        "summary": "Theo Business Insider được Livemint dẫn lại, một số lãnh đạo Oracle muốn đưa nhân sự toàn cầu xuống dưới 100.000 người từ mức 141.000 cuối tháng 5 để giải phóng dòng tiền cho tham vọng trung tâm dữ liệu AI 95 tỷ USD. Đây mới là tin nội bộ theo báo chí, chưa phải thông báo chính thức.",
+        "headline": "Business Insider: một số lãnh đạo Oracle muốn giảm nhân sự xuống dưới 100.000 người",
+        "summary": "Theo Business Insider mà Livemint dẫn lại, một số lãnh đạo Oracle muốn đưa nhân sự toàn cầu xuống dưới 100.000 người, tức có thể ảnh hưởng hơn 41.000 vị trí so với mức 141.000 người cuối tháng 5, trong bối cảnh chi tiêu vốn cho trung tâm dữ liệu AI năm tài khóa 2027 được dự kiến ở 90 đến 95 tỷ USD. Oracle chưa xác nhận thông tin này và từ chối bình luận (Livemint dẫn Business Insider, 20:42 ICT 23/12/2026: https://www.livemint.com/companies/news/oracle-weighs-cutting-over-41-000-jobs-to-shrink-workforce-below-100-000-amid-95-billion-ai-bet-report-11798032082725.html). Tác động: Livemint cho biết cổ phiếu Oracle đã giảm hơn 60% từ đỉnh đóng cửa tháng 9/2025. Thông tin phản ánh áp lực cắt giảm chi phí vận hành khi vốn đầu tư hạ tầng AI tăng nhanh.",
         "url": "https://www.livemint.com/companies/news/oracle-weighs-cutting-over-41-000-jobs-to-shrink-workforce-below-100-000-amid-95-billion-ai-bet-report-11798032082725.html"
       },
       {
         "tag": "An ninh mạng AI · M&A",
         "when": "24/12",
         "headline": "Palo Alto Networks mua lại startup an ninh mạng AI Terra Security của Israel",
-        "summary": "Palo Alto Networks xác nhận thâu tóm Terra Security (Calcalist đưa tin giá trị khoảng 550 triệu USD, chưa công bố chính thức) để mở rộng phòng thủ mạng bằng tác tử AI, đúng đêm Reuters cho biết Bồ Đào Nha đặt cơ quan khủng hoảng mạng trong tình trạng báo động do tấn công mạng thúc đẩy bởi AI.",
+        "summary": "Palo Alto Networks thông báo mua lại Terra Security nhằm tăng năng lực phòng thủ trước các cuộc tấn công mạng dùng AI, với giá trị không công bố chính thức. Trang Calcalist đưa tin thương vụ trị giá khoảng 550 triệu USD; công nghệ của Terra kết hợp tác tử AI và chuyên gia để mô phỏng tấn công và rà soát lỗ hổng (TechCrunch, 01:12 ICT 24/12/2026: https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/). Tác động: Nguồn không nêu phản ứng giá. Thương vụ phản ánh nhu cầu M&A và chi tiêu doanh nghiệp cho mảng an ninh mạng AI.",
         "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
       },
       {
-        "tag": "Giám sát AI · Quốc hội",
-        "when": "24/12",
-        "headline": "Thượng nghị sĩ Mỹ cảnh báo Meta, Google, OpenAI và SpaceX về hành vi trả đũa người tố giác AI",
-        "summary": "Thượng nghị sĩ Richard Blumenthal gửi thư tới CEO bốn tập đoàn gồm Meta, Alphabet, OpenAI và SpaceX cảnh báo không được trả đũa nhân viên tố giác rủi ro an toàn, tiếp tục gia tăng sức ép giám sát minh bạch của Quốc hội Mỹ đối với các phòng lab AI.",
-        "url": "https://www.yahoo.com/news/politics/articles/us-senator-warns-meta-google-175357006.html"
+        "tag": "Chip nhớ · Hợp đồng dài hạn",
+        "when": "23/12",
+        "headline": "Big Tech chạy đua khóa nguồn cung chip nhớ dài hạn tới 10 năm; Broadcom nâng cam kết mua hàng",
+        "summary": "Theo Seoul Economic Daily dẫn hồ sơ Broadcom nộp lên SEC ngày 16/12, cam kết mua hàng cho năm tài khóa 2028 của hãng tăng 32,3% lên 96,499 tỷ USD (tăng thêm 23,5 tỷ USD so với tháng 8) giữa lúc ngành AI thiếu hụt chip nhớ cho trung tâm dữ liệu. Bài báo cho biết một số tập đoàn công nghệ lớn đang tìm kiếm hợp đồng dài hạn lên đến 10 năm với Samsung Electronics và SK Hynix, và CEO Broadcom Hock Tan từng đề nghị khách hàng thanh toán trước (Seoul Economic Daily, 16:09 ICT 23/12/2026: https://en.sedaily.com/business/2026/12/23/big-tech-locks-in-memory-chips-a-decade-ahead). Tác động: Hợp đồng dài hạn giúp doanh thu ngành chip nhớ ổn định hơn trước chu kỳ dư cung, nhưng bài báo lưu ý biên độ tăng giá chip nhớ có thể thu hẹp khi tỷ trọng hợp đồng khóa giá dài hạn tăng lên.",
+        "url": "https://en.sedaily.com/business/2026/12/23/big-tech-locks-in-memory-chips-a-decade-ahead"
       }
     ]
   },
