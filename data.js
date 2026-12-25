@@ -426,39 +426,39 @@ window.MACRO_DATA = {
     "window": "24h gần nhất",
     "items": [
       {
-        "tag": "Chip nhớ · Đầu tư AI",
+        "tag": "Chip AI · Chính sách",
+        "when": "25/12",
+        "headline": "Ông Trump tuyên bố sẽ ký dự luật siết xuất khẩu chip AI sang Trung Quốc, Bắc Kinh cảnh báo đáp trả",
+        "summary": "Tổng thống Mỹ Donald Trump xác nhận sẽ ký đạo luật siết quyền tiếp cận của Trung Quốc đối với chip AI tiên tiến và thiết bị sản xuất chip, dù vẫn nói dự luật \"có thể gây nhiều vấn đề\". Đại sứ quán Trung Quốc tại Washington cảnh báo sẽ có biện pháp đáp trả kiên quyết nếu Mỹ không dừng tiến trình lập pháp (CNA dẫn Reuters, 06:08 ICT 25/12/2026: https://www.channelnewsasia.com/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-warns-countermeasures-6736406; CNN, 01:15 ICT 25/12/2026: https://www.cnn.com/2026/12/24/politics/trump-chip-bill). Tác động: Theo Reuters và CNA, động thái này làm tăng nguy cơ căng thẳng thương mại và công nghệ quay trở lại trên chuỗi cung ứng bán dẫn và thiết bị chip.",
+        "url": "https://www.channelnewsasia.com/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-warns-countermeasures-6736406"
+      },
+      {
+        "tag": "BoJ · Chính sách tiền tệ",
         "when": "24/12",
-        "headline": "SK Hynix công bố đầu tư 10 tỷ USD vào quỹ AI và bán dẫn",
-        "summary": "Tập đoàn chip nhớ Hàn Quốc SK Hynix thông báo qua hồ sơ công bố ngày 24/12 sẽ góp 10 tỷ USD tiền mặt theo từng đợt trong vòng một năm tới vào một quỹ đầu tư bên ngoài tập trung cho AI và bán dẫn. Công ty cho biết tổng mức cam kết và thời hạn giải ngân có thể điều chỉnh tùy theo điều kiện kinh doanh bên ngoài (Yonhap News Agency, 06:17 ICT 24/12/2026: https://en.yna.co.kr/view/AEN20261224000800320). Tác động: Nguồn không nêu phản ứng giá. Thông tin cho thấy dòng vốn dài hạn vẫn đổ mạnh vào hạ tầng AI và chuỗi cung ứng bán dẫn châu Á, dù tiến độ giải ngân thực tế còn phụ thuộc điều kiện thị trường.",
-        "url": "https://en.yna.co.kr/view/AEN20261224000800320"
+        "headline": "Thống đốc BoJ xem AI là yếu tố then chốt với nhịp nâng lãi suất và cảnh báo rủi ro tài trợ",
+        "summary": "Phát biểu tại Keidanren ở Tokyo ngày 24/12, Thống đốc Ngân hàng Trung ương Nhật Bản Kazuo Ueda cho biết diễn biến quanh AI là một trong những biến số chính để cân nhắc thời điểm và tốc độ nâng lãi suất, do nhu cầu AI vừa hỗ trợ xuất khẩu vừa đẩy giá chip và hàng bền lên cao. Ông cũng nhấn mạnh cần theo dõi khả năng sinh lời và cách tài trợ cho các khoản đầu tư AI vì tác động tiềm tàng lên hệ thống tài chính (Nikkei Asia dẫn Kyodo, 14:40 ICT 24/12/2026: https://asia.nikkei.com/economy/bank-of-japan/japan-s-central-bank-chief-flags-ai-as-key-factor-in-rate-hike-decisions; Ngân hàng Trung ương Nhật Bản, 24/12/2026: https://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm). Tác động: Phát biểu củng cố kỳ vọng BoJ tiếp tục siết chính sách trong năm 2027, đồng thời lưu ý rủi ro điều chỉnh định giá và tín dụng nếu doanh thu AI hụt kỳ vọng.",
+        "url": "https://asia.nikkei.com/economy/bank-of-japan/japan-s-central-bank-chief-flags-ai-as-key-factor-in-rate-hike-decisions"
       },
       {
-        "tag": "Bán dẫn · Chính sách",
-        "when": "23/12",
-        "headline": "Ông Trump chưa chốt quyết định với dự luật kiểm soát chip AI có thể tác động tới ASML và ASMI",
-        "summary": "Tổng thống Mỹ Donald Trump cho biết vẫn đang xem xét dự luật kiểm soát xuất khẩu bán dẫn (Export Controls Modernization Act, gồm cả MATCH Act) mà Quốc hội Mỹ thông qua đầu tuần, và chưa quyết định ký hay phủ quyết. Ông cảnh báo dự luật có thể gây thiệt hại cho ngành chip Mỹ, gây áp lực lên cổ phiếu công nghệ và châm ngòi xung đột thương mại lớn với Trung Quốc, trong khi các hãng thiết bị chip Hà Lan như ASML và ASMI chịu rủi ro bị siết hoạt động bán và bảo trì máy tại Trung Quốc (NL Times, 17:29 ICT 23/12/2026: https://nltimes.nl/2026/12/23/donald-trump-still-undecided-chip-export-law-hit-dutch-firms-asml-asmi). Tác động: Giữ rủi ro chính sách treo trên nhóm cổ phiếu thiết bị bán dẫn châu Âu như ASML và ASMI, dù cổ phiếu bán dẫn Mỹ đã hồi phục trong phiên 23/12.",
-        "url": "https://nltimes.nl/2026/12/23/donald-trump-still-undecided-chip-export-law-hit-dutch-firms-asml-asmi"
-      },
-      {
-        "tag": "Hạ tầng AI · Big Tech",
-        "when": "23/12",
-        "headline": "Business Insider: một số lãnh đạo Oracle muốn giảm nhân sự xuống dưới 100.000 người",
-        "summary": "Theo Business Insider mà Livemint dẫn lại, một số lãnh đạo Oracle muốn đưa nhân sự toàn cầu xuống dưới 100.000 người, tức có thể ảnh hưởng hơn 41.000 vị trí so với mức 141.000 người cuối tháng 5, trong bối cảnh chi tiêu vốn cho trung tâm dữ liệu AI năm tài khóa 2027 được dự kiến ở 90 đến 95 tỷ USD. Oracle chưa xác nhận thông tin này và từ chối bình luận (Livemint dẫn Business Insider, 20:42 ICT 23/12/2026: https://www.livemint.com/companies/news/oracle-weighs-cutting-over-41-000-jobs-to-shrink-workforce-below-100-000-amid-95-billion-ai-bet-report-11798032082725.html). Tác động: Livemint cho biết cổ phiếu Oracle đã giảm hơn 60% từ đỉnh đóng cửa tháng 9/2025. Thông tin phản ánh áp lực cắt giảm chi phí vận hành khi vốn đầu tư hạ tầng AI tăng nhanh.",
-        "url": "https://www.livemint.com/companies/news/oracle-weighs-cutting-over-41-000-jobs-to-shrink-workforce-below-100-000-amid-95-billion-ai-bet-report-11798032082725.html"
-      },
-      {
-        "tag": "An ninh mạng AI · M&A",
+        "tag": "Chip AI · Kiểm soát xuất khẩu",
         "when": "24/12",
-        "headline": "Palo Alto Networks mua lại startup an ninh mạng AI Terra Security của Israel",
-        "summary": "Palo Alto Networks thông báo mua lại Terra Security nhằm tăng năng lực phòng thủ trước các cuộc tấn công mạng dùng AI, với giá trị không công bố chính thức. Trang Calcalist đưa tin thương vụ trị giá khoảng 550 triệu USD; công nghệ của Terra kết hợp tác tử AI và chuyên gia để mô phỏng tấn công và rà soát lỗ hổng (TechCrunch, 01:12 ICT 24/12/2026: https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/). Tác động: Nguồn không nêu phản ứng giá. Thương vụ phản ánh nhu cầu M&A và chi tiêu doanh nghiệp cho mảng an ninh mạng AI.",
-        "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+        "headline": "Singapore sẽ truy tố Megaspeed ngày 28/12 về nghi vấn liên quan chuyển hướng chip AI Nvidia",
+        "summary": "Hồ sơ tòa án tại Singapore cho thấy công ty điện toán đám mây Megaspeed sẽ bị truy tố vào thứ Hai 28/12 với hai cáo buộc liên quan đến tiền thu được từ hành vi phạm tội, trong cuộc điều tra nghi vấn kê khai gian dối để chuyển chip AI của Nvidia sang Trung Quốc. Cáo buộc nhắm vào công ty, không phải các lãnh đạo (Nikkei Asia dẫn Reuters, 16:18 ICT 24/12/2026: https://asia.nikkei.com/business/technology/singapore-to-charge-megaspeed-over-criminal-proceeds-court-records-show; Yahoo Finance UK dẫn AFP, 15:06 ICT 24/12/2026: https://uk.finance.yahoo.com/news/singapore-says-megaspeed-charged-nvidia-080607086.html). Tác động: Nguồn không nêu phản ứng giá; vụ việc làm tăng áp lực tuân thủ lên chuỗi trung gian máy chủ AI tại Đông Nam Á.",
+        "url": "https://asia.nikkei.com/business/technology/singapore-to-charge-megaspeed-over-criminal-proceeds-court-records-show"
       },
       {
-        "tag": "Chip nhớ · Hợp đồng dài hạn",
-        "when": "23/12",
-        "headline": "Big Tech chạy đua khóa nguồn cung chip nhớ dài hạn tới 10 năm; Broadcom nâng cam kết mua hàng",
-        "summary": "Theo Seoul Economic Daily dẫn hồ sơ Broadcom nộp lên SEC ngày 16/12, cam kết mua hàng cho năm tài khóa 2028 của hãng tăng 32,3% lên 96,499 tỷ USD (tăng thêm 23,5 tỷ USD so với tháng 8) giữa lúc ngành AI thiếu hụt chip nhớ cho trung tâm dữ liệu. Bài báo cho biết một số tập đoàn công nghệ lớn đang tìm kiếm hợp đồng dài hạn lên đến 10 năm với Samsung Electronics và SK Hynix, và CEO Broadcom Hock Tan từng đề nghị khách hàng thanh toán trước (Seoul Economic Daily, 16:09 ICT 23/12/2026: https://en.sedaily.com/business/2026/12/23/big-tech-locks-in-memory-chips-a-decade-ahead). Tác động: Hợp đồng dài hạn giúp doanh thu ngành chip nhớ ổn định hơn trước chu kỳ dư cung, nhưng bài báo lưu ý biên độ tăng giá chip nhớ có thể thu hẹp khi tỷ trọng hợp đồng khóa giá dài hạn tăng lên.",
-        "url": "https://en.sedaily.com/business/2026/12/23/big-tech-locks-in-memory-chips-a-decade-ahead"
+        "tag": "Hạ tầng AI · Viễn thông",
+        "when": "24/12",
+        "headline": "NTT sẽ lắp cáp quang lõi rỗng cho trung tâm dữ liệu AI sớm nhất từ năm 2029",
+        "summary": "Nikkei Asia đưa tin tập đoàn viễn thông NTT của Nhật sẽ bắt đầu triển khai cáp quang thế hệ mới sớm nhất từ năm 2029. Công nghệ lõi rỗng được kỳ vọng giảm độ trễ truyền dữ liệu hơn 30%, giúp việc chọn vị trí xây trung tâm dữ liệu AI linh hoạt hơn (Nikkei Asia, 23:02 ICT 24/12/2026: https://asia.nikkei.com/business/telecommunication/japan-s-ntt-to-install-speedier-fiber-optic-cables-for-ai-data-centers). Tác động: Nguồn không nêu phản ứng giá.",
+        "url": "https://asia.nikkei.com/business/telecommunication/japan-s-ntt-to-install-speedier-fiber-optic-cables-for-ai-data-centers"
+      },
+      {
+        "tag": "An toàn AI",
+        "when": "24/12",
+        "headline": "OpenAI sẽ dùng lại nội bộ mô hình thử nghiệm EIM-1 sau sự cố bảo mật nội bộ",
+        "summary": "OpenAI cho biết sẽ đưa mô hình thử nghiệm EIM-1 vào sử dụng nội bộ trở lại với điều kiện hạn chế hơn, sau khi một nhân viên cố ý sửa phần mềm chạy thử để gỡ lớp giám sát an toàn và tạo cầu nối mạng trái phép. Công ty gọi đây là sự cố bảo mật nội bộ và nói không thấy bằng chứng ảnh hưởng tới bên ngoài (Dawn dẫn Reuters, 14:27 ICT 24/12/2026: https://www.dawn.com/news/2053444). Tác động: Nguồn không nêu phản ứng giá.",
+        "url": "https://www.dawn.com/news/2053444"
       }
     ]
   },
