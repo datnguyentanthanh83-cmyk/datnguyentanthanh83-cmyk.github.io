@@ -2,8 +2,8 @@ window.MACRO_DATA = {
   "meta": {
     "title": "Macro Markets Dashboard",
     "subtitle": "Theo dõi hàng ngày · Lãi suất · Tỷ giá · Tài sản rủi ro · Châu Á",
-    "dateLabel": "T5 tối · 24/12/2026",
-    "asOf": "Bản tối · số liệu tính đến ~19:35 24/12/2026 (giờ VN)",
+    "dateLabel": "T6 sáng · 25/12/2026",
+    "asOf": "Bản sáng · số liệu tính đến ~07:25 25/12/2026 (giờ VN)",
     "schedule": "Lịch cập nhật: Sáng ~07:30 (T2–T7) · Tối ~19:30 (T2–T6)"
   },
   "cards": [
@@ -40,7 +40,7 @@ window.MACRO_DATA = {
           "name": "ZQ/FedWatch T1/2027 (+25bp)",
           "day": "86% (Hold 14%)",
           "dayClass": "down",
-          "week": "86% (23/12) · 63% (1T)",
+          "week": "86% (23/12) · 86% (1T)",
           "weekClass": "flat"
         },
         {
@@ -51,7 +51,7 @@ window.MACRO_DATA = {
           "weekClass": "flat"
         },
         {
-          "name": "Đơn trợ cấp thất nghiệp (tuần 19/12 · TB 4T)",
+          "name": "Đơn trợ cấp thất nghiệp (19/12 · TB 4T)",
           "day": "181k (dự báo 190k)",
           "dayClass": "down",
           "week": "184.5k (đáy từ 1969)",
@@ -71,28 +71,28 @@ window.MACRO_DATA = {
       "cols": [
         "Chỉ số",
         "Δ vs 23/12",
-        "Δ vs 17/12 (1T)"
+        "Δ vs 18/12 (1T)"
       ],
       "rows": [
         {
-          "name": "2Y UST (4.866%)",
-          "day": "+0.1bp (vs 23/12: 4.865%)",
-          "dayClass": "down",
-          "week": "+11.9bp",
+          "name": "2Y UST (4.855%)",
+          "day": "−1.0bp (vs 23/12: 4.865%)",
+          "dayClass": "up",
+          "week": "+3.3bp",
           "weekClass": "down"
         },
         {
-          "name": "10Y UST (5.030%)",
-          "day": "+0.2bp (30Y: 5.427%)",
-          "dayClass": "down",
-          "week": "+8.3bp",
-          "weekClass": "down"
-        },
-        {
-          "name": "2s10s (+16.4bp)",
-          "day": "+0.1bp (5Y: 4.871%)",
+          "name": "10Y UST (5.028%)",
+          "day": "0.0bp (30Y: 5.432%)",
           "dayClass": "flat",
-          "week": "−3.6bp",
+          "week": "+4.3bp",
+          "weekClass": "down"
+        },
+        {
+          "name": "2s10s (+17.3bp)",
+          "day": "+1.0bp (5Y: 4.862%)",
+          "dayClass": "flat",
+          "week": "+1.0bp",
           "weekClass": "flat"
         }
       ]
@@ -101,15 +101,15 @@ window.MACRO_DATA = {
       "title": "DXY",
       "cols": [
         "Chỉ số",
-        "% ngày (vs sáng 24/12)",
-        "% vs 17/12 (1T)"
+        "% ngày (vs tối 24/12)",
+        "% vs 18/12 (1T)"
       ],
       "rows": [
         {
-          "name": "DXY (106.217)",
-          "day": "−0.14% (−0.148đ)",
+          "name": "DXY (106.064)",
+          "day": "−0.14% (−0.153đ)",
           "dayClass": "up",
-          "week": "−0.04%",
+          "week": "−0.35%",
           "weekClass": "up"
         }
       ]
@@ -185,50 +185,50 @@ window.MACRO_DATA = {
       "title": "Equities & Risk",
       "cols": [
         "Chỉ số",
-        "% ngày (chốt 23/12 · live)",
-        "% vs 17/12 (1T)"
+        "% ngày (chốt sớm 24/12)",
+        "% vs 18/12 (1T)"
       ],
       "rows": [
         {
-          "name": "S&P 500 (7,378.44 · chốt 23/12)",
-          "day": "+0.82%",
+          "name": "S&P 500 (7,430.93 · chốt 24/12)",
+          "day": "+0.71%",
           "dayClass": "up",
-          "week": "+5.80%",
+          "week": "+1.78%",
           "weekClass": "up"
         },
         {
-          "name": "Nasdaq (25,028.96 · chốt 23/12)",
-          "day": "+1.14%",
+          "name": "Nasdaq (25,187.15 · chốt 24/12)",
+          "day": "+0.63%",
           "dayClass": "up",
-          "week": "+6.74%",
+          "week": "+1.20%",
           "weekClass": "up"
         },
         {
-          "name": "Dow (50,106.46 · chốt 23/12)",
-          "day": "+0.65%",
+          "name": "Dow (50,539.15 · chốt 24/12)",
+          "day": "+0.86%",
           "dayClass": "up",
-          "week": "+4.57%",
+          "week": "+1.95%",
           "weekClass": "up"
         },
         {
-          "name": "Russell 2000 (2,688.78 · chốt 23/12)",
-          "day": "+0.45%",
+          "name": "Russell 2000 (2,701.40 · chốt 24/12)",
+          "day": "+0.47%",
           "dayClass": "up",
-          "week": "+3.15%",
+          "week": "+0.53%",
           "weekClass": "up"
         },
         {
-          "name": "SOX (9,831.27 · chốt 23/12)",
-          "day": "+1.75%",
-          "dayClass": "up",
-          "week": "STOXX50E: +0.31% · FTSE: +0.39%",
-          "weekClass": "up"
+          "name": "SOX (9,743.25 · chốt 24/12)",
+          "day": "−0.90%",
+          "dayClass": "down",
+          "week": "Ngược dòng nhóm chip Mỹ",
+          "weekClass": "down"
         },
         {
-          "name": "VIX (15.58 live · BTC $48,359 +2.59%)",
-          "day": "−0.64% (vs 15.68)",
+          "name": "VIX (14.82 · BTC $49,204 +4.38%)",
+          "day": "−5.48% (vs 15.68)",
           "dayClass": "up",
-          "week": "−38.66% (vs 15/12: 25.40)",
+          "week": "BTC +7.67% (vs 19/12)",
           "weekClass": "up"
         }
       ]
@@ -238,28 +238,28 @@ window.MACRO_DATA = {
       "cols": [
         "Tài sản",
         "% ngày (vs chốt 23/12)",
-        "% vs 17/12 (1T)"
+        "% vs 18/12 (1T)"
       ],
       "rows": [
         {
-          "name": "WTI HĐ T2 ($80.72)",
-          "day": "−0.70% (−$0.57)",
+          "name": "WTI HĐ T2 ($80.63)",
+          "day": "−0.81% (−$0.66)",
           "dayClass": "up",
-          "week": "+0.36%",
+          "week": "−1.19%",
+          "weekClass": "up"
+        },
+        {
+          "name": "Brent HĐ T2 ($90.59)",
+          "day": "−0.07% (−$0.06)",
+          "dayClass": "up",
+          "week": "+0.63%",
           "weekClass": "down"
         },
         {
-          "name": "Brent HĐ T2 ($90.13)",
-          "day": "−0.57% (−$0.52)",
+          "name": "Vàng COMEX ($3,651.50 · Bạc $42.81)",
+          "day": "+0.91% (Đồng $5.51, +0.75%)",
           "dayClass": "up",
-          "week": "+2.04%",
-          "weekClass": "down"
-        },
-        {
-          "name": "Vàng COMEX ($3,653.40 · Bạc $42.58)",
-          "day": "+0.96% (Đồng $5.51, +0.63%)",
-          "dayClass": "up",
-          "week": "−0.84%",
+          "week": "−0.16%",
           "weekClass": "down"
         }
       ]
@@ -269,14 +269,14 @@ window.MACRO_DATA = {
       "cols": [
         "Chỉ số",
         "% ngày / mới nhất",
-        "% vs 17/12 / dư nợ"
+        "% vs 18/12 / dư nợ"
       ],
       "rows": [
         {
           "name": "VN-Index 1.571,11 (đóng 24/12) · KN +168 tỷ HOSE (+192 tỷ 3 sàn)",
           "day": "−2.15% (−34,48đ)",
           "dayClass": "down",
-          "week": "−5.22% (vs 17/12: 1.657,60)",
+          "week": "−4.39% (vs 18/12: 1.643,33)",
           "weekClass": "down"
         },
         {
@@ -287,17 +287,17 @@ window.MACRO_DATA = {
           "weekClass": "flat"
         },
         {
-          "name": "LNH NHNN 23/12: ON 2,23 · 1W 3,09 · 2W 8,49 · 1M 8,68 (3M: 8,55)",
+          "name": "LNH NHNN 23/12: ON 2,23 · 1W 3,09 · 2W 8,49 · 1M 8,68 (kỳ tiếp: 28/12)",
           "day": "2.23% (ON, −0,56 đpt)",
           "dayClass": "up",
           "week": "8.68% (1M, +0,12 đpt)",
           "weekClass": "down"
         },
         {
-          "name": "TT 25.713 (24/12, −6đ) · VCB 25.740–25.770/26.150 (19:20) · SJC 130,5–134,5",
-          "day": "25,960 (mid CK, −100đ vs sáng)",
-          "dayClass": "up",
-          "week": "−0.54% (vs 17/12: 26.100)",
+          "name": "TT 25.713 (24/12, −6đ) · VCB 07:15 25.740–25.770/26.150 · SJC 131,5–135,5",
+          "day": "25,960 (mid CK, đi ngang)",
+          "dayClass": "flat",
+          "week": "−0.38% (vs 18/12: 26.060)",
           "weekClass": "up"
         }
       ]
@@ -306,23 +306,23 @@ window.MACRO_DATA = {
       "title": "Asia Markets",
       "cols": [
         "Chỉ số",
-        "% ngày (chốt 24/12)",
-        "% vs 17/12 (1T)"
+        "% ngày (24–25/12)",
+        "Ghi chú phiên"
       ],
       "rows": [
         {
-          "name": "Nikkei 225 (chốt 24/12: 60,615.39)",
-          "day": "+0.70%",
+          "name": "Nikkei 225 (mở 25/12: 60,649.38)",
+          "day": "+0.06%",
           "dayClass": "up",
-          "week": "JP10Y: 2.742% (+1.3bp)",
+          "week": "Tokyo Core CPI +3.1% · JP10Y 2.735%",
           "weekClass": "flat"
         },
         {
-          "name": "Kospi (24/12: 5,246.43)",
+          "name": "Kospi (chốt 24/12: 5,246.43)",
           "day": "+0.44%",
           "dayClass": "up",
-          "week": "Tăng cùng nhóm bán dẫn",
-          "weekClass": "up"
+          "week": "Nghỉ lễ Giáng sinh 25/12",
+          "weekClass": "flat"
         },
         {
           "name": "Taiex (chốt 24/12: 38,040.02)",
@@ -335,14 +335,14 @@ window.MACRO_DATA = {
           "name": "Hang Seng (nửa ngày 24/12: 22,697.41)",
           "day": "+0.46%",
           "dayClass": "up",
-          "week": "Hưởng lợi gia hạn đình chiến Mỹ–Trung",
-          "weekClass": "up"
+          "week": "Nghỉ lễ Giáng sinh 25/12",
+          "weekClass": "flat"
         },
         {
           "name": "Shanghai Comp (chốt 24/12: 3,583.72)",
-          "day": "+0.14%",
-          "dayClass": "up",
-          "week": "USD/CNY: 6.6786 (−0.38%)",
+          "day": "UNCH",
+          "dayClass": "flat",
+          "week": "PBOC 200 tỷ NDT MLF hôm nay · CNY 6.6785",
           "weekClass": "up"
         }
       ]
@@ -351,29 +351,29 @@ window.MACRO_DATA = {
       "title": "FX — Majors",
       "cols": [
         "Cặp",
-        "Mức tối 24/12",
-        "% vs 17/12 (1T)"
+        "Mức sáng 25/12",
+        "% vs 18/12 (1T)"
       ],
       "rows": [
         {
-          "name": "EUR/USD (ngày: +0.18%)",
-          "day": "1.0693",
+          "name": "EUR/USD (ngày: +0.01%)",
+          "day": "1.0704",
           "dayClass": "up",
-          "week": "−0.11%",
-          "weekClass": "down"
-        },
-        {
-          "name": "GBP/USD (ngày: +0.24%)",
-          "day": "1.2780",
-          "dayClass": "up",
-          "week": "+0.20%",
+          "week": "+0.37%",
           "weekClass": "up"
         },
         {
-          "name": "USD/JPY (ngày: +0.07%)",
-          "day": "161.94",
+          "name": "GBP/USD (ngày: −0.08%)",
+          "day": "1.2780",
+          "dayClass": "down",
+          "week": "+0.07%",
+          "weekClass": "up"
+        },
+        {
+          "name": "USD/JPY (ngày: −0.01%)",
+          "day": "161.93",
           "dayClass": "flat",
-          "week": "+0.12%",
+          "week": "+0.09%",
           "weekClass": "flat"
         }
       ]
@@ -382,42 +382,42 @@ window.MACRO_DATA = {
   "geoNews": {
     "badge": "GEO PULSE · 24H",
     "title": "Địa chính trị · Tin quan trọng",
-    "subtitle": "Các diễn biến nổi bật cập nhật đến ~19:35 ICT (24/12) tác động đến dầu mỏ, vận tải biển, thương mại và dòng vốn rủi ro",
+    "subtitle": "Các diễn biến nổi bật cập nhật đến ~07:25 ICT (25/12) tác động đến dầu mỏ, vận tải biển, thương mại và dòng vốn rủi ro",
     "items": [
       {
-        "tag": "Iraq · Dầu mỏ",
+        "tag": "Hormuz · Mỹ–Iran",
         "tagClass": "oil",
-        "when": "24/12 · Reuters / Zawya",
-        "headline": "Bốn nguồn cảng và ngành dầu khí xác nhận xuất khẩu dầu miền nam Iraq vẫn duy trì bình thường",
-        "summary": "Bất chấp loạt vụ tấn công bằng drone vào ba tàu dầu ngoài khơi cảng Basra ngày 23/12, Reuters ngày 24/12 dẫn lời bốn nguồn tin làm việc trực tiếp tại cảng và ngành dầu khí cho biết hoạt động xuất khẩu dầu qua các cảng miền nam Iraq vẫn đang tiếp diễn bình thường. Thông tin này giúp hạ nhiệt phần nào lo ngại đứt gãy nguồn cung tức thời, kéo dầu Brent lùi nhẹ về quanh $90,13/thùng và WTI về $80,72/thùng."
-      },
-      {
-        "tag": "Hormuz · Hàng hải",
-        "tagClass": "oil",
-        "when": "24/12 · The National / JMIC / Mehr",
-        "headline": "Lượt tàu qua eo Hormuz giảm 41,4% theo tuần; Tehran tiếp tục tuyên bố thêm tàu trúng thủy lôi",
-        "summary": "Tờ The National dẫn số liệu cho thấy lưu lượng tàu đi qua eo Hormuz giảm 41,4% trong tuần qua xuống còn 126 lượt (từ mức 215 lượt tuần trước đó), trong khi Trung tâm Thông tin Hàng hải Hỗn hợp (JMIC) đánh giá rủi ro hành động thù địch có chủ đích là rất cao. Phía IRGC và quân đội Iran ngày 24/12 tiếp tục tuyên bố thêm 3–4 tàu dầu bốc cháy vì thủy lôi tại Hormuz, nhưng các tuyên bố này vẫn chưa được xác nhận độc lập."
+        "when": "24–25/12 · Reuters / X News / UKMTO",
+        "headline": "Bộ trưởng Tài chính Bessent bác bỏ cáo buộc thủy lôi tại Hormuz; Iran tiếp tục tuyên bố 11–12 tàu trúng mìn",
+        "summary": "Ngày 24/12, Bộ trưởng Tài chính Mỹ Scott Bessent bác bỏ thông tin của Iran về việc hàng loạt tàu dầu trúng thủy lôi tại eo biển Hormuz, khẳng định tuyến hàng hải vẫn mở cho tàu thương mại (trừ dầu của IRGC đang bị phong tỏa). Phía Iran tuyên bố 11–12 tàu đã trúng mìn hoặc phát nổ trong hai ngày qua, trong khi UKMTO ghi nhận sự cố an ninh gần Oman và đang điều tra. Tổng thống Trump hiện phát tín hiệu chưa tấn công mới ngay lập tức vào Iran, giữ Brent quanh $90,59/thùng và WTI $80,63/thùng."
       },
       {
         "tag": "Mỹ – Trung Quốc",
         "tagClass": "macro",
-        "when": "24/12 · CNN / CNBC / Reuters",
-        "headline": "Gia hạn đình chiến thương mại tới 10/07/2027 nâng đỡ chứng khoán châu Á và châu Âu dịp Giáng sinh",
-        "summary": "Xác nhận từ Bộ trưởng Tài chính Scott Bessent và USTR Jamieson Greer về việc kéo dài Thỏa thuận Busan thêm 6 tháng tiếp tục hỗ trợ tâm lý rủi ro trong phiên 24/12, giúp Nikkei (+0,70%), Taiex (+2,06%), Hang Seng (+0,46%) và chứng khoán châu Âu (STOXX50E +0,31%, FTSE +0,39%) duy trì sắc xanh. Tuy nhiên, rủi ro quanh dự luật kiểm soát chip AI vẫn treo trên bàn Tổng thống Donald Trump."
+        "when": "24/12 · BBC / Reuters / CNBC",
+        "headline": "Phố Wall đón nhịp tăng Giáng sinh sau khi Mỹ–Trung gia hạn đình chiến thương mại 6 tháng",
+        "summary": "Xác nhận gia hạn đình chiến thương mại thêm 6 tháng từ Bộ trưởng Tài chính Scott Bessent và USTR Jamieson Greer giúp chứng khoán Mỹ đồng loạt tăng trong phiên đóng cửa sớm 24/12: S&P 500 +0,71% lên 7.430,93 (+1,77% cả tuần), Dow +0,86% lên 50.539,15 và Nasdaq +0,63% lên 25.187,15. Dù vậy, chỉ số bán dẫn SOX ngược dòng giảm 0,90% khi dự luật kiểm soát chip AI vẫn chờ chữ ký của Tổng thống Trump."
       },
       {
-        "tag": "Trung Quốc · Chính sách tiền tệ",
+        "tag": "Nhật Bản · Lạm phát",
         "tagClass": "macro",
-        "when": "24/12 · PBOC / The Paper",
-        "headline": "PBOC thông báo thực hiện 200 tỷ NDT MLF 1 năm ngày 25/12, bù đắp cân bằng bằng repo mua đứt",
-        "summary": "Ngân hàng Nhân dân Trung Quốc (PBOC) công bố sẽ triển khai 200 tỷ NDT công cụ MLF kỳ hạn 1 năm vào ngày 25/12 so với 400 tỷ NDT đáo hạn (hút ròng MLF 200 tỷ NDT). Khác với tháng 11 rút ròng tổng thể, tháng 12 này PBOC đã bơm ròng 200 tỷ NDT qua nghiệp vụ mua đứt nghịch đảo (kỳ hạn 3 tháng +300 tỷ, 6 tháng −100 tỷ), giữ trạng thái thanh khoản trung hạn trung tính."
+        "when": "25/12 · Bloomberg / Reuters",
+        "headline": "CPI lõi Tokyo tháng 12 vọt lên 3,1% YoY — mức cao nhất kể từ tháng 6/2025",
+        "summary": "Số liệu do Bộ Nội vụ Nhật Bản công bố sáng 25/12 cho thấy CPI lõi khu vực Tokyo (loại trừ thực phẩm tươi sống) tăng 3,1% so với cùng kỳ từ mức điều chỉnh 2,8% trước đó, chủ yếu do giá năng lượng leo thang. Diễn biến này củng cố kỳ vọng BOJ tiếp tục lộ trình tăng lãi suất, đẩy lợi suất TPCP Nhật kỳ hạn 10 năm nhích lên 2,735% trong khi USD/JPY giằng co quanh 161,93 giữa nỗi lo can thiệp tỷ giá."
       },
       {
-        "tag": "Anh – Iran · Trung Đông",
+        "tag": "Trung Quốc · PBOC",
+        "tagClass": "macro",
+        "when": "24–25/12 · PBOC / The Paper / Sina",
+        "headline": "PBOC triển khai 200 tỷ NDT MLF 1 năm ngày 25/12, hút ròng 200 tỷ nhưng đã bù đắp qua mua đứt nghịch đảo",
+        "summary": "Sáng 25/12, Ngân hàng Nhân dân Trung Quốc (PBOC) thực hiện 200 tỷ NDT công cụ MLF kỳ hạn 1 năm (đấu thầu đa giá) so với 400 tỷ NDT đáo hạn, ghi nhận tháng thứ ba liên tiếp thu hẹp quy mô gia hạn MLF. Tuy nhiên, tính chung tháng 12 PBOC đã bơm ròng 200 tỷ NDT qua nghiệp vụ mua đứt nghịch đảo (1.300 tỷ mới so với 1.100 tỷ đáo hạn), giữ mặt bằng thanh khoản trung hạn cuối năm ở trạng thái cân bằng."
+      },
+      {
+        "tag": "Châu Âu · ECB",
         "tagClass": "risk",
-        "when": "24/12 · Reuters / BBC / AFP / ISW",
-        "headline": "Căng thẳng ngoại giao Anh–Iran cùng điểm nóng Taiz và Beirut giữ phí rủi ro địa chính trị cao",
-        "summary": "Lập trường cứng rắn của Bộ Ngoại giao Anh cáo buộc Iran giam giữ tùy tiện công dân Anh làm tăng rủi ro trừng phạt ngoại giao từ châu Âu đối với Tehran. Song song, giao tranh quanh Taiz (Yemen), biểu tình phản đối giải giáp Hezbollah tại Beirut và kế hoạch nối lại diễn đàn chiến lược Mỹ–Israel về Iran khiến giới đầu tư duy trì phòng thủ với vàng ($3.653,40/oz, +0,96%)."
+        "when": "24/12 · Reuters / Econostream",
+        "headline": "Quan chức ECB Stournaras dự báo tạm dừng tăng lãi suất ở kỳ họp tới để đánh giá dữ liệu",
+        "summary": "Trong cuộc phỏng vấn với Reuters ngày 24/12, thành viên Hội đồng Thống đốc ECB Yannis Stournaras cho biết ngân hàng trung ương châu Âu nhiều khả năng sẽ tạm dừng chu kỳ nâng lãi suất tại cuộc họp tháng 2/2027 để quan sát thêm tác động của cú sốc năng lượng và diễn biến lạm phát. Phát biểu ôn hòa hơn giúp EUR/USD trụ vững quanh 1,0704 dù kỳ vọng Fed thắt chặt vẫn neo cao."
       }
     ]
   },
@@ -464,49 +464,49 @@ window.MACRO_DATA = {
   },
   "comment": {
     "badge": "NHẬN ĐỊNH · MACRO ECO",
-    "title": "Bức tranh vĩ mô tối 24/12: VN-Index thủng đáy năm 1.571,11 bất chấp thanh khoản NHNN bơm mạnh; xuất khẩu Iraq chưa đứt gãy",
+    "title": "Bức tranh vĩ mô sáng 25/12: Phố Wall mở sóng Santa Claus nhờ đình chiến Mỹ–Trung; Tokyo CPI vọt 3,1%; VN-Index thử thách vùng 1.550–1.570 khi thế giới nghỉ lễ",
     "paragraphs": [
-      "1) Fed và truyền dẫn dòng tiền USD: Trong khung tin từ 07:18 ICT đến ~19:35 ICT thứ Năm 24/12/2026, bức tranh chính sách tiền tệ Mỹ vẫn giữ nguyên trục thắt chặt sau báo cáo PCE tháng 11 (+3,8% YoY, lõi +3,4%) và số đơn trợ cấp thất nghiệp tuần 19/12 ở đáy lịch sử 181.000 đơn. Theo dữ liệu hợp đồng tương lai quỹ liên bang (/ZQ tại Frenzy Capital sáng 24/12 ET), thị trường vẫn định giá 86% xác suất Fed nâng thêm 25bp lên 4,25–4,50% tại kỳ họp ngày 26–27/01/2027 (chỉ 14% giữ nguyên). Lợi suất trái phiếu kho bạc Mỹ kỳ hạn 10 năm đứng vững trên ngưỡng 5% tại 5,030% (+0,2bp so với chốt 23/12, +8,3bp theo tuần), kỳ hạn 2 năm ở 4,866% (+11,9bp theo tuần) và chênh lệch 2s10s ở +16,4bp, trong khi lợi suất thực TIPS 10Y quanh 2,87% tiếp tục phản ánh chi phí vốn thực cao. Chỉ số DXY dịu nhẹ về 106,217 (−0,14% so với mốc sáng 24/12) trong giao dịch thưa thớt trước giờ mở cửa sớm của Phố Wall đêm Giáng sinh, nhưng chưa đủ đảo chiều áp lực rút vốn khỏi các tài sản định giá nhạy cảm lãi suất tại thị trường mới nổi.",
-      "2) Trump, Bộ Tài chính Mỹ và địa chính trị thương mại: Động lực nâng đỡ chính của phiên 24/12 trên thị trường quốc tế vẫn là xác nhận gia hạn đình chiến thương mại Mỹ–Trung thêm 6 tháng (tới 10/07/2027) từ Bộ trưởng Tài chính Scott Bessent và USTR Jamieson Greer. Tuy nhiên, rủi ro chính sách công nghệ vẫn treo lơ lửng khi Tổng thống Donald Trump chưa đưa ra quyết định ký hay phủ quyết dự luật kiểm soát xuất khẩu bán dẫn (Export Controls Modernization Act, bao gồm MATCH Act) mới được Quốc hội thông qua. Tại Mỹ, phiên giao dịch thứ Năm 24/12 sẽ đóng cửa sớm vào lúc 13:00 ET (01:00 ICT sáng 25/12) và toàn thị trường nghỉ lễ Giáng sinh vào thứ Sáu 25/12; các số liệu kinh tế Mỹ kế tiếp cùng thanh khoản mỏng trong kỳ nghỉ làm gia tăng rủi ro biến động giật cục ở tỷ giá USD/JPY và giá dầu nếu xuất hiện tin đột xuất từ Trung Đông hoặc Nhà Trắng.",
-      "3) Việt Nam — VN-Index thủng đáy năm 2026, NHNN bơm 16.015 tỷ OMO mới và tỷ giá VCB hạ nhiệt: Phiên giao dịch ngày 24/12 chứng kiến cú bán tháo mạnh diện rộng trên thị trường chứng khoán Việt Nam khi VN-Index rơi 34,48 điểm (−2,15%) xuống 1.571,11 điểm — chính thức thủng mốc tâm lý 1.600 và rơi về vùng thấp nhất 16 tháng. Thanh khoản khớp lệnh và thỏa thuận trên HOSE tăng 20,6% lên 13.076,5 tỷ đồng (tổng 3 sàn đạt hơn 13.436 tỷ đồng), với độ rộng áp đảo nghiêng về bên bán (443 mã giảm, gồm 30 mã giảm sàn, gấp bốn lần 110 mã tăng); nhóm vốn hóa lớn VN30 mất 38 điểm xuống 1.661 điểm (26/30 mã giảm), chịu lực kéo chính từ VIC (−1,8%) và VHM (−3,3%, tổng cộng lấy đi 9,62 điểm), ngân hàng (VPB −3,2%, ACB −2,9%, CTG −2,5%, MBB −2,3%, VCB −2,1%), chứng khoán (TCX −6,6%, VND −5,5%, SSI −4,5%) và bất động sản (DXG, DIG giảm sàn). Điểm sáng hiếm hoi là khối ngoại quay lại mua ròng 168 tỷ đồng trên HOSE theo Nhân Dân (192 tỷ đồng toàn thị trường theo Znews, tập trung HPG +60 tỷ, FPT +44 tỷ, MBB +33 tỷ). Về thanh khoản hệ thống, theo công bố NHNN phiên 24/12 (trích từ tygiachoden.com), cơ quan điều hành bơm mới 16.015,35 tỷ đồng qua kênh mua kỳ hạn OMO lãi suất 4,5%/năm — gồm 7 ngày 6.099,05 tỷ (2/2 thành viên), 14 ngày 9.472,72 tỷ (4/4), 28 ngày 172,62 tỷ (1/1) và 91 ngày 270,96 tỷ (1/1) — song đây mới là khối lượng phát sinh, chưa có số đáo hạn hay số dư cầm cố cập nhật mới sau mốc 149.748,97 tỷ đồng (tham chiếu ngày 21/12). Trên thị trường liên ngân hàng ngày áp dụng 23/12, lãi suất bình quân tiếp tục phân hóa cực đoan: kỳ hạn qua đêm hạ 0,56 đpt về 2,23%/năm (doanh số 845.801 tỷ đồng) và 1 tuần giảm 0,23 đpt về 3,09%, nhưng các kỳ hạn vượt năm lại leo thang mạnh với 2 tuần lên 8,49% (+0,24 đpt) và 1 tháng vọt lên 8,68% (+0,12 đpt; 3 tháng ở 8,55%). Ở kênh tỷ giá, truyền dẫn nội địa bất ngờ dịu lại khi NHNN hạ tỷ giá trung tâm 6 đồng về 25.713 VND/USD và Vietcombank lúc 19:20 tối 24/12 niêm yết giảm mạnh 100 đồng ở cả hai chiều xuống 25.740 (mua tiền mặt) – 25.770 (mua CK) / 26.150 VND/USD (bán ra; mid CK 25.960, −0,54% so với 17/12). Vàng miếng SJC tiếp tục đi ngang ngày thứ ba liên tiếp tại 130,5–134,5 triệu đồng/lượng.",
-      "4) Nhật Bản — Nikkei chốt xanh nhưng USD/JPY tiến sát ngưỡng rủi ro can thiệp 162,00: Chốt phiên giao dịch ngày 24/12, chỉ số Nikkei 225 tăng 0,70% (+418,76 điểm) lên 60.615,39 điểm, được nâng đỡ bởi tâm lý tích cực từ thỏa thuận đình chiến Mỹ–Trung và phiên tăng của nhóm bán dẫn Mỹ. Tuy nhiên, trên thị trường ngoại hối, cặp USD/JPY nhích lên 161,94 (+0,07% trong ngày), áp sát vùng tâm lý 162,00 ngay trong bối cảnh thanh khoản toàn cầu mỏng dịp Giáng sinh. Lợi suất trái phiếu chính phủ Nhật kỳ hạn 10 năm (JGB 10Y) tiếp tục leo lên 2,742% (+1,3bp so với chốt trước), cho thấy chênh lệch lợi suất Mỹ–Nhật vẫn giữ áp lực yếu lên đồng yên và làm tăng rủi ro Bộ Tài chính Nhật Bản có thể bất ngờ can thiệp vào những khung giờ thanh khoản mỏng cuối năm.",
-      "5) Trung Quốc và Châu Á — PBOC cân bằng thanh khoản trung hạn, Taiex bật tăng hơn 2%: Trên khắp châu Á phiên 24/12, sắc xanh quay trở lại đồng loạt nhờ tin gia hạn đình chiến thương mại Mỹ–Trung: Taiex tăng mạnh 2,06% lên 38.040,02 điểm (bù đắp phần lớn cú giảm 3,61% ngày trước đó), Kospi nhích 0,44% lên 5.246,43 điểm, Hang Seng chốt phiên rút ngắn tăng 0,46% lên 22.697,41 điểm và Shanghai Composite tăng nhẹ 0,14% lên 3.583,72 điểm trong khi USD/CNY giảm 0,38% về 6,6786. Về chính sách tiền tệ, Ngân hàng Nhân dân Trung Quốc (PBOC) chiều 24/12 thông báo sẽ triển khai 200 tỷ NDT MLF kỳ hạn 1 năm vào ngày 25/12 để thay thế 400 tỷ NDT đáo hạn; tuy vậy, do PBOC đã bơm ròng tổng cộng 200 tỷ NDT qua nghiệp vụ mua đứt nghịch đảo trong tháng 12 (+300 tỷ kỳ hạn 3 tháng, −100 tỷ kỳ hạn 6 tháng), tổng lượng thanh khoản trung hạn tháng này đạt trạng thái bù đắp ngang bằng thay vì thắt chặt ròng như tháng 11.",
-      "6) Vĩ mô khác — Dầu hạ nhiệt nhờ xuất khẩu Iraq vẫn chạy bình thường, vàng và BTC cùng hồi phục: Chiều 24/12, thị trường năng lượng ghi nhận nhịp hạ nhiệt nhẹ với dầu Brent kỳ hạn giảm 0,57% (−$0,52) xuống $90,13/thùng và WTI giảm 0,70% (−$0,57) xuống $80,72/thùng sau khi Reuters dẫn bốn nguồn cảng và ngành dầu khí xác nhận xuất khẩu dầu miền nam Iraq vẫn diễn ra bình thường bất chấp vụ tấn công tàu dầu gần Basra ngày 23/12. Tuy nhiên, việc lưu lượng tàu qua eo Hormuz giảm tới 41,4% trong tuần qua (126 lượt so với 215 lượt) cùng các tuyên bố chưa được kiểm chứng của IRGC về thủy lôi giữ phí rủi ro địa chính trị cao và thúc đẩy nhu cầu trú ẩn: vàng COMEX tăng 0,96% lên $3.653,40/oz, bạc tăng 1,85% lên $42,58/oz và đồng tăng 0,63% lên $5,506. Trên thị trường tài sản số và chứng khoán châu Âu, Bitcoin bật tăng 2,59% lên $48.358,86, STOXX 50E nhích 0,31% lên 6.260,87 và FTSE 100 tăng 0,39% lên 10.949,65 trong phiên giao dịch thưa thớt trước kỳ nghỉ Giáng sinh, còn VIX lùi nhẹ về 15,58.",
-      "7) Kịch bản 24–72 giờ tới (tổng hợp cùng dữ liệu địa chính trị và lăng kính dòng tiền Fed): (a) Kịch bản cơ sở: Phố Wall đóng cửa sớm đêm 24/12 và nghỉ lễ 25/12 trong biên độ hẹp; xuất khẩu dầu miền nam Iraq tiếp tục vận hành nhưng lưu lượng Hormuz thấp giữ Brent neo trong vùng $89–93/thùng, UST 10Y quanh 4,98–5,08% và DXY quanh 105,8–106,6. (b) Kịch bản bất lợi (Upside rủi ro): Một sự cố hàng hải thực tế tại Hormuz được UKMTO/Reuters xác nhận độc lập hoặc ông Trump ký ban hành dự luật kiểm soát chip AI đẩy Brent vượt $95/thùng, thổi bùng kỳ vọng lạm phát và đẩy USD/JPY vượt 162,5 (kích hoạt cảnh báo can thiệp mạnh từ Tokyo), từ đó kéo dài áp lực định giá lên chứng khoán Việt Nam sau cú thủng mốc 1.600. (c) Kịch bản thuận lợi (Downside rủi ro): Tin hạ nhiệt ngoại giao quanh Vịnh Ba Tư hoặc lực cầu bắt đáy trong nước quay lại khi tỷ giá Vietcombank đã lùi về 26.150 VND/USD và khối ngoại đảo chiều mua ròng giúp dầu lùi về dưới $88/thùng, UST 10Y hạ nhiệt dưới 4,95% và tạo điều kiện cho VN-Index kiểm định lại vùng 1.595–1.605 điểm. Đây là phân tích kịch bản vĩ mô tham khảo, không phải khuyến nghị đầu tư."
+      "1) Fed & Dòng tiền USD (Fed money-flow lens): Sau quyết định nâng lãi suất 25bp ngày 09/12 đưa dải mục tiêu lên 4,00–4,25% (phiếu 11–1, dot plot cuối 2027 ở 4,625%), dữ liệu vĩ mô Mỹ tuần qua xác nhận cả hai trụ cột nhiệm vụ kép đều chưa cho phép Fed nới tay: lạm phát PCE lõi tháng 11 ở mức +0,2% MoM và +3,4% YoY (BEA 23/12), trong khi GDP Q3/2026 cuối cùng tăng +4,3% QoQ quy năm và đơn trợ cấp thất nghiệp tuần 19/12 rơi xuống 181.000 — vùng thấp nhất kể từ năm 1969. Thị trường hợp đồng tương lai ZQ chốt ngày 24/12 tiếp tục định giá 86% xác suất Fed tăng thêm 25bp tại kỳ họp 26–27/01/2027 (lãi suất hiệu dụng hàm ý 4,355%, lãi suất đỉnh ~4,80%). Theo chuỗi truyền dẫn dòng tiền Fed, lãi suất thực neo cao và lợi suất TPCP Mỹ 10 năm giữ vững trên ngưỡng 5,028% (2Y lùi nhẹ 1bp về 4,855%, 2s10s nới lên +17,3bp) tiếp tục siết điều kiện tài chính ở phần chi phí vốn dài hạn, ngay cả khi chỉ số DXY hạ nhiệt nhẹ về 106,064 (−0,35% tuần) nhờ tâm lý ưa rủi ro cuối năm. Điểm cần theo dõi để xác nhận thay đổi chế độ (regime change) là liệu lạm phát năng lượng từ cú sốc Hormuz có kéo kỳ vọng lạm phát vượt tầm kiểm soát hay thị trường lao động bất ngờ nguội nhanh hơn dự báo.",
+      "2) Chính quyền Trump & Bộ Tài chính Mỹ: Tâm điểm chính sách 24 giờ qua là xác nhận chính thức từ Bộ trưởng Tài chính Scott Bessent và Đại diện Thương mại Jamieson Greer về việc gia hạn đình chiến thương mại Mỹ–Trung thêm 6 tháng, tạo bệ đỡ cho phiên đóng cửa sớm Giáng sinh trên Phố Wall (S&P 500 +0,71% lên 7.430,93, Dow +0,86% lên 50.539,15, Nasdaq +0,63% lên 25.187,15, VIX lùi 5,48% về 14,82). Dù vậy, sự phân hóa thể hiện rõ khi chỉ số bán dẫn SOX giảm ngược dòng 0,90% xuống 9.743,25 bởi dự luật kiểm soát xuất khẩu chip AI vẫn đang chờ Tổng thống Trump ký hay phủ quyết. Ở mặt trận năng lượng–địa chính trị, ông Bessent công khai bác bỏ cáo buộc thủy lôi của Iran tại eo Hormuz và khẳng định tàu thương mại vẫn lưu thông bình thường, song song với tín hiệu của Nhà Trắng về việc chưa tiến hành đợt không kích mới ngay lập tức. Rủi ro đòn bẩy hiện nằm ở các vị thế bán khống biến động (VIX dưới 15) và kỳ vọng tăng trưởng định giá cao trong bối cảnh lợi suất 10Y vẫn nằm trên 5%.",
+      "3) Việt Nam (OMO, LNH, Tỷ giá & VN-Index): Bước vào phiên thứ Sáu 25/12 khi các thị trường Mỹ và phần lớn châu Âu đóng cửa nghỉ lễ Giáng sinh, dòng tiền nội sẽ giữ vai trò quyết định sau cú giảm mạnh phiên 24/12 khiến VN-Index mất 34,48 điểm (−2,15%) về 1.571,11 điểm — thủng mốc tâm lý 1.600 và đáy 16 tháng kèm thanh khoản HOSE tăng 20,6% lên 13.076,5 tỷ đồng (−4,40% so với mức 1.643,33 ngày 18/12). Điểm sáng cân bằng là khối ngoại đảo chiều mua ròng 168 tỷ đồng trên HOSE (+192 tỷ toàn thị trường) và áp lực tỷ giá dịu đi đáng kể: Vietcombank lúc 07:15 sáng 25/12 giữ niêm yết USD ở 25.740 (mua tiền mặt) / 25.770 (chuyển khoản) / 26.150 (bán ra, mid CK 25.960, giảm 100 đồng so với sáng 24/12), còn tỷ giá trung tâm NHNN áp dụng ngày 24/12 là 25.713 đồng (−6 đồng). Về thanh khoản hệ thống, phiên 24/12 NHNN tiếp tục bơm mới 16.015,35 tỷ đồng qua OMO ở cả 4 kỳ hạn (7 ngày: 6.099 tỷ; 14 ngày: 9.473 tỷ; 28 ngày: 173 tỷ; 91 ngày: 271 tỷ) tại lãi suất trúng thầu 4,5%/năm; quy mô dư nợ cầm cố tham chiếu gần nhất (21/12) đạt 149.748,97 tỷ đồng (bên cạnh khoản hoán đổi ngoại tệ 14 ngày 24.434 tỷ đồng ngày 23/12 sẽ đáo hạn vào 06/01/2027). Lãi suất liên ngân hàng công bố mới nhất kỳ 23/12 (kỳ công bố tiếp theo là 28/12) cho thấy cấu trúc kỳ hạn phân hóa cực mạnh: qua đêm (ON) hạ nhiệt về 2,23% (−0,56 đpt) và 1 tuần (7D) về 3,09% (−0,23 đpt), nhưng kỳ hạn vượt năm vẫn rất căng với 2 tuần (14D) leo lên 8,49% (+0,24 đpt) và 1 tháng (30D) vọt 8,68% (+0,12 đpt). Theo kênh truyền dẫn Fed → UST 10Y >5% → USD/VND → dư địa điều hành của NHNN, việc giữ lãi suất kỳ hạn dài cao trong mùa chốt sổ cuối năm đang tạo lực cản trực tiếp cho định giá cổ phiếu nhạy cảm lãi suất, trong khi vàng miếng SJC sáng 25/12 tăng mạnh 1 triệu đồng lên 131,5–135,5 triệu đồng/lượng theo đà đi lên của vàng thế giới.",
+      "4) Nhật Bản: Số liệu CPI lõi Tokyo tháng 12 công bố sáng 25/12 đạt +3,1% YoY (vượt mức điều chỉnh 2,8% của tháng trước và là mức nhanh nhất kể từ tháng 6/2025), chủ yếu do áp lực giá năng lượng leo thang. Kết quả này củng cố luận điểm rằng Ngân hàng Trung ương Nhật Bản (BOJ) khó có thể ngừng lộ trình bình thường hóa lãi suất trong năm 2027, sau phát biểu của Thống đốc Ueda coi yếu tố AI là biến số quan trọng cho tốc độ nâng lãi suất. Sáng nay trên thị trường mở cửa tại Tokyo, lợi suất TPCP Nhật 10 năm nhích lên 2,735% (+0,6bp) và Nikkei 225 gần như đi ngang ở 60.649,38 (+0,06%). Cặp USD/JPY tiếp tục dao động căng thẳng quanh 161,93 trong bối cảnh thanh khoản toàn cầu mỏng dịp Giáng sinh khiến nguy cơ biến động giật cục hoặc can thiệp tỷ giá tăng lên.",
+      "5) Trung Quốc: Trọng tâm châu Á hôm nay là nghiệp vụ MLF kỳ hạn 1 năm trị giá 200 tỷ NDT của PBOC so với 400 tỷ NDT đáo hạn (hút ròng 200 tỷ NDT, tháng thứ ba liên tiếp thu hẹp gia hạn). Tuy nhiên, bức tranh thanh khoản tổng thể không bị siết chặt đột ngột vì trong tháng 12 PBOC đã bơm ròng 200 tỷ NDT qua nghiệp vụ mua đứt nghịch đảo (1.300 tỷ mới so với 1.100 tỷ đáo hạn), duy trì trạng thái trung tính có kiểm soát trước tuần cuối năm. Chỉ số Shanghai Composite chốt phiên 24/12 đi ngang tại 3.583,72 và Hang Seng tăng 0,46% nửa ngày trước kỳ nghỉ 25/12, trong khi đồng USD/CNY lùi 0,38% về 6,6785 nhờ hiệu ứng tích cực từ thỏa thuận gia hạn đình chiến thương mại 6 tháng với Mỹ.",
+      "6) Vĩ mô khác (Châu Âu, Hàng hóa & Tiền số): Tại châu Âu, quan chức ECB Yannis Stournaras ngày 24/12 phát tín hiệu ôn hòa khi nhận định ECB nhiều khả năng sẽ tạm dừng tăng lãi suất vào tháng 2/2027 để quan sát dữ liệu, giúp lợi suất Bund Đức 10 năm giữ quanh 3,257% và EUR/USD nhích lên 1,0704. Trên thị trường hàng hóa, dầu Brent giao dịch quanh $90,59/thùng và WTI quanh $80,63/thùng khi yếu tố cung thực tế (Mỹ bác bỏ đứt gãy eo Hormuz, xuất khẩu miền nam Iraq duy trì ổn định) đối trọng với rủi ro tấn công tàu dầu chưa hạ nhiệt. Kim loại quý tiếp tục hút dòng tiền phòng thủ với vàng COMEX đứng tại $3.651,50/oz (+0,91% so với chốt 23/12) và bạc bật +2,40% lên $42,81/oz; đồng tăng nhẹ +0,75% lên $5,5125/lb. Đáng chú ý, Bitcoin bứt phá +4,38% lên $49.203,75 trước kỳ đáo hạn quyền chọn trị giá 9,4 tỷ USD khi thanh khoản cuối năm mỏng và tâm lý rủi ro cải thiện sau đình chiến Mỹ–Trung.",
+      "7) Kịch bản 24–72h (Góc nhìn rủi ro, không phải khuyến nghị đầu tư): Ở kịch bản cơ sở (55%), thanh khoản quốc tế mỏng trong ngày nghỉ Giáng sinh và cuối tuần khiến DXY dao động biên hẹp 105,80–106,40, Brent neo trong vùng $88–$93/thùng và lợi suất 10Y giữ quanh 4,98–5,08%; tại Việt Nam, VN-Index nỗ lực tìm điểm cân bằng quanh 1.550–1.575 điểm nhờ lực đỡ mua ròng ngoại và tỷ giá hạ nhiệt, dù đà hồi còn bị kìm hãm bởi lãi suất LNH kỳ hạn 2W–1M neo cao. Ở kịch bản tích cực (25%), dòng tiền nội hấp thụ tốt lượng cung ép cuối năm, vàng và dầu hạ nhiệt rõ khi xác nhận Hormuz lưu thông thông suốt, giúp VN-Index nhanh chóng kiểm định lại vùng 1.595–1.605 điểm. Ở kịch bản bất lợi (20%), xuất hiện xác nhận độc lập về tàu thương mại hư hại nặng tại Hormuz kéo Brent vượt $95/thùng hoặc Tổng thống Trump ký luật siết chip AI cứng rắn hơn dự kiến, kích hoạt cú giật lợi suất UST 10Y vượt 5,10%, USD/JPY biến động mạnh qua 162,50 và áp lực bán giải chấp kéo VN-Index lùi sâu hơn dưới 1.550 điểm."
     ]
   },
   "trading": {
     "badge": "CHIẾN LƯỢC TRADING · GÓC NHÌN CẤU TRÚC",
-    "title": "Tôn trọng tín hiệu gãy hỗ trợ 1.600 khi thanh khoản bán gia tăng; chờ cấu trúc cân bằng mới quanh 1.550–1.570",
-    "body": "Về cấu trúc kỹ thuật sau phiên 24/12, VN-Index đóng cửa ở mức thấp nhất phiên (1.571,11 điểm, −2,15%), chính thức phá vỡ ngưỡng hỗ trợ tâm lý 1.600 và đáy năm 2026 kèm thanh khoản HOSE tăng 20,6% lên 13.076,5 tỷ đồng — cho thấy áp lực cung chủ động vẫn đang chiếm ưu thế chứ chưa có dấu hiệu cạn kiệt bán. Dù hai yếu tố tích cực xuất hiện song song gồm khối ngoại đảo chiều mua ròng (+168 tỷ HOSE) và giá bán USD tại Vietcombank giảm mạnh 100 đồng về 26.150 VND/USD, áp lực thanh khoản liên ngân hàng kỳ hạn vượt năm vẫn rất căng (2W 8,49%, 1M 8,68%) trong khi UST 10Y neo trên 5,03%. Trong bối cảnh thị trường quốc tế nghỉ lễ Giáng sinh ngày mai 25/12, dòng tiền nội sẽ tự định đoạt xu hướng phiên cuối tuần: cần theo dõi chặt khả năng giữ vùng 1.550–1.560 điểm, sự thu hẹp số mã giảm sàn và tín hiệu rút chân có khối lượng đi kèm trước khi đánh giá nhịp hồi kỹ thuật quay lại kiểm định 1.595–1.600 điểm. Ưu tiên duy trì tỷ trọng tiền mặt an toàn, kiểm soát chặt đòn bẩy và không bắt đáy sớm khi xu hướng ngắn hạn chưa xác nhận đảo chiều. Đây là phân tích cấu trúc thị trường để tham khảo theo dõi, không phải khuyến nghị mua hay bán."
+    "title": "Quan sát phản ứng vùng 1.550–1.570 trong phiên thanh khoản ngoại trống; tránh vội vàng trước khi cấu trúc giá và lực cầu xác nhận",
+    "body": "Về cấu trúc kỹ thuật bước vào phiên 25/12, VN-Index vừa đóng cửa ở mức thấp nhất phiên 24/12 (1.571,11 điểm, −2,15%) sau khi phá vỡ mốc hỗ trợ tâm lý 1.600 và đáy năm 2026 kèm khối lượng HOSE tăng 20,6% lên 13.076,5 tỷ đồng. Phiên hôm nay diễn ra trong bối cảnh Phố Wall, châu Âu, Hong Kong và Hàn Quốc nghỉ lễ Giáng sinh, đồng nghĩa lực cầu ngoại và tín hiệu định hướng từ thị trường Mỹ sẽ tạm lắng — quyền chủ động xu hướng hoàn toàn nằm ở dòng tiền nội trong giai đoạn cuối năm có áp lực thanh khoản LNH kỳ hạn 2W–1M rất cao (8,49%–8,68%). Điểm tích cực để theo dõi là chênh lệch tỷ giá hạ nhiệt (VCB bán 26.150 VND/USD) và khối ngoại đã ngừng bán ròng đột biến (+168 tỷ HOSE ngày 24/12). Về quản trị vị thế, nên ưu tiên quan sát chặt hai tín hiệu kỹ thuật trong vùng 1.550–1.570 điểm: (1) số lượng mã giảm sàn thu hẹp rõ rệt so với mức 30 mã ngày 24/12 và (2) xuất hiện lực cầu hấp thụ cuối phiên giúp thu hẹp râu nến dưới đi kèm thanh khoản ổn định trước khi đánh giá khả năng hồi kỹ thuật lên vùng 1.595–1.605 điểm. Giữ tỷ trọng tiền mặt thận trọng, hạn chế đòn bẩy margin qua kỳ nghỉ cuối tuần và theo dõi rủi ro biến động dầu/tỷ giá đầu tuần tới. Đây là phân tích cấu trúc thị trường để tham khảo theo dõi, không phải khuyến nghị mua hay bán."
   },
-  "sources": "Nguồn dữ liệu: CNBC (~19:24–19:34 tối thứ Năm 24/12/2026 giờ VN: .DXY, US2Y/5Y/10Y/30Y, JP10Y, DE10Y, .SPX/.IXIC/.DJI/.RUT/.SOX chốt 23/12, .VIX, .N225/.HSI/.SSEC/.KS11/.TWII/.STI chốt 24/12, .STOXX50E/.FTSE, @CL.1, @LCO.1, @GC.1, @SI.1, @HG.1, BTC.CM=, EUR=/GBP=/AUD=/JPY=/CNY=); Vietcombank XML (19:20 ICT 24/12); VOV (tỷ giá trung tâm NHNN 24/12: 25.713); tygiachoden.com dẫn NHNN (OMO 24/12: 16.015,35 tỷ @4,5%; LNH 23/12: ON 2,23 / 1W 3,09 / 2W 8,49 / 1M 8,68); Nhân Dân & Znews (đóng cửa HOSE/VN-Index 24/12: 1.571,11); 24h.com.vn & HCT (vàng SJC 24/12); Frenzy Capital (/ZQ FedWatch 24/12); Reuters/Zawya (xuất khẩu dầu miền nam Iraq 24/12); The National & Mehr News (lưu lượng eo Hormuz, tuyên bố thủy lôi); The Paper / PBOC (kế hoạch MLF 25/12); FXStreet (USD/JPY 24/12). Không phải khuyến nghị đầu tư.",
+  "sources": "Nguồn dữ liệu: CNBC (~06:55–07:22 sáng thứ Sáu 25/12/2026 giờ VN: .DXY, US2Y/5Y/10Y/30Y, JP10Y, DE10Y, .SPX/.IXIC/.DJI/.RUT/.SOX/.VIX, @CL.1, @LCO.1, @GC.1, @SI.1, @HG.1, EUR=/GBP=/AUD=/JPY=/CNY=, BTC.CB=, .N225/.KS11/.TWII/.HSI/.SSEC); BBNTimes/Reuters/BBC/CNBC (chốt sớm Giáng sinh Mỹ 24/12 & gia hạn đình chiến Mỹ–Trung 6 tháng); Frenzy Capital (FedWatch ZQ T1/2027 86% live 24/12); BEA/DOL (GDP Q3 +4,3%, PCE T11 +3,8%/lõi +3,4%, claims 181k); Bloomberg/Reuters (Tokyo Core CPI T12 +3,1% YoY); PBOC/The Paper/Sina (MLF 200 tỷ NDT 25/12); Reuters/Econostream (ECB Stournaras); X News/UKMTO/The National (eo Hormuz); NHNN/Stockbiz/FireAnt (LNH kỳ 23/12, OMO 24/12 ref), HOSE (VN-Index 24/12), Vietcombank XML (07:15 25/12), Vietbao/gia.ai.vn (SJC sáng 25/12). Phần Tin AI bảo toàn 5 mục đã kiểm chứng từ Geo Pulse. Dữ liệu chỉ phục vụ theo dõi và phân tích vĩ mô, không phải khuyến nghị đầu tư.",
   "bottomLine": [
-    "VN-Index phiên 24/12 giảm 34,48 điểm (−2,15%) về 1.571,11 điểm — thủng đáy năm 2026 với 443 mã giảm (30 mã sàn) và thanh khoản HOSE tăng 20,6% lên 13.076,5 tỷ; điểm sáng là khối ngoại đảo chiều mua ròng 168 tỷ HOSE (+192 tỷ toàn TT).",
-    "Thanh khoản NHNN: phiên 24/12 bơm mới 16.015,35 tỷ OMO (4 kỳ hạn 7N/14N/28N/91N @4,5%); LNH 23/12 phân hóa mạnh (ON hạ về 2,23%, 1W 3,09%, nhưng 2W leo 8,49% và 1M vọt 8,68%). Tỷ giá VCB tối 24/12 giảm 100đ về 25.770/26.150, tỷ giá trung tâm 25.713 (−6đ).",
-    "Địa chính trị & năng lượng: Reuters dẫn bốn nguồn xác nhận xuất khẩu dầu miền nam Iraq vẫn chạy bình thường, kéo Brent lùi về $90,13 (−0,57%) và WTI $80,72 (−0,70%), dù lưu lượng Hormuz giảm 41,4% theo tuần và vàng bật tăng $3.653,40 (+0,96%).",
-    "Quốc tế trước kỳ nghỉ Giáng sinh: UST 10Y giữ vững trên 5% (5,030%), FedWatch T1/2027 neo 86% nâng 25bp, DXY dịu về 106,22; PBOC thông báo 200 tỷ NDT MLF 25/12 (bù đắp ngang bằng bởi mua đứt nghịch đảo); chứng khoán châu Á xanh nhờ đình chiến Mỹ–Trung."
+    "Phố Wall chốt sớm Giáng sinh 24/12 khởi sắc nhờ Mỹ–Trung gia hạn đình chiến 6 tháng: S&P 500 đạt 7.430,93 (+0,71%, +1,77% tuần), Dow 50.539,15 (+0,86%), Nasdaq 25.187,15 (+0,63%), VIX rơi về 14,82 (−5,48%); riêng SOX ngược dòng −0,90% vì rủi ro dự luật chip AI.",
+    "Lãi suất & tiền tệ toàn cầu: FedWatch T1/2027 giữ 86% tăng 25bp (dải hiện tại 4,00–4,25%), UST 10Y giữ 5,028%, DXY dịu về 106,064; CPI lõi Tokyo T12 vọt 3,1% YoY củng cố hướng tăng lãi suất BOJ (JP10Y 2,735%, USD/JPY 161,93); ECB Stournaras phát tín hiệu tạm dừng tháng 2/2027.",
+    "Việt Nam trước giờ mở cửa 25/12: giữ mốc VN-Index 1.571,11 (−2,15% ngày 24/12, đáy 16 tháng, KN +168 tỷ HOSE); OMO 24/12 bơm mới 16.015,35 tỷ @4,5% (dư ref 21/12: 149.749 tỷ); LNH 23/12 ON 2,23% / 7D 3,09% nhưng 14D 8,49% / 30D 8,68%; VCB 07:15 ổn định 25.740–25.770/26.150, SJC tăng lên 131,5–135,5 triệu/lượng.",
+    "Địa chính trị & hàng hóa: Bộ trưởng Tài chính Bessent bác bỏ cáo buộc thủy lôi tại Hormuz của Iran dù UKMTO vẫn điều tra sự cố gần Oman; Brent giữ $90,59, WTI $80,63, vàng $3.651,50, BTC vọt $49.203,75 (+4,38%); PBOC tiến hành 200 tỷ NDT MLF 1 năm sáng nay (cân bằng qua repo mua đứt)."
   ],
   "catalysts": [
     {
-      "when": "Đêm 24/12 – 25/12",
-      "what": "Phố Wall đóng cửa sớm 01:00 ICT 25/12 và nghỉ lễ Giáng sinh cả ngày 25/12; thanh khoản toàn cầu mỏng làm tăng rủi ro giật tỷ giá USD/JPY quanh vùng 162,00"
+      "when": "Hôm nay 25/12",
+      "what": "Thị trường Mỹ, châu Âu, Hong Kong, Hàn Quốc nghỉ lễ Giáng sinh; Việt Nam (HOSE/HNX), Nhật Bản và Trung Quốc giao dịch — theo dõi vùng 1.550–1.570 của VN-Index và kết quả đấu thầu 200 tỷ NDT MLF của PBOC"
     },
     {
-      "when": "25/12 (Việt Nam & Trung Quốc)",
-      "what": "Theo dõi phản ứng VN-Index quanh vùng 1.550–1.570 sau cú thủng 1.600 và kết quả đấu thầu 200 tỷ NDT MLF 1 năm của PBOC"
+      "when": "Cuối tuần 25–28/12",
+      "what": "Đáo hạn quyền chọn Bitcoin trị giá $9,4 tỷ, thanh khoản FX mỏng tăng rủi ro giật USD/JPY quanh 162,00; NHNN công bố kỳ lãi suất LNH tiếp theo vào 28/12"
     },
     {
       "when": "25/12 – 06/01/2027",
-      "what": "Kiểm chứng các tuyên bố thủy lôi tại eo Hormuz qua Reuters/UKMTO, động thái ký/phủ quyết dự luật chip AI của ông Trump và đáo hạn khoản FX swap 14N 24.434 tỷ đồng của NHNN (06/01)"
+      "what": "Kiểm chứng các tuyên bố thủy lôi tại eo Hormuz qua UKMTO/Reuters, quyết định ký/phủ quyết dự luật chip AI của Tổng thống Trump và đáo hạn FX swap 14N 24.434 tỷ đồng của NHNN (06/01)"
     },
     {
       "when": "26–27/01/2027",
-      "what": "Kỳ họp FOMC đầu năm 2027 (ZQ futures định giá 86% tăng 25bp lên 4,25–4,50%)"
+      "what": "Kỳ họp FOMC đầu năm 2027 (ZQ futures định giá 86% nâng lãi suất thêm 25bp lên 4,25–4,50%)"
     }
   ],
   "footer": {
-    "left": "Macro Eco · Bản tin vĩ mô tối · 24/12/2026",
+    "left": "Macro Eco · Bản tin vĩ mô sáng · 25/12/2026",
     "source": "Fed · U.S. Treasury · ECB · BOJ · PBOC · NHNN · HOSE · Vietcombank/SJC — Không phải khuyến nghị đầu tư."
   }
 };
