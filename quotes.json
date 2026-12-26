@@ -1,30 +1,30 @@
 {
-  "asOf": "2026-12-25 19:35:00 ICT",
-  "asOfUnix": 1798202100,
-  "provider": "cnbc+hose+vcb-xml+sjc-2512-toi",
+  "asOf": "2026-12-26 07:25:00 ICT",
+  "asOfUnix": 1798244700,
+  "provider": "cnbc+coinbase+hose+vcb-xml+sjc-2612-sang",
   "quotes": {
     "dxy": {
       "price": 106.064,
       "prevClose": 106.217,
       "chgPct": -0.144045,
       "chgAbs": -0.153,
-      "ts": 1798202100000,
+      "ts": 1798244700000,
       "source": "cnbc-2412-close-retained",
       "pairId": 8827,
       "retained": true,
-      "asOf": "2026-12-25T19:35:00+07:00",
-      "sourceNote": "Giữ chốt 24/12 (CNBC .DXY 106,064); Mỹ/Âu nghỉ lễ Giáng sinh 25/12"
+      "asOf": "2026-12-26T07:25:00+07:00",
+      "sourceNote": "Giữ chốt 24/12 (CNBC .DXY 106,064); Mỹ/Âu nghỉ lễ Giáng sinh 25/12, mở lại thứ Hai 28/12"
     },
     "ust10y": {
       "price": 5.028,
       "prevClose": 5.028,
       "chgPct": 0,
       "chgAbs": 0,
-      "ts": 1798202100000,
+      "ts": 1798244700000,
       "source": "cnbc-2412-close-retained",
       "pairId": 23705,
       "retained": true,
-      "asOf": "2026-12-25T19:35:00+07:00",
+      "asOf": "2026-12-26T07:25:00+07:00",
       "sourceNote": "Giữ chốt sớm 24/12 (CNBC US10Y 5,028%); thị trường trái phiếu Mỹ nghỉ lễ 25/12"
     },
     "ust2y": {
@@ -32,11 +32,11 @@
       "prevClose": 4.865,
       "chgPct": -0.20555,
       "chgAbs": -0.01,
-      "ts": 1798202100000,
+      "ts": 1798244700000,
       "source": "cnbc-2412-close-retained",
       "pairId": 23701,
       "retained": true,
-      "asOf": "2026-12-25T19:35:00+07:00",
+      "asOf": "2026-12-26T07:25:00+07:00",
       "sourceNote": "Giữ chốt sớm 24/12 (CNBC US2Y 4,855%) so với 23/12 (4,865%); nghỉ lễ 25/12"
     },
     "vnindex": {
@@ -44,185 +44,187 @@
       "prevClose": 1571.11,
       "chgPct": 0.129208,
       "chgAbs": 2.03,
-      "ts": 1798202100000,
+      "ts": 1798244700000,
       "source": "hose-2512-close",
       "pairId": 41063,
       "retained": false,
-      "asOf": "2026-12-25T19:35:00+07:00",
-      "sourceNote": "Đóng cửa HOSE thứ Sáu 25/12/2026: 1.573,14 (+2,03đ, +0,13%), tuần −70,19đ (−4,27%), KN HOSE −483 tỷ"
+      "asOf": "2026-12-26T07:25:00+07:00",
+      "sourceNote": "Đóng cửa phiên thứ Sáu 25/12/2026 (HOSE/CNBC .VNI 1.573,14; cả tuần −70,19đ / −4,27%)"
     },
     "wti": {
       "price": 80.63,
       "prevClose": 81.29,
       "chgPct": -0.811908,
       "chgAbs": -0.66,
-      "ts": 1798202100000,
+      "ts": 1798244700000,
       "source": "cnbc-2412-close-retained",
       "pairId": 8849,
       "retained": true,
-      "asOf": "2026-12-25T19:35:00+07:00",
-      "sourceNote": "Giữ chốt 24/12 (CNBC @CL.1 80,63; ICE ref $80,93); NYMEX nghỉ lễ Giáng sinh 25/12"
+      "asOf": "2026-12-26T07:25:00+07:00",
+      "sourceNote": "Giữ chốt 24/12 (CNBC @CL.1 $80,63); NYMEX nghỉ lễ 25/12"
     },
     "brent": {
-      "price": 90.59,
-      "prevClose": 90.65,
-      "chgPct": -0.066189,
-      "chgAbs": -0.06,
-      "ts": 1798202100000,
-      "source": "cnbc-2412-close-retained",
+      "price": 90.8,
+      "prevClose": 90.59,
+      "chgPct": 0.231814,
+      "chgAbs": 0.21,
+      "ts": 1798244700000,
+      "source": "cnbc-ice-2512-ref",
       "pairId": 8833,
       "retained": true,
-      "asOf": "2026-12-25T19:35:00+07:00",
-      "sourceNote": "Giữ chốt 24/12 (CNBC @LCO.1 90,59; ICE ref $90,80); ICE nghỉ lễ Giáng sinh 25/12"
+      "asOf": "2026-12-26T07:25:00+07:00",
+      "sourceNote": "ICE @LCO.1 tham chiếu 25/12 06:00 CET ($90,80); so với mốc tham chiếu trước $90,59 (24/12), nghỉ lễ Giáng sinh"
     },
     "gold": {
       "price": 3651.5,
       "prevClose": 3618.6,
       "chgPct": 0.909191,
       "chgAbs": 32.9,
-      "ts": 1798202100000,
+      "ts": 1798244700000,
       "source": "cnbc-2412-close-retained",
       "pairId": 8830,
       "retained": true,
-      "asOf": "2026-12-25T19:35:00+07:00",
-      "sourceNote": "Giữ chốt 24/12 (CNBC @GC.1 3.651,50); COMEX nghỉ lễ Giáng sinh 25/12"
+      "asOf": "2026-12-26T07:25:00+07:00",
+      "sourceNote": "Giữ chốt COMEX 24/12 (CNBC @GC.1 $3.651,50); Kitco giao ngay đóng cửa ~3.636,08 sáng 26/12"
     },
     "spx": {
       "price": 7430.93,
       "prevClose": 7378.44,
       "chgPct": 0.711397,
       "chgAbs": 52.49,
-      "ts": 1798202100000,
+      "ts": 1798244700000,
       "source": "cnbc-2412-close-retained",
       "pairId": 166,
       "retained": true,
-      "asOf": "2026-12-25T19:35:00+07:00",
-      "sourceNote": "Giữ đóng cửa sớm 24/12 (7.430,93, +0,71%); Mỹ nghỉ lễ Giáng sinh 25/12"
+      "asOf": "2026-12-26T07:25:00+07:00",
+      "sourceNote": "Giữ chốt sớm 24/12 (CNBC .SPX 7.430,93); Mỹ nghỉ lễ 25/12"
     },
     "ndx": {
       "price": 25187.151,
       "prevClose": 25028.962,
       "chgPct": 0.632024,
       "chgAbs": 158.189,
-      "ts": 1798202100000,
+      "ts": 1798244700000,
       "source": "cnbc-2412-close-retained",
       "pairId": 14958,
       "retained": true,
-      "asOf": "2026-12-25T19:35:00+07:00",
-      "sourceNote": "Giữ đóng cửa sớm 24/12 (CNBC .IXIC 25.187,15, +0,63%); Mỹ nghỉ lễ Giáng sinh 25/12"
+      "asOf": "2026-12-26T07:25:00+07:00",
+      "sourceNote": "Giữ chốt sớm 24/12 (CNBC .IXIC 25.187,15); Mỹ nghỉ lễ 25/12"
     },
     "dji": {
       "price": 50539.15,
       "prevClose": 50106.46,
       "chgPct": 0.863541,
       "chgAbs": 432.69,
-      "ts": 1798202100000,
+      "ts": 1798244700000,
       "source": "cnbc-2412-close-retained",
       "pairId": 169,
       "retained": true,
-      "asOf": "2026-12-25T19:35:00+07:00",
-      "sourceNote": "Giữ đóng cửa sớm 24/12 (CNBC .DJI 50.539,15, +0,86%); Mỹ nghỉ lễ Giáng sinh 25/12"
+      "asOf": "2026-12-26T07:25:00+07:00",
+      "sourceNote": "Giữ chốt sớm 24/12 (CNBC .DJI 50.539,15); Mỹ nghỉ lễ 25/12"
     },
     "rut": {
       "price": 2701.397,
       "prevClose": 2688.78,
       "chgPct": 0.469246,
       "chgAbs": 12.617,
-      "ts": 1798202100000,
+      "ts": 1798244700000,
       "source": "cnbc-2412-close-retained",
       "pairId": 170,
       "retained": true,
-      "asOf": "2026-12-25T19:35:00+07:00",
-      "sourceNote": "Giữ đóng cửa sớm 24/12 (CNBC .RUT 2.701,40, +0,47%); Mỹ nghỉ lễ Giáng sinh 25/12"
+      "asOf": "2026-12-26T07:25:00+07:00",
+      "sourceNote": "Giữ chốt sớm 24/12 (CNBC .RUT 2.701,40); Mỹ nghỉ lễ 25/12"
     },
     "gbpusd": {
       "price": 1.2799,
       "prevClose": 1.279,
       "chgPct": 0.070367,
       "chgAbs": 0.0009,
-      "ts": 1798202100000,
-      "source": "cnbc-2512-toi",
+      "ts": 1798244700000,
+      "source": "cnbc-2612-sang",
       "pairId": 2,
       "retained": false,
-      "asOf": "2026-12-25T19:35:00+07:00",
-      "sourceNote": "Tối 25/12 ~19:30 VN (CNBC GBP=), thanh khoản FX mỏng ngày lễ"
+      "asOf": "2026-12-26T07:25:00+07:00",
+      "sourceNote": "CNBC GBP= 1,2799 sáng 26/12/2026 (thanh khoản sau lễ mỏng)"
     },
     "audusd": {
       "price": 0.6523,
       "prevClose": 0.6514,
       "chgPct": 0.138164,
       "chgAbs": 0.0009,
-      "ts": 1798202100000,
-      "source": "cnbc-2512-toi",
+      "ts": 1798244700000,
+      "source": "cnbc-2612-sang",
       "pairId": 5,
       "retained": false,
-      "asOf": "2026-12-25T19:35:00+07:00",
-      "sourceNote": "Tối 25/12 ~19:30 VN (CNBC AUD=), thanh khoản FX mỏng ngày lễ"
+      "asOf": "2026-12-26T07:25:00+07:00",
+      "sourceNote": "CNBC AUD= 0,6523 sáng 26/12/2026 (thanh khoản sau lễ mỏng)"
     },
     "eurusd": {
       "price": 1.0696,
-      "prevClose": 1.0703,
-      "chgPct": -0.065402,
-      "chgAbs": -0.0007,
-      "ts": 1798202100000,
-      "source": "cnbc-2512-toi",
+      "prevClose": 1.0696,
+      "chgPct": 0,
+      "chgAbs": 0,
+      "ts": 1798244700000,
+      "source": "cnbc-2612-sang",
       "pairId": 1,
       "retained": false,
-      "asOf": "2026-12-25T19:35:00+07:00",
-      "sourceNote": "Tối 25/12 ~19:30 VN (CNBC EUR=), thanh khoản FX mỏng ngày lễ"
+      "asOf": "2026-12-26T07:25:00+07:00",
+      "sourceNote": "CNBC EUR= 1,0696 sáng 26/12/2026 (đi ngang, nghỉ lễ châu Âu)"
     },
     "usdjpy": {
-      "price": 161.87,
+      "price": 161.92,
       "prevClose": 161.94,
-      "chgPct": -0.043226,
-      "chgAbs": -0.07,
-      "ts": 1798202100000,
-      "source": "cnbc-2512-toi",
+      "chgPct": -0.01235,
+      "chgAbs": -0.02,
+      "ts": 1798244700000,
+      "source": "cnbc-2612-sang",
       "pairId": 3,
       "retained": false,
-      "asOf": "2026-12-25T19:35:00+07:00",
-      "sourceNote": "Tối 25/12 ~19:30 VN (CNBC JPY=), theo dõi vùng 162,00"
+      "asOf": "2026-12-26T07:25:00+07:00",
+      "sourceNote": "CNBC JPY= 161,92 sáng 26/12/2026 (nhích nhẹ từ 161,87 tối 25/12)"
     },
     "btc": {
-      "price": 50383.8,
+      "price": 49770.58,
       "prevClose": 48393.82,
-      "chgPct": 4.112054,
-      "chgAbs": 1989.98,
-      "ts": 1798202100000,
-      "source": "cnbc-2512-toi",
+      "chgPct": 2.844909,
+      "chgAbs": 1376.76,
+      "ts": 1798244700000,
+      "source": "cnbc-coinbase-2612-sang",
       "pairId": 1057391,
       "retained": false,
-      "asOf": "2026-12-25T19:35:00+07:00",
-      "sourceNote": "Tối 25/12 ~19:32 VN (CNBC BTC.CM=, đối chiếu Coinbase $50.352,88) sau đáo hạn quyền chọn Deribit"
+      "asOf": "2026-12-26T07:25:00+07:00",
+      "sourceNote": "CNBC BTC.CM= $49.770,58 / Coinbase spot $49.770,90 lúc ~07:25 ICT 26/12 (đáo hạn Deribit chốt $49.697,15)"
     },
     "usdvnd": {
       "price": 25910,
       "prevClose": 25960,
       "chgPct": -0.192604,
       "chgAbs": -50,
-      "ts": 1798202100000,
-      "source": "vcb-2512-1928",
+      "ts": 1798244700000,
+      "source": "vcb-2612-0714",
       "pairId": null,
       "retained": false,
-      "asOf": "2026-12-25T19:35:00+07:00",
-      "sourceNote": "VCB XML 19:28 tối 25/12: mua TM 25.690 / CK 25.720 / bán 26.100 (mid CK 25.910, −50đ so với sáng 25/12; −150đ so với sáng 24/12)"
+      "asOf": "2026-12-26T07:25:00+07:00",
+      "sourceNote": "Mid chuyển khoản Vietcombank XML 07:14:34 ICT 26/12 (mua TM 25.690 / CK 25.720 / bán 26.100); −50đ so với sáng 25/12"
     },
     "goldsjc": {
       "price": 133500000,
       "prevClose": 133500000,
       "chgPct": 0,
       "chgAbs": 0,
-      "ts": 1798202100000,
-      "source": "sjc-2512-chieu",
+      "ts": 1798244700000,
+      "source": "sjc-2612-sang",
       "pairId": null,
       "retained": false,
-      "asOf": "2026-12-25T19:35:00+07:00",
-      "sourceNote": "SJC chốt chiều 25/12 (17:00 ICT, Techz/Bảo Tín): SJC/DOJI/PNJ giữ 131,5–135,5 triệu/lượng (mid 133,5 triệu); Phú Quý và Mi Hồng hạ nhẹ cuối phiên"
+      "asOf": "2026-12-26T07:25:00+07:00",
+      "sourceNote": "Mid vàng miếng SJC sáng 26/12/2026 (131,5–135,5 triệu/lượng, đi ngang theo QĐND/Báo Hà Tĩnh)"
     },
     "ust2s10s": {
       "price": 0.173,
+      "ts": 1798244700000,
       "source": "derived",
-      "ts": 1798202100000
+      "asOf": "2026-12-26T07:25:00+07:00",
+      "sourceNote": "Tính từ US10Y (5,028%) − US2Y (4,855%) chốt sớm 24/12 = +17,3 bp"
     }
   }
 }
