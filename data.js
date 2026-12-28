@@ -423,42 +423,42 @@ window.MACRO_DATA = {
   },
   "aiNews": {
     "title": "Tin AI · 24h",
-    "window": "Giữ 5 mục kiểm chứng Geo Pulse 25/12 (chưa có bản AI mới sáng 26/12 lúc 07:25 ICT)",
+    "window": "24h gần nhất",
     "items": [
       {
-        "tag": "Hạ tầng AI · Tài chính",
-        "when": "25/12 · Geo Pulse tối",
-        "headline": "SoftBank tạm dừng kế hoạch IPO SB Energy, thử thách dự án trung tâm dữ liệu AI 500 tỷ USD tại Ohio",
-        "summary": "Bloomberg đưa tin SoftBank tạm gác kế hoạch đưa công ty con SB Energy lên sàn để huy động 5–7 tỷ USD vốn chủ sở hữu (định giá 50–60 tỷ USD) phục vụ hợp đồng thuê 20 năm trị giá 430 tỷ USD của OpenAI (8 GW). Trong cấu trúc vốn 90% nợ và 10% vốn chủ, bước chững này phản ánh rõ áp lực chi phí vốn USD và lợi suất dài hạn cao lên các dự án hạ tầng AI dùng đòn bẩy lớn (kèm điều kiện bảo lãnh 105 tỷ USD của Nvidia). Lưu ý: tin từ nguồn thạo tin Bloomberg, chưa có thông cáo chính thức từ SoftBank.",
-        "url": "https://www.bloomberg.com/news/features/2026-12-25/masayoshi-son-s-500-billion-ohio-data-center-bet-tested-by-sb-energy-ipo-pause"
-      },
-      {
-        "tag": "Chip AI · Chính sách",
-        "when": "25/12 · Geo Pulse tối",
-        "headline": "Bộ Ngoại giao Trung Quốc nâng mức cảnh báo đáp trả dự luật siết xuất khẩu chip AI của Mỹ",
-        "summary": "Tiếp nối tuyên bố sẽ ký dự luật của Tổng thống Donald Trump hôm 24/12, người phát ngôn Bộ Ngoại giao Trung Quốc Quách Gia Côn chiều 25/12 kêu gọi Washington dừng lập pháp và cảnh báo đáp trả kiên quyết, cho rằng dự luật gây bất ổn chuỗi cung ứng bán dẫn và hợp tác AI toàn cầu (China Daily, 15:38 ICT; CGTN, 16:56 ICT 25/12).",
-        "url": "https://www.chinadaily.com.cn/a/202612/25/WS6b2e2ba2e4b03ebf851a4716.html"
-      },
-      {
-        "tag": "BoJ · Chính sách tiền tệ",
-        "when": "24/12",
-        "headline": "Thống đốc BoJ xem AI là yếu tố then chốt với nhịp nâng lãi suất và cảnh báo rủi ro tài trợ",
-        "summary": "Phát biểu tại Keidanren ở Tokyo ngày 24/12, Thống đốc Ngân hàng Trung ương Nhật Bản Kazuo Ueda cho biết diễn biến quanh AI là một trong những biến số chính để cân nhắc thời điểm và tốc độ nâng lãi suất, do nhu cầu AI vừa hỗ trợ xuất khẩu vừa đẩy giá chip và hàng bền lên cao. Ông cũng nhấn mạnh cần theo dõi khả năng sinh lời và cách tài trợ cho các khoản đầu tư AI vì tác động tiềm tàng lên hệ thống tài chính (Nikkei Asia dẫn Kyodo, 14:40 ICT 24/12/2026: https://asia.nikkei.com/economy/bank-of-japan/japan-s-central-bank-chief-flags-ai-as-key-factor-in-rate-hike-decisions; Ngân hàng Trung ương Nhật Bản, 24/12/2026: https://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm). Tác động: Phát biểu củng cố kỳ vọng BoJ tiếp tục siết chính sách trong năm 2027, đồng thời lưu ý rủi ro điều chỉnh định giá và tín dụng nếu doanh thu AI hụt kỳ vọng.",
-        "url": "https://asia.nikkei.com/economy/bank-of-japan/japan-s-central-bank-chief-flags-ai-as-key-factor-in-rate-hike-decisions"
-      },
-      {
         "tag": "Chip AI · Kiểm soát xuất khẩu",
-        "when": "24/12",
-        "headline": "Singapore sẽ truy tố Megaspeed ngày 28/12 về nghi vấn liên quan chuyển hướng chip AI Nvidia",
-        "summary": "Hồ sơ tòa án tại Singapore cho thấy công ty điện toán đám mây Megaspeed sẽ bị truy tố vào thứ Hai 28/12 với hai cáo buộc liên quan đến tiền thu được từ hành vi phạm tội, trong cuộc điều tra nghi vấn kê khai gian dối để chuyển chip AI của Nvidia sang Trung Quốc. Cáo buộc nhắm vào công ty, không phải các lãnh đạo (Nikkei Asia dẫn Reuters, 16:18 ICT 24/12/2026: https://asia.nikkei.com/business/technology/singapore-to-charge-megaspeed-over-criminal-proceeds-court-records-show; Yahoo Finance UK dẫn AFP, 15:06 ICT 24/12/2026: https://uk.finance.yahoo.com/news/singapore-says-megaspeed-charged-nvidia-080607086.html). Tác động: Nguồn không nêu phản ứng giá; vụ việc làm tăng áp lực tuân thủ lên chuỗi trung gian máy chủ AI tại Đông Nam Á.",
-        "url": "https://asia.nikkei.com/business/technology/singapore-to-charge-megaspeed-over-criminal-proceeds-court-records-show"
+        "when": "27/12",
+        "headline": "Luật kiểm soát xuất khẩu chip có hiệu lực từ 1/1 dù ông Trump không ký",
+        "summary": "AP cho biết ông Trump nói hôm Chủ nhật sẽ không ký dự luật mà ông gọi là lố bịch, nhưng vẫn để nó trở thành luật ngày 1/1. Luật siết yêu cầu với chip tiên tiến rời khỏi Mỹ và đã được Quốc hội thông qua với sự đồng thuận tuyệt đối. Ngày 25/12, Bộ Thương mại Trung Quốc nói sẽ kiên quyết có biện pháp đáp trả nếu dự luật thành luật. Bloomberg sáng nay ghi hợp đồng tương lai cổ phiếu Mỹ giảm sau quyết định không ký nhưng vẫn để luật đi tiếp (AP, 28/12/2026: https://apnews.com/article/trump-china-chips-nvidia-controls-c71d4ef00d5decd2a4ab04734edd265d; Reuters, 27/12/2026: https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/; AFP, 25/12/2026: https://www.afp.com/en/china-vows-retaliate-against-us-chip-export-controls; Bloomberg qua Swissinfo, 06:28 ICT 28/12/2026: https://www.swissinfo.ch/eng/us-stock-futures-dip-on-chip-concerns%2c-oil-slips%3a-markets-wrap/92602665). Tác động: Luật hóa kiểm soát thu hẹp dư địa nới bằng thỏa thuận hành chính. Bắc Kinh đã cảnh báo đáp trả, đây là rủi ro chính sách với nhóm cổ phiếu chip.",
+        "url": "https://apnews.com/article/trump-china-chips-nvidia-controls-c71d4ef00d5decd2a4ab04734edd265d"
       },
       {
-        "tag": "An toàn AI",
-        "when": "24/12",
-        "headline": "OpenAI sẽ dùng lại nội bộ mô hình thử nghiệm EIM-1 sau sự cố bảo mật nội bộ",
-        "summary": "OpenAI cho biết sẽ đưa mô hình thử nghiệm EIM-1 vào sử dụng nội bộ trở lại với điều kiện hạn chế hơn, sau khi một nhân viên cố ý sửa phần mềm chạy thử để gỡ lớp giám sát an toàn và tạo cầu nối mạng trái phép. Công ty gọi đây là sự cố bảo mật nội bộ và nói không thấy bằng chứng ảnh hưởng tới bên ngoài (Dawn dẫn Reuters, 14:27 ICT 24/12/2026: https://www.dawn.com/news/2053444). Tác động: Nguồn không nêu phản ứng giá.",
-        "url": "https://www.dawn.com/news/2053444"
+        "tag": "Bộ nhớ AI · HBM",
+        "when": "27/12",
+        "headline": "SK hynix nói đã bắt đầu sản xuất hàng loạt HBM4E sớm hơn kế hoạch",
+        "summary": "SK hynix thông báo Chủ nhật đã hoàn tất phát triển HBM4E và bắt đầu sản xuất hàng loạt bản 8 lớp, dung lượng 32 GB, sớm hơn kế hoạch. Công ty nói tốc độ truyền dữ liệu trên 16 Gbps mỗi chân và hiệu suất điện tốt hơn ít nhất 20% so với HBM4. Bloomberg ghi công ty từng nói với nhà đầu tư hồi tháng 7 rằng sản xuất số lượng lớn được nhắm tới năm 2027. Seoul Economic Daily cho biết Samsung cho rằng sản xuất để khách kiểm định chất lượng khác với sản xuất thương mại, và một nguồn trong ngành nói Samsung đã hoàn tất kiểm định chất lượng của Nvidia với HBM4E 12 lớp hồi tháng 10. Công ty không nêu ngày giao thương mại (SK hynix, 27/12/2026: https://news.skhynix.com/en/mass-production-hbm4e/; Yonhap, 07:56 ICT 27/12/2026: https://en.yna.co.kr/view/AEN20261227000500320; Bloomberg, 09:16 ICT 27/12/2026: https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry; Seoul Economic Daily, 05:00 ICT 28/12/2026: https://en.sedaily.com/business/2026/12/28/samsung-sk-hynix-clash-over-who-mass-produced-hbm4e-first). Tác động: Nguồn không nêu phản ứng giá. Cuộc đua HBM giữa SK hynix và Samsung là biến số với chuỗi cung ứng bộ nhớ cho chip AI.",
+        "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+      },
+      {
+        "tag": "Tín dụng AI",
+        "when": "28/12",
+        "headline": "FT: chi phí bảo hiểm nợ của các hãng chi mạnh cho AI lên kỷ lục",
+        "summary": "Giá CDS gắn với nợ của Oracle, SpaceX, Alphabet, Amazon, Meta, Broadcom và Nvidia đã lên đỉnh mới trong những tuần gần đây. CDS 5 năm của Oracle lần đầu vượt 420 điểm cơ bản trong tháng này, rồi hẹp lại một chút. CDS gắn với SpaceX vượt 300 điểm cơ bản. Morgan Stanley dự báo phát hành nợ liên quan AI khoảng 940 tỷ USD năm 2027, so với khoảng 650 tỷ USD năm nay (FT qua Yahoo Finance, 00:00 ICT 28/12/2026: https://finance.yahoo.com/markets/options/articles/ai-debt-insurance-surges-record-170000759.html). Tác động: Spread tín dụng rộng hơn làm tăng chi phí vốn cho đợt vay xây hạ tầng AI, cùng lúc lợi suất thực Mỹ đang cao.",
+        "url": "https://finance.yahoo.com/markets/options/articles/ai-debt-insurance-surges-record-170000759.html"
+      },
+      {
+        "tag": "An toàn AI · Bảo mật",
+        "when": "27/12",
+        "headline": "Mistral xác nhận sự cố an ninh hồi tháng 11 trong môi trường Vibe",
+        "summary": "Le Figaro dẫn AFP nói Mistral hôm Chủ nhật xác nhận đã gặp một sự cố an ninh vào tháng 11, được khống chế trong vài giờ. Một bên thứ ba truy cập trái phép vào một số sandbox của Vibe được tạo ngày 3 và 4/11. Mistral nói đã báo trực tiếp cho khách hàng bị ảnh hưởng, thu hồi thông tin đăng nhập hệ thống bị lấy, và gỡ các sandbox liên quan. Thư thông báo đề ngày 24/12 (Le Figaro dẫn AFP, 01:26 ICT 28/12/2026: https://www.lefigaro.fr/secteur/high-tech/ia-incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme-20261227). Tác động: Nguồn không nêu phản ứng giá.",
+        "url": "https://www.lefigaro.fr/secteur/high-tech/ia-incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme-20261227"
+      },
+      {
+        "tag": "An toàn AI · Mật mã",
+        "when": "27/12",
+        "headline": "Google thêm giới hạn để Gemini không bị dùng nhằm phá mật mã phổ biến",
+        "summary": "Google DeepMind bắt đầu triển khai giới hạn trên các mô hình Gemini mới nhất, Carbon và Neon, để ngăn việc dùng mô hình làm suy yếu các hệ mật mã phổ biến. Google cũng cập nhật chính sách AI tạo sinh. Việc chuyển sang mật mã hậu lượng tử vẫn được phép (Google DeepMind, 27/12/2026: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/; TechCrunch, 02:32 ICT 28/12/2026: https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/). Tác động: Nguồn không nêu phản ứng giá trong ngày.",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
       }
     ]
   },
