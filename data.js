@@ -461,38 +461,38 @@ window.MACRO_DATA = {
     "items": [
       {
         "tag": "Chip AI · Kiểm soát xuất khẩu",
-        "when": "27/12",
-        "headline": "Luật kiểm soát xuất khẩu chip có hiệu lực từ 1/1 dù ông Trump không ký",
-        "summary": "AP cho biết ông Trump nói hôm Chủ nhật sẽ không ký dự luật mà ông gọi là lố bịch, nhưng vẫn để nó trở thành luật ngày 1/1. Luật siết yêu cầu với chip tiên tiến rời khỏi Mỹ và đã được Quốc hội thông qua với sự đồng thuận tuyệt đối. Ngày 25/12, Bộ Thương mại Trung Quốc nói sẽ kiên quyết có biện pháp đáp trả nếu dự luật thành luật. Bloomberg sáng nay ghi hợp đồng tương lai cổ phiếu Mỹ giảm sau quyết định không ký nhưng vẫn để luật đi tiếp (AP, 28/12/2026: https://apnews.com/article/trump-china-chips-nvidia-controls-c71d4ef00d5decd2a4ab04734edd265d; Reuters, 27/12/2026: https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/; AFP, 25/12/2026: https://www.afp.com/en/china-vows-retaliate-against-us-chip-export-controls; Bloomberg qua Swissinfo, 06:28 ICT 28/12/2026: https://www.swissinfo.ch/eng/us-stock-futures-dip-on-chip-concerns%2c-oil-slips%3a-markets-wrap/92602665). Tác động: Luật hóa kiểm soát thu hẹp dư địa nới bằng thỏa thuận hành chính. Bắc Kinh đã cảnh báo đáp trả, đây là rủi ro chính sách với nhóm cổ phiếu chip.",
-        "url": "https://apnews.com/article/trump-china-chips-nvidia-controls-c71d4ef00d5decd2a4ab04734edd265d"
-      },
-      {
-        "tag": "Bộ nhớ AI · HBM",
-        "when": "27/12",
-        "headline": "SK hynix nói đã bắt đầu sản xuất hàng loạt HBM4E sớm hơn kế hoạch",
-        "summary": "SK hynix thông báo Chủ nhật đã hoàn tất phát triển HBM4E và bắt đầu sản xuất hàng loạt bản 8 lớp, dung lượng 32 GB, sớm hơn kế hoạch. Công ty nói tốc độ truyền dữ liệu trên 16 Gbps mỗi chân và hiệu suất điện tốt hơn ít nhất 20% so với HBM4. Bloomberg ghi công ty từng nói với nhà đầu tư hồi tháng 7 rằng sản xuất số lượng lớn được nhắm tới năm 2027. Seoul Economic Daily cho biết Samsung cho rằng sản xuất để khách kiểm định chất lượng khác với sản xuất thương mại, và một nguồn trong ngành nói Samsung đã hoàn tất kiểm định chất lượng của Nvidia với HBM4E 12 lớp hồi tháng 10. Công ty không nêu ngày giao thương mại (SK hynix, 27/12/2026: https://news.skhynix.com/en/mass-production-hbm4e/; Yonhap, 07:56 ICT 27/12/2026: https://en.yna.co.kr/view/AEN20261227000500320; Bloomberg, 09:16 ICT 27/12/2026: https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry; Seoul Economic Daily, 05:00 ICT 28/12/2026: https://en.sedaily.com/business/2026/12/28/samsung-sk-hynix-clash-over-who-mass-produced-hbm4e-first). Tác động: Nguồn không nêu phản ứng giá. Cuộc đua HBM giữa SK hynix và Samsung là biến số với chuỗi cung ứng bộ nhớ cho chip AI.",
-        "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
-      },
-      {
-        "tag": "Tín dụng AI",
         "when": "28/12",
-        "headline": "FT: chi phí bảo hiểm nợ của các hãng chi mạnh cho AI lên kỷ lục",
-        "summary": "Giá CDS gắn với nợ của Oracle, SpaceX, Alphabet, Amazon, Meta, Broadcom và Nvidia đã lên đỉnh mới trong những tuần gần đây. CDS 5 năm của Oracle lần đầu vượt 420 điểm cơ bản trong tháng này, rồi hẹp lại một chút. CDS gắn với SpaceX vượt 300 điểm cơ bản. Morgan Stanley dự báo phát hành nợ liên quan AI khoảng 940 tỷ USD năm 2027, so với khoảng 650 tỷ USD năm nay (FT qua Yahoo Finance, 00:00 ICT 28/12/2026: https://finance.yahoo.com/markets/options/articles/ai-debt-insurance-surges-record-170000759.html). Tác động: Spread tín dụng rộng hơn làm tăng chi phí vốn cho đợt vay xây hạ tầng AI, cùng lúc lợi suất thực Mỹ đang cao.",
-        "url": "https://finance.yahoo.com/markets/options/articles/ai-debt-insurance-surges-record-170000759.html"
+        "headline": "Cổ phiếu chip giảm trước giờ mở cửa rồi hồi phục khi đóng cửa, sau khi luật kiểm soát xuất khẩu chip được để tự có hiệu lực",
+        "summary": "Lúc 17:22 ICT 28/12, Reuters ghi Nvidia giảm 2,7%, Intel giảm 2,8% và Micron giảm 3,4% trước giờ mở cửa. Khi đóng cửa, Intel tăng 2,40%, Lam Research tăng 3,84%, Applied Materials tăng 2,17%, Broadcom tăng 1,44% và Nvidia tăng 0,01%, trong khi Nasdaq vẫn giảm 0,38% (Reuters, số liệu lúc 17:22 ICT 28/12/2026: https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/; Portfolio Terminal, 04:00 ICT 29/12/2026: https://portfolio-terminal.com/markets/stock-market-close/december-28-2026). Tác động: Cổ phiếu chip biến động mạnh trong phiên. Luật dự kiến có hiệu lực đầu tháng 1.",
+        "url": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/"
       },
       {
-        "tag": "An toàn AI · Bảo mật",
-        "when": "27/12",
-        "headline": "Mistral xác nhận sự cố an ninh hồi tháng 11 trong môi trường Vibe",
-        "summary": "Le Figaro dẫn AFP nói Mistral hôm Chủ nhật xác nhận đã gặp một sự cố an ninh vào tháng 11, được khống chế trong vài giờ. Một bên thứ ba truy cập trái phép vào một số sandbox của Vibe được tạo ngày 3 và 4/11. Mistral nói đã báo trực tiếp cho khách hàng bị ảnh hưởng, thu hồi thông tin đăng nhập hệ thống bị lấy, và gỡ các sandbox liên quan. Thư thông báo đề ngày 24/12 (Le Figaro dẫn AFP, 01:26 ICT 28/12/2026: https://www.lefigaro.fr/secteur/high-tech/ia-incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme-20261227). Tác động: Nguồn không nêu phản ứng giá.",
-        "url": "https://www.lefigaro.fr/secteur/high-tech/ia-incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme-20261227"
+        "tag": "Chip AI · Trung Quốc",
+        "when": "29/12",
+        "headline": "Asia Times: Bắc Kinh có thể đáp trả luật chip mà không phá thỏa thuận Busan",
+        "summary": "Bộ Thương mại Trung Quốc đã hoàn tất hai cuộc điều tra về thực tiễn thương mại của Mỹ nhưng chưa công bố kết luận. Thỏa thuận thương mại Busan không bao gồm indium phosphide, vật liệu dùng cho laser kết nối quang trong trung tâm dữ liệu AI. Đây là bài phân tích, không phải tuyên bố mới của Bắc Kinh (Asia Times, 29/12/2026: https://asiatimes.com/2026/12/china-eyes-payback-for-us-chip-bill-without-breaking-trade-truce/). Tác động: Nguồn không nêu phản ứng giá. Chỉ ra rủi ro với chuỗi cung ứng vật liệu và linh kiện quang học cho trung tâm dữ liệu AI.",
+        "url": "https://asiatimes.com/2026/12/china-eyes-payback-for-us-chip-bill-without-breaking-trade-truce/"
       },
       {
-        "tag": "An toàn AI · Mật mã",
-        "when": "27/12",
-        "headline": "Google thêm giới hạn để Gemini không bị dùng nhằm phá mật mã phổ biến",
-        "summary": "Google DeepMind bắt đầu triển khai giới hạn trên các mô hình Gemini mới nhất, Carbon và Neon, để ngăn việc dùng mô hình làm suy yếu các hệ mật mã phổ biến. Google cũng cập nhật chính sách AI tạo sinh. Việc chuyển sang mật mã hậu lượng tử vẫn được phép (Google DeepMind, 27/12/2026: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/; TechCrunch, 02:32 ICT 28/12/2026: https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/). Tác động: Nguồn không nêu phản ứng giá trong ngày.",
-        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        "tag": "Trung Quốc · Chính sách AI",
+        "when": "28/12",
+        "headline": "Trung Quốc trình dự thảo Luật Trí tuệ nhân tạo để đọc lần đầu",
+        "summary": "Theo Tân Hoa xã, dự thảo luật AI đã được trình Ủy ban Thường vụ Đại hội Đại biểu Nhân dân Toàn quốc hôm thứ Hai. Dự thảo gồm 6 chương và 81 điều, đề xuất cơ chế quản trị theo tầng và theo loại, đồng thời đặt ra trách nhiệm pháp lý nếu vi phạm nghĩa vụ an toàn. Phiên họp kéo dài từ 28 đến 31/12 (Reuters, 28/12/2026: https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28/; China Daily, 28/12/2026: https://www.chinadaily.com.cn/a/202612/28/WS6b31c8a6e4b03ebf851a4b4b.html). Tác động: Nguồn không nêu phản ứng giá.",
+        "url": "https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28/"
+      },
+      {
+        "tag": "An ninh mạng AI · Tài chính",
+        "when": "28/12",
+        "headline": "Reuters: Rủi ro tấn công mạng bằng AI tăng mạnh với các công ty tài chính Mỹ",
+        "summary": "Dữ liệu từ công ty môi giới bảo hiểm Aon cho thấy số yêu cầu bồi thường sự cố mạng tại Mỹ tăng 51% so với cùng kỳ trong quý 2 và tăng 50% trong quý 3. Riêng tháng 12, các hãng bảo hiểm Allstate, MetLife và Athene nằm trong nhóm doanh nghiệp tài chính báo cáo sự cố an ninh mạng; lãnh đạo Allstate và Principal Financial riêng rẽ nói AI đã hỗ trợ tin tặc thực hiện các vụ tấn công khiến một số dịch vụ phải tạm ngưng. Các ngân hàng lớn của Mỹ cũng đang siết kiểm soát đối với AI agent nội bộ (Reuters, 28/12/2026: https://www.reuters.com/legal/government/ai-raises-cyber-risks-financial-firms-what-does-it-mean-consumers-2026-12-28/). Tác động: Nguồn không nêu phản ứng giá. Tăng áp lực chi phí bảo mật và rủi ro bồi thường bảo hiểm mạng đối với nhóm tài chính, bảo hiểm.",
+        "url": "https://www.reuters.com/legal/government/ai-raises-cyber-risks-financial-firms-what-does-it-mean-consumers-2026-12-28/"
+      },
+      {
+        "tag": "Hàn Quốc · Dịch vụ AI",
+        "when": "28/12",
+        "headline": "Hàn Quốc dồn sức sửa lỗi dịch vụ AI miễn phí do chính phủ hậu thuẫn",
+        "summary": "Văn phòng tổng thống Hàn Quốc nói đang dốc \"toàn lực\" sửa các lỗi người dùng báo về dịch vụ \"AI for All\". Seoul sẽ bắt đầu phát triển công nghệ AI tiên tiến sớm nhất vào nửa đầu năm sau (Reuters, 28/12/2026: https://www.reuters.com/business/media-telecom/south-korea-mounts-all-out-efforts-fix-errors-homegrown-ai-service-2026-12-28/). Tác động: Nguồn không nêu phản ứng giá.",
+        "url": "https://www.reuters.com/business/media-telecom/south-korea-mounts-all-out-efforts-fix-errors-homegrown-ai-service-2026-12-28/"
       }
     ]
   },
