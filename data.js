@@ -467,39 +467,39 @@ window.MACRO_DATA = {
     "window": "24h gần nhất",
     "items": [
       {
-        "tag": "Chip AI · Kiểm soát xuất khẩu",
-        "when": "28/12",
-        "headline": "Cổ phiếu chip giảm trước giờ mở cửa rồi hồi phục khi đóng cửa, sau khi luật kiểm soát xuất khẩu chip được để tự có hiệu lực",
-        "summary": "Lúc 17:22 ICT 28/12, Reuters ghi Nvidia giảm 2,7%, Intel giảm 2,8% và Micron giảm 3,4% trước giờ mở cửa. Khi đóng cửa, Intel tăng 2,40%, Lam Research tăng 3,84%, Applied Materials tăng 2,17%, Broadcom tăng 1,44% và Nvidia tăng 0,01%, trong khi Nasdaq vẫn giảm 0,38% (Reuters, số liệu lúc 17:22 ICT 28/12/2026: https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/; Portfolio Terminal, 04:00 ICT 29/12/2026: https://portfolio-terminal.com/markets/stock-market-close/december-28-2026). Tác động: Cổ phiếu chip biến động mạnh trong phiên. Luật dự kiến có hiệu lực đầu tháng 1.",
-        "url": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/"
+        "tag": "An toàn AI · Google",
+        "when": "29/12",
+        "headline": "Google nói tin tặc đã lấy mã của hai mô hình Gemini 4",
+        "summary": "Google cho biết trong hai ngày 24 và 25/12, kẻ tấn công lợi dụng lỗ hổng liên quan tới thông tin đăng nhập của một nhân viên để vào một môi trường thử nghiệm đám mây tách biệt và sao chép mã của Gemini 4 Hydrogen và Gemini 4 Carbon. Google nói chưa thấy dấu hiệu dữ liệu khách hàng hay dữ liệu huấn luyện bị truy cập (Engadget, 23:10 ICT 29/12/2026: https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/; AP qua Los Angeles Times, 04:49 ICT 30/12/2026: https://www.latimes.com/business/story/2026-12-29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market). Tác động: Theo AP, cổ phiếu Alphabet đóng cửa giảm 1,6%.",
+        "url": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/"
+      },
+      {
+        "tag": "Chip AI · Nvidia",
+        "when": "30/12",
+        "headline": "Reuters: Nvidia chịu cạnh tranh ngày càng lớn từ chính các khách hàng lớn",
+        "summary": "Một tháng sau khi Jensen Huang rời ghế CEO rồi quay lại, một số khách hàng lớn đã xem xét các nhà cung cấp khác, trong đó có Google. Reuters dẫn nhận định rằng nguồn vốn bị siết là một nguyên nhân khiến đơn hàng bị hủy tăng lên, dù Nvidia nói nhu cầu vẫn vượt nguồn cung (Yahoo Finance đăng lại Reuters, 00:08 ICT 30/12/2026: https://finance.yahoo.com/technology/ai/articles/nvidias-grip-ai-market-loosens-170325560.html; AP qua Los Angeles Times, 04:49 ICT 30/12/2026: https://www.latimes.com/business/story/2026-12-29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market). Tác động: Theo AP, Nvidia giảm 1,2%. Cổ phiếu chip gần đây giảm khi Mỹ chuẩn bị áp dụng luật hạn chế thêm việc Trung Quốc tiếp cận chip tiên tiến.",
+        "url": "https://finance.yahoo.com/technology/ai/articles/nvidias-grip-ai-market-loosens-170325560.html"
+      },
+      {
+        "tag": "Mỹ · Chính sách AI",
+        "when": "29/12",
+        "headline": "Lãnh đạo các hãng AI lớn sẽ điều trần trước Hạ viện Mỹ ngày 9/2/2027",
+        "summary": "Elon Musk, Sam Altman, Sundar Pichai và Mark Zuckerberg nằm trong nhóm sẽ điều trần trước Ủy ban Năng lượng và Thương mại Hạ viện. Ông Frank Pallone, người sắp làm chủ tịch ủy ban, công bố phiên điều trần hôm thứ Ba (Reuters, 29/12/2026: https://www.reuters.com/world/us-house-panel-sets-february-hearing-with-leading-ai-executives-2026-12-29/; Ủy ban Năng lượng và Thương mại Hạ viện, phe Dân chủ, 29/12/2026: https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos). Tác động: Reuters gọi đây là phép thử đầu tiên cho mức độ quyết liệt của đảng Dân chủ trong việc quản lý AI. Nguồn không nêu phản ứng giá.",
+        "url": "https://www.reuters.com/world/us-house-panel-sets-february-hearing-with-leading-ai-executives-2026-12-29/"
       },
       {
         "tag": "Chip AI · Trung Quốc",
         "when": "29/12",
-        "headline": "Asia Times: Bắc Kinh có thể đáp trả luật chip mà không phá thỏa thuận Busan",
-        "summary": "Bộ Thương mại Trung Quốc đã hoàn tất hai cuộc điều tra về thực tiễn thương mại của Mỹ nhưng chưa công bố kết luận. Thỏa thuận thương mại Busan không bao gồm indium phosphide, vật liệu dùng cho laser kết nối quang trong trung tâm dữ liệu AI. Đây là bài phân tích, không phải tuyên bố mới của Bắc Kinh (Asia Times, 29/12/2026: https://asiatimes.com/2026/12/china-eyes-payback-for-us-chip-bill-without-breaking-trade-truce/). Tác động: Nguồn không nêu phản ứng giá. Chỉ ra rủi ro với chuỗi cung ứng vật liệu và linh kiện quang học cho trung tâm dữ liệu AI.",
-        "url": "https://asiatimes.com/2026/12/china-eyes-payback-for-us-chip-bill-without-breaking-trade-truce/"
+        "headline": "Cổ phiếu hãng thiết kế chip Trung Quốc Alkaidsemi tăng 94,3% trong phiên chào sàn Hồng Kông",
+        "summary": "Alkaidsemi thiết kế chip cho ô tô, điện tử và nguồn điện. Phần phát hành cho nhà đầu tư cá nhân được đăng ký gấp khoảng 3.371 lần. Cùng ngày, hãng vật liệu pin Kunlun New Energy chào sàn và đóng cửa giảm 15,8% (CNA dẫn Reuters, 08:57 ICT 29/12/2026, cập nhật 16:09 ICT: https://www.channelnewsasia.com/business/chinese-chip-designer-alkaidsemi-ends-up-94-in-hong-kong-debut-kunlun-falls-16-6740521). Tác động: Nhà đầu tư cá nhân ở Hồng Kông vẫn đăng ký mua rất mạnh cổ phiếu chip mới niêm yết.",
+        "url": "https://www.channelnewsasia.com/business/chinese-chip-designer-alkaidsemi-ends-up-94-in-hong-kong-debut-kunlun-falls-16-6740521"
       },
       {
-        "tag": "Trung Quốc · Chính sách AI",
-        "when": "28/12",
-        "headline": "Trung Quốc trình dự thảo Luật Trí tuệ nhân tạo để đọc lần đầu",
-        "summary": "Theo Tân Hoa xã, dự thảo luật AI đã được trình Ủy ban Thường vụ Đại hội Đại biểu Nhân dân Toàn quốc hôm thứ Hai. Dự thảo gồm 6 chương và 81 điều, đề xuất cơ chế quản trị theo tầng và theo loại, đồng thời đặt ra trách nhiệm pháp lý nếu vi phạm nghĩa vụ an toàn. Phiên họp kéo dài từ 28 đến 31/12 (Reuters, 28/12/2026: https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28/; China Daily, 28/12/2026: https://www.chinadaily.com.cn/a/202612/28/WS6b31c8a6e4b03ebf851a4b4b.html). Tác động: Nguồn không nêu phản ứng giá.",
-        "url": "https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28/"
-      },
-      {
-        "tag": "An ninh mạng AI · Tài chính",
-        "when": "28/12",
-        "headline": "Reuters: Rủi ro tấn công mạng bằng AI tăng mạnh với các công ty tài chính Mỹ",
-        "summary": "Dữ liệu từ công ty môi giới bảo hiểm Aon cho thấy số yêu cầu bồi thường sự cố mạng tại Mỹ tăng 51% so với cùng kỳ trong quý 2 và tăng 50% trong quý 3. Riêng tháng 12, các hãng bảo hiểm Allstate, MetLife và Athene nằm trong nhóm doanh nghiệp tài chính báo cáo sự cố an ninh mạng; lãnh đạo Allstate và Principal Financial riêng rẽ nói AI đã hỗ trợ tin tặc thực hiện các vụ tấn công khiến một số dịch vụ phải tạm ngưng. Các ngân hàng lớn của Mỹ cũng đang siết kiểm soát đối với AI agent nội bộ (Reuters, 28/12/2026: https://www.reuters.com/legal/government/ai-raises-cyber-risks-financial-firms-what-does-it-mean-consumers-2026-12-28/). Tác động: Nguồn không nêu phản ứng giá. Tăng áp lực chi phí bảo mật và rủi ro bồi thường bảo hiểm mạng đối với nhóm tài chính, bảo hiểm.",
-        "url": "https://www.reuters.com/legal/government/ai-raises-cyber-risks-financial-firms-what-does-it-mean-consumers-2026-12-28/"
-      },
-      {
-        "tag": "Hàn Quốc · Dịch vụ AI",
-        "when": "28/12",
-        "headline": "Hàn Quốc dồn sức sửa lỗi dịch vụ AI miễn phí do chính phủ hậu thuẫn",
-        "summary": "Văn phòng tổng thống Hàn Quốc nói đang dốc \"toàn lực\" sửa các lỗi người dùng báo về dịch vụ \"AI for All\". Seoul sẽ bắt đầu phát triển công nghệ AI tiên tiến sớm nhất vào nửa đầu năm sau (Reuters, 28/12/2026: https://www.reuters.com/business/media-telecom/south-korea-mounts-all-out-efforts-fix-errors-homegrown-ai-service-2026-12-28/). Tác động: Nguồn không nêu phản ứng giá.",
-        "url": "https://www.reuters.com/business/media-telecom/south-korea-mounts-all-out-efforts-fix-errors-homegrown-ai-service-2026-12-28/"
+        "tag": "Robot AI · Trung Quốc",
+        "when": "29/12",
+        "headline": "RobbyAnt, công ty robot do Ant Group thành lập, gọi được 6 tỷ nhân dân tệ",
+        "summary": "Vòng Series A có hơn 20 nhà đầu tư. Reuters quy đổi thành 840 triệu USD, Bloomberg quy đổi thành 898 triệu USD. Phần lớn số tiền dùng để phát triển mô hình nền tảng cho robot và đẩy nhanh triển khai thương mại (Bloomberg, 09:00 ICT 29/12/2026: https://www.bloomberg.com/news/articles/2026-12-29/ant-unit-robbyant-raises-898-million-for-humanoid-expansion; Reuters, 29/12/2026: https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/; The Information, 09:00 ICT 29/12/2026: https://www.theinformation.com/briefings/ant-groups-robotics-arm-raises-840-million). Tác động: Nguồn không nêu phản ứng giá. Tâm lý nhà đầu tư với mảng robot hình người của Trung Quốc đã nguội đi vài tháng, theo The Information.",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/ant-unit-robbyant-raises-898-million-for-humanoid-expansion"
       }
     ]
   },
