@@ -75,7 +75,7 @@ h1{font-size:1.48rem;letter-spacing:-.03em;color:#262626;font-weight:800}.brand 
 @media(max-width:700px){body{padding:16px}.hero,.grid{grid-template-columns:1fr}.header{align-items:flex-start}.thead,.tr{grid-template-columns:minmax(0,1fr) minmax(6.5rem,auto) minmax(3.75rem,auto)}.tr{font-size:.72rem}.thead{font-size:.58rem}}
 
 
-.carousel-wrap{margin:0 0 18px}
+.carousel-wrap{display:none;margin:0 0 18px}
 .carousel-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
 .carousel-head h2{font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:#1d4ed8;font-weight:800;margin:0}
 .carousel-hint{font-size:.72rem;font-weight:700;color:#7a8699}
@@ -138,7 +138,7 @@ h1{font-size:1.48rem;letter-spacing:-.03em;color:#262626;font-weight:800}.brand 
 .trading p{font-size:.88rem;color:#333;font-weight:600;line-height:1.68;margin:0}
 .sources{margin:0 0 18px;padding:14px 20px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px}
 .sources p{font-size:.82rem;color:#475569;font-weight:500;line-height:1.6;margin:0;font-style:italic}
-.sources strong{font-style:normal;font-weight:800;color:#334155;margin-right:6px}
+.sources strong{font-style:inherit;font-weight:800;color:#334155;margin-right:6px}
 .footer .source{font-style:italic}
 .geo-feed .source-note{font-style:italic;font-size:.78rem;color:#667085;margin:8px 0 0;font-weight:600}
 .tr.is-live .name{color:#0f172a}.tr.is-live .change.live-day{font-weight:800}.live-item.is-closed .live-chg,.tr.is-closed .name{color:#7a8699}.card .level.is-live{outline:1px solid rgba(8,116,67,.22);outline-offset:2px;border-radius:6px}
@@ -211,7 +211,6 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))}
     + '<article class="c-card geo" data-c="geo"><div class="c-lab">Địa chính trị 24h</div><div class="c-val" id="c-geo-hd">—</div><div class="c-sub" id="c-geo-tag">Tin nổi bật</div></article>'
     + '</div><div class="c-dots" id="c-dots"></div></section>';
 
-  html += '<section class="panel bottom-line" id="bottom-line"><h2>Điểm chính hôm nay</h2><ul>'+(d.bottomLine||[]).map(function(x){var o=(x&&typeof x==='object')?x:{text:x,tone:'neu'};var t=(o.tone==='pos'||o.tone==='neg')?o.tone:'neu';return '<li class="tone-'+t+'">'+esc(o.text)+'</li>';}).join('')+'</ul></section>';
 
   html += '<section class="live-board" id="live-board"><div class="live-head"><h2>Giá thị trường · Investing.com (có độ trễ)</h2><div class="live-status" id="live-status">Đang tải dữ liệu…</div></div><div class="live-grid">'
     +'<div class="live-item" id="live-dji"><div class="k">Dow Jones</div><div class="live-value">—</div><div class="live-chg"></div></div>'
@@ -306,6 +305,7 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))}
     html += '<section class="sources"><p><strong>Nguồn tham khảo:</strong> '+esc(d.sources)+'</p></section>';
   }
 
+  html += '<section class="panel bottom-line" id="bottom-line"><h2>Điểm chính hôm nay</h2><ul>'+(d.bottomLine||[]).map(function(x){var o=(x&&typeof x==='object')?x:{text:x,tone:'neu'};var t=(o.tone==='pos'||o.tone==='neg')?o.tone:'neu';return '<li class="tone-'+t+'">'+esc(o.text)+'</li>';}).join('')+'</ul></section>';
   html += '<section class="spotlight"><div class="side"><h2>Lịch sự kiện quan trọng</h2><div class="cal">'+(d.catalysts||[]).map(function(x){return '<div class="cal-item"><span class="when">'+esc(x.when)+'</span><span class="what">'+esc(x.what)+'</span></div>';}).join('')+'</div></div></section>';
   html += '<div class="legend"><b>Quy ước:</b><span><i style="background:#087443"></i> tăng</span><span><i style="background:#c73545"></i> giảm</span><span><i style="background:#a7b0bd"></i> chưa có dữ liệu = —</span><span>Fed: so với kỳ họp gần nhất · Lạm phát: Actual dưới Cons xanh, bằng vàng, trên đỏ · Còn lại: % ngày/% tuần</span></div>';
   var f = d.footer||{};
