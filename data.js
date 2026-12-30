@@ -2,8 +2,8 @@ window.MACRO_DATA = {
   "meta": {
     "title": "Macro Markets Dashboard",
     "subtitle": "Theo dõi hàng ngày · Lãi suất · Tỷ giá · Tài sản rủi ro · Châu Á",
-    "dateLabel": "T3 tối · 29/12/2026",
-    "asOf": "Bản tối · khung 07:30 – 19:40 thứ Ba 29/12/2026 (giờ VN)",
+    "dateLabel": "T4 sáng · 30/12/2026",
+    "asOf": "Bản sáng · khung 19:40 thứ Ba 29/12 – 07:30 thứ Tư 30/12/2026 (giờ VN)",
     "schedule": "Lịch cập nhật: Sáng ~07:30 (T2–T7) · Tối ~19:30 (T2–T6)"
   },
   "cards": [
@@ -38,9 +38,9 @@ window.MACRO_DATA = {
         },
         {
           "name": "ZQ/FedWatch T1/2027 (+25bp)",
-          "day": "83% (CME 29/12)",
-          "dayClass": "flat",
-          "week": "84% (28/12)",
+          "day": "84% (ZQ 30/12)",
+          "dayClass": "down",
+          "week": "83% (CME 29/12)",
           "weekClass": "flat"
         },
         {
@@ -65,64 +65,64 @@ window.MACRO_DATA = {
           "weekClass": "flat"
         }
       ],
-      "news": "Điểm nhấn: Theo công cụ FedWatch của CME ngày 29/12, xác suất Fed tăng thêm 25 điểm cơ bản vào tháng 1/2027 ở mức 83%, nhích xuống so với 84% của phiên trước, trong khi thị trường chờ biên bản cuộc họp tháng 12."
+      "news": "Điểm nhấn: Theo Frenzy Capital, hợp đồng lãi suất quỹ liên bang tính đến 07:25 giờ VN ngày 30/12 định giá 84% khả năng Fed tăng thêm 25 điểm cơ bản vào tháng 1/2027 và 16% khả năng giữ nguyên; chiều 29/12, CME FedWatch ghi nhận mức 83%."
     },
     {
       "title": "US Bond Yields",
       "cols": [
         "Chỉ số",
-        "Δ ngày (19:35 29/12)",
+        "Δ ngày (chốt 29/12)",
         "Δ tuần (vs 18/12)"
       ],
       "rows": [
         {
-          "name": "2Y UST (4.893%)",
+          "name": "2Y UST (4.864%)",
+          "day": "−0.1bp",
+          "dayClass": "up",
+          "week": "+4.9bp",
+          "weekClass": "down"
+        },
+        {
+          "name": "10Y UST (5.064%)",
           "day": "+2.8bp",
           "dayClass": "down",
-          "week": "+7.8bp",
+          "week": "+8.5bp",
           "weekClass": "down"
         },
         {
-          "name": "10Y UST (5.089%)",
-          "day": "+5.3bp",
+          "name": "30Y UST (5.460%)",
+          "day": "+2.2bp",
           "dayClass": "down",
-          "week": "+11.0bp",
+          "week": "+8.8bp",
           "weekClass": "down"
         },
         {
-          "name": "30Y UST (5.490%)",
-          "day": "+5.2bp",
-          "dayClass": "down",
-          "week": "+11.8bp",
-          "weekClass": "down"
-        },
-        {
-          "name": "2s10s (+19.6bp)",
-          "day": "+2.5bp",
+          "name": "2s10s (+20.0bp)",
+          "day": "+2.9bp",
           "dayClass": "up",
-          "week": "+3.2bp",
+          "week": "+3.6bp",
           "weekClass": "up"
         }
       ],
-      "news": "Điểm nhấn: Lợi suất 10 năm có lúc vọt lên 5,096% trong phiên châu Âu sau khi hai phiên đấu giá trái phiếu 2 năm và 5 năm ngày 28/12 đều chốt ở mức lợi suất cao hơn dự kiến, phản ánh nhu cầu yếu trước đợt đấu giá 44 tỷ USD trái phiếu 7 năm."
+      "news": "Điểm nhấn: Phiên 29/12, lợi suất 10 năm có lúc lên 5,105%, cao nhất kể từ ngày 04/12 theo Reuters, khi phiên đấu giá 44 tỷ USD trái phiếu 7 năm kém nhu cầu; đến 07:26 sáng 30/12 giờ VN, lợi suất 10 năm hạ về 5,056% và lợi suất 2 năm về 4,854%."
     },
     {
       "title": "DXY",
       "cols": [
         "Chỉ số",
-        "% ngày (19:35 29/12)",
+        "% ngày (chốt 29/12)",
         "% tuần (vs 18/12)"
       ],
       "rows": [
         {
-          "name": "DXY (106.44)",
-          "day": "+0.04%",
+          "name": "DXY (106.806)",
+          "day": "+0.38%",
           "dayClass": "down",
-          "week": "+0.14%",
+          "week": "+0.49%",
           "weekClass": "down"
         }
       ],
-      "news": "Điểm nhấn: Đồng USD đi ngang ở vùng cao 106,4 khi lợi suất Mỹ tăng bù đắp cho tâm lý rủi ro cải thiện tại châu Á."
+      "news": "Điểm nhấn: Đồng USD tăng mạnh trong phiên 29/12 nhờ nhu cầu trú ẩn an toàn trước căng thẳng địa chính trị và chênh lệch lợi suất có lợi cho đồng bạc xanh."
     },
     {
       "title": "Inflation",
@@ -189,106 +189,106 @@ window.MACRO_DATA = {
           "weekClass": "flat"
         }
       ],
-      "news": "CPI tháng 11 tăng 3,7% so với cùng kỳ và PCE lõi tăng 3,4%, đều cao hơn đáng kể so với mục tiêu 2% của Fed dù nhịp tăng theo tháng đã chậm lại."
+      "news": "Điểm nhấn: CPI tháng 11 tăng 3,7% so với cùng kỳ và PCE lõi tăng 3,4%, đều cao hơn đáng kể so với mục tiêu 2% của Fed dù nhịp tăng theo tháng đã chậm lại; chỉ số giá nhà S&P/Case-Shiller công bố ngày 29/12 tăng 2,4% so với cùng kỳ, chậm lại từ mức 2,6%."
     },
     {
       "title": "Equities & Risk",
       "cols": [
         "Chỉ số",
-        "% ngày (chốt 28/12)",
+        "% ngày (chốt 29/12)",
         "% tuần (vs 18/12)"
       ],
       "rows": [
         {
-          "name": "S&P 500 (7,418.97)",
-          "day": "−0.16%",
-          "dayClass": "down",
-          "week": "+1.61%",
-          "weekClass": "up"
-        },
-        {
-          "name": "Nasdaq (25,090.63)",
-          "day": "−0.38%",
-          "dayClass": "down",
-          "week": "+0.81%",
-          "weekClass": "up"
-        },
-        {
-          "name": "Dow (50,481.92)",
-          "day": "−0.11%",
-          "dayClass": "down",
-          "week": "+1.83%",
-          "weekClass": "up"
-        },
-        {
-          "name": "Russell 2000 (2,692.19)",
+          "name": "S&P 500 (7,393.40)",
           "day": "−0.34%",
+          "dayClass": "down",
+          "week": "+1.26%",
+          "weekClass": "up"
+        },
+        {
+          "name": "Nasdaq (24,936.33)",
+          "day": "−0.61%",
           "dayClass": "down",
           "week": "+0.19%",
           "weekClass": "up"
         },
         {
-          "name": "SOX (9,825.07)",
-          "day": "+0.84%",
-          "dayClass": "up",
-          "week": "−3.62%",
+          "name": "Dow (50,455.94)",
+          "day": "−0.05%",
+          "dayClass": "down",
+          "week": "+1.78%",
+          "weekClass": "up"
+        },
+        {
+          "name": "Russell 2000 (2,686.33)",
+          "day": "−0.22%",
+          "dayClass": "down",
+          "week": "−0.03%",
           "weekClass": "down"
         },
         {
-          "name": "VIX (15.90 · 19:35)",
-          "day": "+3.05%",
+          "name": "SOX (9,634.80)",
+          "day": "−1.94%",
           "dayClass": "down",
-          "week": "−8.57%",
+          "week": "−5.49%",
+          "weekClass": "down"
+        },
+        {
+          "name": "VIX (15.55)",
+          "day": "+0.78%",
+          "dayClass": "down",
+          "week": "−10.58%",
           "weekClass": "up"
         },
         {
-          "name": "BTC ($48,349 · 19:35)",
-          "day": "−0.51%",
+          "name": "BTC ($48,041 · 07:26)",
+          "day": "−1.14%",
           "dayClass": "down",
-          "week": "+6.11%",
+          "week": "+5.43%",
           "weekClass": "up"
         }
       ],
-      "news": "Điểm nhấn: Hợp đồng tương lai S&P 500 và Dow Jones lúc 19:35 giờ VN giảm khoảng 0,1%, cho thấy Phố Wall có thể mở cửa thận trọng khi lợi suất trái phiếu tiếp tục tăng; Bitcoin lùi về quanh 48.350 USD."
+      "news": "Điểm nhấn: Phố Wall giảm phiên thứ hai liên tiếp trong thanh khoản thấp, dẫn đầu là nhóm bán dẫn do lo ngại về làn sóng đầu tư trí tuệ nhân tạo và đạo luật hạn chế xuất khẩu chip sẽ có hiệu lực ngày 01/01/2027; Bitcoin được tính theo mức tham chiếu trên CNBC lúc 07:26 giờ VN."
     },
     {
       "title": "Oil & Commodities",
       "cols": [
         "Tài sản",
-        "% ngày (19:35 29/12)",
+        "% ngày (chốt 29/12)",
         "% tuần (vs 18/12)"
       ],
       "rows": [
         {
-          "name": "WTI HĐ T2 ($80.02)",
-          "day": "+0.16%",
-          "dayClass": "up",
-          "week": "−1.51%",
+          "name": "WTI HĐ T2 ($78.93)",
+          "day": "−1.20%",
+          "dayClass": "down",
+          "week": "−2.86%",
           "weekClass": "down"
         },
         {
-          "name": "Brent HĐ T2 ($90.18)",
-          "day": "+0.03%",
-          "dayClass": "up",
-          "week": "+0.18%",
-          "weekClass": "up"
-        },
-        {
-          "name": "Vàng COMEX ($3,604.10)",
-          "day": "+0.03%",
-          "dayClass": "up",
-          "week": "−2.00%",
+          "name": "Brent HĐ T2 ($89.37)",
+          "day": "−0.87%",
+          "dayClass": "down",
+          "week": "−0.72%",
           "weekClass": "down"
         },
         {
-          "name": "Bạc COMEX ($42.69)",
-          "day": "+1.89%",
-          "dayClass": "up",
-          "week": "−2.37%",
+          "name": "Vàng COMEX ($3,564.20)",
+          "day": "−1.08%",
+          "dayClass": "down",
+          "week": "−3.09%",
+          "weekClass": "down"
+        },
+        {
+          "name": "Bạc COMEX ($41.47)",
+          "day": "−0.19%",
+          "dayClass": "down",
+          "week": "−5.16%",
           "weekClass": "down"
         }
       ],
-      "news": "Điểm nhấn: Giá dầu có lúc tăng hơn 1% trong phiên châu Á do các vụ tấn công tàu tại Hormuz, nhưng sau đó thu hẹp đà tăng; hợp đồng Brent tháng 2 sẽ hết hạn vào ngày 30/12."
+      "news": "Điểm nhấn: Dầu giảm phiên 29/12 bất chấp các vụ tấn công tàu tại Hormuz; hợp đồng Brent tháng 2 hết hạn vào ngày 30/12, trong khi hợp đồng tháng 3 ở mức 87,18 USD/thùng. Vàng và bạc chịu áp lực từ đồng USD mạnh lên, và đầu phiên châu Á sáng 30/12 vàng tiếp tục giảm về 3.552,30 USD/ounce."
     },
     {
       "title": "Asia / Việt Nam / EM",
@@ -307,8 +307,8 @@ window.MACRO_DATA = {
         },
         {
           "name": "USD/VND VCB (25.960)",
-          "day": "−10đ vs sáng 29/12",
-          "dayClass": "up",
+          "day": "0đ vs tối 29/12",
+          "dayClass": "flat",
           "week": "−100đ vs 18/12",
           "weekClass": "up"
         },
@@ -320,36 +320,36 @@ window.MACRO_DATA = {
           "weekClass": "flat"
         },
         {
-          "name": "LNH qua đêm (25/12)",
-          "day": "3.07% (−1,20 đpt)",
+          "name": "LNH qua đêm (28/12)",
+          "day": "1.60% (−1,47 đpt)",
           "dayClass": "up",
-          "week": "+1,43 đpt vs 18/12",
-          "weekClass": "down"
+          "week": "−0,04 đpt vs 18/12",
+          "weekClass": "up"
         }
       ],
-      "news": "Điểm nhấn: Khối ngoại mua ròng khoảng 554 tỷ đồng toàn thị trường phiên 29/12, tập trung vào TCB và VCB; NHNN bơm ròng 6.960,44 tỷ đồng qua OMO phiên 28/12 với lãi suất 4,5%, nâng số dư cầm cố lên 195.369 tỷ đồng, còn lãi suất liên ngân hàng kỳ 25/12 ở mức 5,42% cho 1 tuần, 8,90% cho 2 tuần và 8,46% cho 1 tháng; tỷ giá trung tâm ngày 29/12 là 25.700 đồng/USD."
+      "news": "Điểm nhấn: Khối ngoại mua ròng khoảng 554 tỷ đồng toàn thị trường phiên 29/12; ngày 29/12, NHNN bơm mới 28.995,05 tỷ đồng qua OMO với lãi suất 4,5%, còn số liệu bơm ròng và số dư cầm cố mới nhất vẫn là phiên 28/12. Lãi suất liên ngân hàng ngày 28/12 ở mức 9,50% cho 1 tuần; kỳ 25/12, lãi suất 2 tuần là 8,90% và 1 tháng là 8,46%; tỷ giá trung tâm mới nhất ngày 29/12 là 25.700 đồng/USD."
     },
     {
       "title": "Asia Markets",
       "cols": [
         "Chỉ số",
         "% ngày (chốt 29/12)",
-        "% tuần (vs 18/12)"
+        "Tuần (vs 18/12) / mới nhất"
       ],
       "rows": [
         {
           "name": "Nikkei 225 (60,755.81)",
           "day": "+1.35%",
           "dayClass": "up",
-          "week": "—",
-          "weekClass": "flat"
+          "week": "Mở 30/12: −0.27%",
+          "weekClass": "down"
         },
         {
           "name": "KOSPI (5,238.44)",
           "day": "+1.93%",
           "dayClass": "up",
-          "week": "—",
-          "weekClass": "flat"
+          "week": "Mở 30/12: −1.54%",
+          "weekClass": "down"
         },
         {
           "name": "Shanghai (3,562.50)",
@@ -380,46 +380,46 @@ window.MACRO_DATA = {
           "weekClass": "up"
         }
       ],
-      "news": "Điểm nhấn: Chứng khoán châu Á đồng loạt tăng, dẫn đầu là Taiex (+2,39%) và KOSPI (+1,93%), khi nhà đầu tư xem cuộc tấn công của Mỹ vào Cuba là rủi ro nền ít ảnh hưởng tới nguồn cung năng lượng."
+      "news": "Điểm nhấn: Đầu phiên 30/12, Nikkei 225 giảm về 60.590,47 điểm trong ngày giao dịch cuối năm của Tokyo, còn KOSPI lùi về 5.157,87 điểm khi cổ phiếu bán dẫn Mỹ giảm mạnh qua đêm; thị trường Trung Quốc, Hong Kong và Đài Loan chưa mở cửa."
     },
     {
       "title": "FX — Majors",
       "cols": [
         "Cặp",
-        "Mức 19:35 29/12",
-        "% ngày (19:35 29/12)"
+        "Mức 07:26 30/12",
+        "% vs 19:35 29/12"
       ],
       "rows": [
         {
-          "name": "EUR/USD (tuần +0.04%)",
-          "day": "1.0669",
+          "name": "EUR/USD (tuần −0.34%)",
+          "day": "1.0628",
           "dayClass": "val",
-          "week": "+0.01%",
-          "weekClass": "up"
+          "week": "−0.38%",
+          "weekClass": "down"
         },
         {
-          "name": "GBP/USD (tuần +0.14%)",
-          "day": "1.2789",
+          "name": "GBP/USD (tuần −0.32%)",
+          "day": "1.2730",
           "dayClass": "val",
-          "week": "+0.14%",
-          "weekClass": "up"
+          "week": "−0.46%",
+          "weekClass": "down"
         },
         {
-          "name": "AUD/USD (tuần +0.37%)",
-          "day": "0.6513",
+          "name": "AUD/USD (tuần +0.06%)",
+          "day": "0.6493",
           "dayClass": "val",
-          "week": "+0.03%",
-          "weekClass": "up"
+          "week": "−0.31%",
+          "weekClass": "down"
         },
         {
-          "name": "USD/JPY (tuần +0.78%)",
-          "day": "162.76",
+          "name": "USD/JPY (tuần +0.77%)",
+          "day": "162.74",
           "dayClass": "val",
-          "week": "+0.01%",
-          "weekClass": "flat"
+          "week": "−0.01%",
+          "weekClass": "down"
         }
       ],
-      "news": "Điểm nhấn: USD/JPY neo quanh 162,8 trong khi lợi suất trái phiếu chính phủ Nhật 10 năm tăng lên 2,805%, khiến rủi ro can thiệp tỷ giá của Tokyo vẫn hiện hữu trước kỳ nghỉ năm mới."
+      "news": "Điểm nhấn: So với tối 29/12, euro, bảng Anh và đô la Úc tiếp tục suy yếu so với USD; USD/JPY quanh 162,74 và lợi suất trái phiếu chính phủ Nhật 10 năm giảm về 2,768%."
     }
   ],
   "geoNews": {
@@ -427,38 +427,38 @@ window.MACRO_DATA = {
     "items": [
       {
         "tag": "Eo biển Hormuz · UKMTO",
-        "when": "29/12 · UKMTO 277-26 / hormuz.now",
-        "headline": "UKMTO ghi nhận vật thể bay phát nổ sát mạn một tàu dầu ở phía bắc vùng Vịnh, lưu lượng qua Hormuz chỉ còn khoảng 9% mức trước khủng hoảng",
-        "summary": "Theo cảnh báo 277-26 của UKMTO, lúc 17:55 giờ VN ngày 29/12, một tàu dầu cách Al Faw (Iraq) 42 hải lý về phía nam báo cáo một vật thể bay không xác định phát nổ sát mạn phải; tàu không bị hư hại và chưa ghi nhận thương vong. Theo Baird Maritime, ít nhất bốn tàu đã bị trúng vật thể bay tại eo biển Hormuz trong ba ngày 26–28/12, và đơn vị quản lý tàu chở hàng rời Ocean Freedom đã xác nhận một thuyền viên thiệt mạng. Dữ liệu hormuz.now lúc 19:35 giờ VN cho thấy chỉ 4 tàu thương mại có tín hiệu AIS qua eo biển trong 24 giờ (2 vào, 2 ra), trung bình 7 ngày là 7,9 lượt/ngày so với 84,8 lượt/ngày trước khủng hoảng.",
-        "url": "https://www.ukmto.org/-/media/ukmto/products/20261229-ukmto_warning_277-26.pdf"
+        "when": "30/12 · UKMTO 279-26 / 278-26",
+        "headline": "UKMTO thông báo thêm hai tàu dầu bị vật thể bay tấn công tại eo biển Hormuz, một tàu từng bị cháy",
+        "summary": "Cảnh báo mới nhất 279-26 của UKMTO cho biết lúc 03:30 giờ VN ngày 30/12, một tàu dầu đang đi vào eo biển Hormuz bị một vật thể bay không xác định bắn trúng; thủy thủ đoàn an toàn và chưa ghi nhận tác động môi trường. Cảnh báo 278-26 ghi nhận muộn sự cố lúc 01:32 giờ VN ngày 29/12 gần Khasab (Oman): một tàu dầu đang rời eo biển bị trúng vật thể bay vào mạn trái và bốc cháy, sau đó đám cháy được dập tắt, không có thương vong. Theo hormuz.now, 4 tàu thương mại có tín hiệu AIS qua eo biển trong 24 giờ qua (1 vào, 3 ra), trung bình 7 ngày là 8,0 lượt/ngày so với 84,8 lượt/ngày trước khủng hoảng, và 351 tàu đang chờ bên ngoài eo biển.",
+        "url": "https://www.ukmto.org/-/media/ukmto/products/20261229-ukmto_warning_279_26.pdf"
+      },
+      {
+        "tag": "Saudi Arabia · Houthi · Biển Đỏ",
+        "when": "29–30/12 · Reuters / Aju Press",
+        "headline": "Houthi tuyên bố tấn công cơ sở năng lượng của Saudi Arabia và yêu cầu sơ tán bảy cảng trên Biển Đỏ",
+        "summary": "Theo Reuters, tối 29/12 lực lượng Houthi tuyên bố đã tấn công các cơ sở năng lượng tại Najran và Jazan cùng một trạm bơm của Saudi Aramco ở phía đông Yanbu, đầu mối xuất khẩu dầu trên Biển Đỏ của Saudi Arabia. Houthi cũng tuyên bố tấn công sân bay Abha và yêu cầu các hãng vận tải biển hủy chuyến tới bảy cảng, trong đó có Jeddah, Yanbu và Jazan, đồng thời cảnh báo có thể nhắm vào tàu không tuân thủ; Saudi Arabia chưa xác nhận các tuyên bố này. Diễn biến trên mở rộng rủi ro từ Hormuz sang tuyến xuất khẩu qua Biển Đỏ.",
+        "url": "https://www.reuters.com/world/middle-east/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia-2026-12-29/"
       },
       {
         "tag": "Mỹ – Iran",
-        "when": "28–29/12 · Reuters / Haaretz",
-        "headline": "Iran bác đề nghị đàm phán trực tiếp của Mỹ, đưa ra bảy điều kiện trong đó có dỡ bỏ trừng phạt và chấm dứt phong tỏa hải quân",
-        "summary": "Theo Reuters, Iran tuyên bố sẽ không đàm phán với Mỹ chừng nào các lệnh trừng phạt chưa được dỡ bỏ và cuộc phong tỏa hải quân của Mỹ chưa chấm dứt; một quan chức an ninh cho biết Tehran đặt ra bảy điều kiện, bao gồm việc giải phóng các tài sản bị phong tỏa. Việc hai bên tiếp tục bế tắc ngoại giao trong khi các vụ tấn công tàu chưa dừng lại khiến phần bù rủi ro chiến tranh trong giá dầu khó giảm sâu trong ngắn hạn.",
-        "url": "https://www.reuters.com/world/middle-east/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended-2026-12-28/"
+        "when": "29/12 · Business Today / Reuters",
+        "headline": "Ông Trump nói Iran rất muốn đạt thỏa thuận, nhưng hai bên vẫn bế tắc về điều kiện đàm phán",
+        "summary": "Trên Truth Social ngày 29/12, Tổng thống Trump viết rằng Iran rất muốn đạt được một thỏa thuận nhưng vẫn trì hoãn, và đổ lỗi cho đảng Dân chủ. Phía Iran trước đó khẳng định chỉ đàm phán khi Mỹ dỡ bỏ trừng phạt và chấm dứt phong tỏa hải quân; quân đội Mỹ vẫn duy trì phong tỏa các cảng của Iran. Sự bế tắc này khiến phần bù rủi ro địa chính trị khó giảm sâu trước thềm năm mới.",
+        "url": "https://www.businesstoday.in/world/story/iran-is-desperate-to-make-a-deal-trump-blames-democrats-for-delay-in-ending-war-576280-2026-12-29"
       },
       {
-        "tag": "Mỹ – Cuba",
-        "when": "28–29/12 · Al Jazeera",
-        "headline": "Tổng thống Trump nói chưa kết thúc chiến dịch nhằm vào Cuba sau các đòn không kích vào Havana, nhưng thị trường châu Á vẫn tăng điểm",
-        "summary": "Sau khi ra lệnh không kích một xưởng đóng tàu hải quân và một cơ sở quân sự tại Havana ngày 28/12, ông Trump nói với The Wall Street Journal rằng ông không dự kiến tấn công thêm, nhưng tại cuộc họp báo sau đó lại cảnh báo chính quyền Mỹ “chưa kết thúc” và có thể “đi đến cùng”. Theo Al Jazeera, giới đầu tư xem đây là rủi ro địa chính trị nền vì Cuba có ảnh hưởng hạn chế tới nguồn cung năng lượng toàn cầu, khác với cuộc chiến tại vùng Vịnh.",
-        "url": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba"
+        "tag": "Eo biển Hormuz · Iran tuyên bố",
+        "when": "29/12 · CNBC",
+        "headline": "Hải quân Vệ binh Cách mạng Iran tuyên bố ba tàu dầu trúng thủy lôi tại Hormuz",
+        "summary": "Theo CNBC, ngày 29/12 hải quân Vệ binh Cách mạng Iran cho biết ba tàu dầu đã trúng thủy lôi tại eo biển Hormuz, một tàu ở phía bắc cảng Khasab và hai tàu ở phía tây eo biển. Trong khi đó, Tổng thống Trump khẳng định Mỹ kiểm soát hoàn toàn eo biển. Những thông tin trái chiều giữa hai bên khiến các hãng tàu tiếp tục thận trọng khi đi qua khu vực.",
+        "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
       },
       {
-        "tag": "Dầu mỏ",
+        "tag": "Mỹ · Cuba và thương mại",
         "when": "29/12 · Reuters",
-        "headline": "Giá dầu đi ngang sau khi có lúc tăng hơn 1% do lo ngại nguồn cung từ các vụ tấn công tàu dầu",
-        "summary": "Theo Reuters, lúc 18:38 giờ VN ngày 29/12, hợp đồng Brent giảm 8 cent xuống 90,07 USD/thùng còn WTI tăng 1 cent lên 79,90 USD/thùng, sau khi cả hai có lúc tăng hơn 1% trong phiên. Diễn biến này cho thấy thị trường đang cân bằng giữa rủi ro gián đoạn tại Hormuz và triển vọng dư cung năm 2027.",
-        "url": "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/"
-      },
-      {
-        "tag": "Saudi Arabia · Houthi",
-        "when": "28/12 · Al Arabiya English",
-        "headline": "Liên quân do Saudi dẫn đầu bác thông tin Houthi về vụ tấn công dinh tổng thống ở Sanaa và cho biết đã đánh chặn ba drone",
-        "summary": "Chiều 28/12 (giờ Vùng Vịnh), liên quân do Saudi Arabia dẫn đầu bác bỏ là gây hiểu lầm cáo buộc của Houthi rằng lực lượng liên quân đã nhắm vào dinh tổng thống ở Sanaa. Trước đó trong ngày, người phát ngôn Turki Al-Maliki cho biết phòng không Saudi đã đánh chặn và phá hủy ba drone của Houthi, trong đó hai chiếc hướng về miền tây vương quốc và một chiếc hướng về khu vực Riyadh. Diễn biến này nối tiếp vụ mảnh vỡ tên lửa làm hai người thiệt mạng ở Riyadh hôm 26/12 và cáo buộc Houthi tấn công trạm biến áp ở Jeddah hôm 27/12, cho thấy mặt trận Saudi–Houthi chưa có dấu hiệu hạ nhiệt.",
-        "url": "https://english.alarabiya.net/News/middle-east/2026/12/28/saudiled-coalition-rejects-houthi-claims-of-sanaa-palace-strike"
+        "headline": "Căng thẳng Mỹ–Cuba và kế hoạch ban hành luật kiểm soát chip tiếp tục khiến nhà đầu tư thận trọng",
+        "summary": "Theo Reuters, Cuba đã cắt đứt quan hệ ngoại giao với Washington sau các cuộc không kích ngày 28/12; việc Cuba chưa trả đũa bằng quân sự và quy mô thương mại hạn chế giúp hạn chế tác động tới thị trường. Cùng lúc, ông Trump cho biết sẽ để đạo luật hạn chế Trung Quốc tiếp cận công nghệ tiên tiến của Mỹ trở thành luật mà không cần chữ ký của ông, dự kiến vào ngày 01/01/2027.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-set-muted-open-133414180.html"
       }
     ]
   },
@@ -504,39 +504,35 @@ window.MACRO_DATA = {
     ]
   },
   "comment": {
-    "badge": "Nhận định vĩ mô · Tối thứ Ba 29/12/2026",
-    "title": "Lợi suất Mỹ tăng mạnh trước biên bản FOMC, châu Á bật tăng bất chấp căng thẳng Cuba và Hormuz, còn VN-Index hồi gần 15 điểm nhờ cổ phiếu ngân hàng và khối ngoại mua ròng",
+    "badge": "Nhận định vĩ mô · Sáng thứ Tư 30/12/2026",
+    "title": "Phố Wall giảm phiên thứ hai khi lợi suất Mỹ và đồng USD tăng, Houthi đe dọa các cảng Biển Đỏ của Saudi Arabia, còn VN-Index chờ xác nhận nhịp hồi phục",
     "paragraphs": [
-      "1) Fed & Dòng tiền USD: Trong khung 07:30–19:40 giờ VN ngày 29/12, lợi suất trái phiếu Kho bạc Mỹ tăng mạnh trở lại, với kỳ hạn 10 năm có lúc lên 5,096% theo CNBC và ở mức 5,089% lúc 19:35, kỳ hạn 2 năm ở 4,893% và 30 năm ở 5,49%. Động lực chính đến từ nhu cầu yếu tại hai phiên đấu giá trái phiếu 2 năm và 5 năm ngày 28/12, cùng với lạm phát PCE tháng 11 ở mức 3,8% và PCE lõi 3,4%, buộc thị trường tiếp tục định giá chu kỳ tăng lãi suất. Theo CME FedWatch, xác suất Fed nâng thêm 25 điểm cơ bản vào tháng 1/2027 hiện là 83%, sau khi Fed đã đưa lãi suất lên 4,00–4,25% và phát tín hiệu ít nhất hai lần tăng nữa trong năm tới. Xét theo lăng kính dòng tiền, lãi suất thực cao, lợi suất dài hạn trên 5% và DXY neo quanh 106,4 đang giữ điều kiện tài chính toàn cầu ở trạng thái thắt chặt, qua đó tiếp tục hạn chế dư địa nới lỏng của các ngân hàng trung ương châu Á.",
-      "2) Chính quyền Trump & Bộ Tài chính Mỹ: Bộ Tài chính Mỹ tổ chức đấu giá 44 tỷ USD trái phiếu kỳ hạn 7 năm vào 01:00 rạng sáng 30/12 giờ VN, và đây là phép thử tiếp theo cho sức hấp thụ nợ công trong bối cảnh thanh khoản mỏng cuối năm cùng lo ngại về khối lượng phát hành lớn đầu năm 2027. Về chính sách đối ngoại, sau các đòn không kích vào Havana, Tổng thống Trump vừa nói không dự kiến tấn công thêm vừa cảnh báo chiến dịch nhằm vào Cuba “chưa kết thúc”, khiến rủi ro chính sách khó lường tiếp tục là một yếu tố nền đối với thị trường. Nếu phiên đấu giá 7 năm tiếp tục cho thấy nhu cầu yếu, phần bù kỳ hạn có thể tăng thêm và gây áp lực lên định giá cổ phiếu tăng trưởng.",
-      "3) Việt Nam (OMO, LNH, Tỷ giá & VN-Index): VN-Index phiên 29/12 tăng 14,72 điểm (+0,95%) lên 1.571,66 điểm, với VCB, BID và TCB đóng góp hơn 5,5 điểm và VN30 tăng 1,25%; tuy vậy thanh khoản HOSE giảm 3,3% xuống khoảng 13.434 tỷ đồng, cho thấy lực cầu chưa lan tỏa mạnh. Khối ngoại mua ròng khoảng 554 tỷ đồng trên toàn thị trường, tập trung vào TCB và VCB, là điểm tích cực đáng chú ý trong bối cảnh cuối năm. Trên thị trường tiền tệ, NHNN bơm ròng 6.960,44 tỷ đồng qua OMO phiên 28/12 với lãi suất 4,5%, nâng số dư cầm cố lên 195.369,08 tỷ đồng, đồng thời gói hoán đổi ngoại tệ 7 ngày trị giá khoảng 24.478 tỷ đồng sẽ đáo hạn ngày 04/01/2027. Lãi suất liên ngân hàng kỳ 25/12 ở mức 3,07% qua đêm, 5,42% cho 1 tuần, 8,90% cho 2 tuần và 8,46% cho 1 tháng, phản ánh nhu cầu vốn kỳ hạn qua năm mới vẫn căng. Tỷ giá trung tâm ngày 29/12 tăng 4 đồng lên 25.700 đồng/USD, còn Vietcombank lúc 19:31 niêm yết 25.770 đồng mua chuyển khoản và 26.150 đồng bán ra; giá vàng miếng SJC đi ngang ở 130,4–134,4 triệu đồng/lượng.",
-      "4) Nhật Bản: Chỉ số Nikkei 225 đóng cửa phiên 29/12 tăng 1,35% lên 60.755,81 điểm, trong khi lợi suất trái phiếu chính phủ Nhật kỳ hạn 10 năm tăng lên 2,805%. Đồng yên vẫn yếu với USD/JPY quanh 162,8, nên rủi ro Bộ Tài chính Nhật can thiệp tỷ giá tiếp tục hiện hữu trong giai đoạn thanh khoản mỏng cuối năm. Thị trường Tokyo sẽ giao dịch phiên cuối cùng của năm 2026 vào ngày 30/12.",
-      "5) Trung Quốc: Shanghai Composite tăng 0,25% lên 3.562,50 điểm và Shenzhen Component tăng 0,42%, trong khi Hang Seng tăng 0,50% lên 22.496,09 điểm. Theo MNI, PBOC hút ròng 353 tỷ nhân dân tệ qua nghiệp vụ thị trường mở ngày 29/12, trong đó thực hiện 103 tỷ nhân dân tệ repo đảo chiều qua đêm với lãi suất 1,25%. Tỷ giá USD/CNY quanh 6,672 cho thấy đồng nhân dân tệ vẫn được giữ ổn định dù USD mạnh.",
-      "6) Vĩ mô khác (Mỹ, Địa chính trị, Hàng hóa & Tiền số): Hợp đồng tương lai S&P 500 và Dow Jones lúc 19:35 giờ VN giảm khoảng 0,1%, sau khi chỉ số S&P 500 đóng cửa phiên 28/12 giảm 0,16%. Brent quanh 90,2 USD/thùng và WTI quanh 80 USD/thùng gần như đi ngang, khi cảnh báo UKMTO 277-26 về vật thể bay phát nổ gần một tàu dầu ngoài khơi Al Faw và việc Iran bác đàm phán trực tiếp được cân bằng bởi triển vọng dư cung. Vàng COMEX giữ quanh 3.604 USD/ounce, bạc tăng 1,89%, còn Bitcoin lùi về khoảng 48.350 USD.",
-      "7) Kịch bản 24–72 giờ: Kịch bản cơ sở (khoảng 55%) là thị trường toàn cầu dao động thận trọng quanh phiên đấu giá trái phiếu 7 năm và biên bản FOMC công bố lúc 02:00 sáng 31/12 giờ VN, với lợi suất 10 năm quanh 5,05–5,12% và VN-Index giằng co trong vùng 1.555–1.590 điểm trước kỳ nghỉ Tết Dương lịch. Kịch bản tích cực (khoảng 20%) xảy ra nếu đấu giá được hấp thụ tốt và biên bản FOMC bớt diều hâu hơn kỳ vọng, giúp lợi suất hạ nhiệt và dòng tiền ngoại tiếp tục quay lại nhóm ngân hàng. Kịch bản tiêu cực (khoảng 25%) là lợi suất 10 năm vượt 5,15% hoặc Hormuz leo thang mạnh, đẩy USD và giá dầu tăng, gây áp lực lên tỷ giá USD/VND và khiến VN-Index quay lại kiểm định vùng 1.528–1.547 điểm. Đây là phân tích kịch bản, không phải khuyến nghị đầu tư."
+      "1) Fed & Dòng tiền USD: Trong khung 19:40 ngày 29/12 – 07:30 ngày 30/12/2026 (giờ VN), Phố Wall khép lại phiên giảm thứ hai liên tiếp, với lợi suất trái phiếu Kho bạc Mỹ 10 năm có lúc lên 5,105%, cao nhất kể từ ngày 04/12, trước khi kết thúc phiên ở mức 5,064%; kỳ hạn 2 năm ở 4,864% và 30 năm ở 5,460%. Đến sáng 30/12 giờ VN, lợi suất 10 năm và 2 năm lần lượt nhích xuống 5,056% và 4,854%. Sau khi nâng lãi suất lên 4,00–4,25% tại cuộc họp ngày 8–9/12, Fed vẫn được dự báo sẽ tăng thêm 25 điểm cơ bản vào tháng 1/2027, với xác suất 84% theo hợp đồng lãi suất quỹ liên bang được Frenzy Capital tổng hợp. Lợi suất 10 năm trên 5% đi cùng đà tăng của chỉ số DXY lên 106,806, tăng 0,38% so với phiên 28/12, khiến dòng vốn quốc tế tiếp tục ưu tiên tài sản bằng USD và hạn chế dòng tiền vào các thị trường mới nổi. Biên bản cuộc họp FOMC công bố lúc 02:00 sáng 31/12 giờ VN sẽ cho biết mức độ đồng thuận về đợt tăng lãi suất tiếp theo.",
+      "2) Chính quyền Trump & Bộ Tài chính Mỹ: Bộ Tài chính Mỹ đã đấu giá 44 tỷ USD trái phiếu kỳ hạn 7 năm với lợi suất 4,985%, cao hơn mức 4,708% của kỳ đấu giá ngày 25/11; tỷ lệ đặt mua trên lượng phát hành chỉ đạt 2,30 lần, và theo Helious lợi suất trúng thầu cao hơn 1,5 điểm cơ bản so với mức giao dịch trước đấu giá. Đây là phiên đấu giá kém nhu cầu tiếp theo sau hai kỳ hạn 2 năm và 5 năm ngày 28/12, cho thấy nhà đầu tư đòi hỏi mức bù đắp cao hơn để nắm giữ nợ công Mỹ. Về chính sách, ông Trump cho biết sẽ để đạo luật hạn chế xuất khẩu công nghệ tiên tiến sang Trung Quốc trở thành luật vào ngày 01/01/2027, trong khi đối với Iran ông mới chỉ khẳng định Tehran muốn đạt thỏa thuận. Ba đợt trái phiếu vừa đấu giá sẽ được thanh toán vào ngày 31/12, có thể tiếp tục thu hẹp thanh khoản của hệ thống tài chính cuối năm.",
+      "3) Việt Nam (OMO, LNH, Tỷ giá & VN-Index): VN-Index đóng cửa phiên 29/12 tăng 14,72 điểm (+0,95%) lên 1.571,66 điểm nhờ nhóm ngân hàng, nhưng thanh khoản tiếp tục thu hẹp; khối ngoại mua ròng khoảng 554 tỷ đồng trên toàn thị trường, tập trung vào TCB và VCB. Theo AriStock, ngày 29/12 NHNN bơm mới 28.995,05 tỷ đồng qua OMO với lãi suất 4,5%, gồm 15.617,41 tỷ đồng kỳ hạn 7 ngày, 5.414,68 tỷ đồng kỳ hạn 14 ngày, 158,88 tỷ đồng kỳ hạn 28 ngày và 7.804,08 tỷ đồng kỳ hạn 91 ngày; số liệu bơm hút ròng của phiên này chưa được công bố. Phiên 28/12, NHNN bơm ròng 6.960,44 tỷ đồng và số dư cầm cố ở mức 195.369 tỷ đồng. Lãi suất liên ngân hàng ngày 28/12 giảm còn 1,60% đối với kỳ hạn qua đêm nhưng tăng lên 9,50% đối với kỳ hạn 1 tuần, trong khi lãi suất 2 tuần và 1 tháng công bố gần nhất ngày 25/12 lần lượt là 8,90% và 8,46%, phản ánh nhu cầu vốn kỳ hạn qua kỳ nghỉ vẫn căng thẳng. Tỷ giá trung tâm mới nhất ngày 29/12 là 25.700 đồng/USD; Vietcombank lúc 07:19 sáng 30/12 giữ nguyên mức 25.770 đồng mua chuyển khoản và 26.150 đồng bán ra, còn vàng miếng SJC duy trì ở 130,4–134,4 triệu đồng/lượng. Tỷ giá trong nước ổn định giúp NHNN tiếp tục hỗ trợ thanh khoản, nhưng nếu DXY tăng tiếp, dư địa này sẽ thu hẹp và gây sức ép lên tín dụng cũng như cổ phiếu.",
+      "4) Nhật Bản: Đầu phiên cuối năm 30/12, Nikkei 225 giảm 0,27% xuống 60.590,47 điểm, sau khi tăng 1,35% trong phiên 29/12. Lợi suất trái phiếu chính phủ Nhật kỳ hạn 10 năm giảm về 2,768%, còn USD/JPY ở mức 162,74, gần như không đổi so với tối qua. Đồng yên vẫn rất yếu do chênh lệch lãi suất với Mỹ, vì vậy rủi ro Nhật Bản can thiệp tỷ giá và các vị thế vay bằng đồng yên bị đảo chiều vẫn cần được theo dõi trong giai đoạn thanh khoản mỏng.",
+      "5) Trung Quốc: Thị trường Trung Quốc đại lục và Hong Kong chưa mở cửa lúc hoàn tất bản tin; phiên 29/12, Shanghai Composite tăng 0,25% lên 3.562,50 điểm, Shenzhen Component tăng 0,42% lên 10.317,81 điểm và Hang Seng tăng 0,50% lên 22.496,09 điểm. Tỷ giá USD/CNY quanh 6,671, cho thấy nhân dân tệ vẫn tương đối ổn định dù USD mạnh lên trên diện rộng. Khi mở cửa, nhóm cổ phiếu công nghệ có thể chịu ảnh hưởng từ đà giảm của chỉ số bán dẫn Mỹ, còn phản ứng của Bắc Kinh đối với đạo luật kiểm soát chip sẽ là tâm điểm trước ngày 01/01/2027.",
+      "6) Vĩ mô khác (Mỹ, Địa chính trị, Hàng hóa & Tiền số): S&P 500 đóng cửa ngày 29/12 giảm 0,34% xuống 7.393,40 điểm, Nasdaq giảm 0,62% xuống 24.936,33 điểm và Dow Jones giảm 0,05% xuống 50.455,94 điểm; chỉ số bán dẫn SOX mất 1,94%, còn VIX tăng nhẹ lên 15,55. Ở Mỹ, chỉ số giá nhà S&P/Case-Shiller tăng 2,4% so với cùng kỳ, phù hợp với dự báo. Brent tháng 2 chốt phiên ở 89,37 USD/thùng và WTI ở 78,93 USD/thùng, đều giảm dù UKMTO phát thêm cảnh báo về các vụ tấn công tàu dầu và Houthi đe dọa các cảng Biển Đỏ của Saudi Arabia. Vàng COMEX cuối phiên 29/12 ở 3.564,20 USD/ounce và giảm tiếp xuống 3.552,30 USD/ounce sáng nay, còn Bitcoin lùi về khoảng 48.041 USD.",
+      "7) Kịch bản 24–72 giờ: Kịch bản cơ sở (khoảng 55%) là thị trường toàn cầu dao động thận trọng trước biên bản FOMC và kỳ nghỉ Tết Dương lịch, với lợi suất Mỹ 10 năm quanh 5,00–5,12%, DXY quanh 106,4–107,2 và VN-Index giằng co trong vùng 1.555–1.590 điểm. Kịch bản tích cực (khoảng 20%) xảy ra nếu biên bản FOMC cho thấy Fed có thể tạm dừng tăng lãi suất, giúp lợi suất và USD hạ nhiệt, qua đó hỗ trợ dòng vốn ngoại duy trì mua ròng và đưa VN-Index vượt vùng 1.573 điểm. Kịch bản tiêu cực (khoảng 25%) là biên bản FOMC cứng rắn hơn dự kiến, lợi suất 10 năm vượt 5,15%, hoặc các vụ tấn công tại Hormuz và Biển Đỏ làm gián đoạn nguồn cung; khi đó USD tăng sẽ gây áp lực lên tỷ giá USD/VND, khiến khối ngoại bán ròng trở lại và VN-Index kiểm định vùng 1.528–1.547 điểm. Đây là phân tích kịch bản, không phải khuyến nghị đầu tư."
     ]
   },
   "trading": {
     "badge": "CHIẾN LƯỢC TRADING · GÓC NHÌN CẤU TRÚC",
-    "title": "VN-Index hồi phục kỹ thuật nhờ ngân hàng và khối ngoại, nhưng thanh khoản thấp đòi hỏi xác nhận thêm trong hai phiên cuối năm",
-    "body": "VN-Index đóng cửa phiên 29/12 ở 1.571,66 điểm, tiến sát cận trên của vùng 1.560–1.573 điểm đã nêu trong bản sáng, nhờ lực kéo từ VCB, BID, TCB và giá trị mua ròng khoảng 554 tỷ đồng của khối ngoại. Tuy nhiên, giá trị khớp lệnh trên HOSE giảm hơn 10% so với phiên trước, nên đây mới là nhịp hồi phục kỹ thuật sau chuỗi giảm, chưa đủ để xác nhận xu hướng tăng. Một phiên đóng cửa vững trên 1.573 điểm kèm thanh khoản cải thiện sẽ mở ra khả năng kiểm định vùng 1.590–1.600 điểm, trong khi việc để mất 1.555 điểm sẽ đưa chỉ số quay lại vùng hỗ trợ 1.528–1.547 điểm. Về quản trị rủi ro, nhà đầu tư nên hạn chế mua đuổi, duy trì tỷ trọng tiền mặt hợp lý qua kỳ nghỉ Tết Dương lịch và theo dõi lợi suất Mỹ, tỷ giá cùng lãi suất liên ngân hàng kỳ hạn 2 tuần đến 1 tháng. Đây là nhận định về cấu trúc thị trường, không phải khuyến nghị đầu tư."
+    "title": "Rủi ro bên ngoài gia tăng khiến nhịp hồi phục của VN-Index chưa đủ cơ sở xác nhận trong hai phiên cuối năm",
+    "body": "VN-Index bắt đầu phiên 30/12 từ mức đóng cửa 1.571,66 điểm, ngay dưới ngưỡng 1.573 điểm. Việc khối ngoại mua ròng phiên 29/12 và lượng vốn lớn NHNN cung ứng qua OMO hỗ trợ tâm lý, nhưng chứng khoán Mỹ giảm, đồng USD mạnh lên và thị trường Nhật Bản, Hàn Quốc mở cửa giảm điểm tạo thêm áp lực. Nếu chỉ số đóng cửa trên 1.573 điểm với thanh khoản cải thiện, vùng 1.590–1.600 điểm sẽ là mục tiêu kiểm định tiếp theo; ngược lại, mất mốc 1.555 điểm sẽ đưa chỉ số về vùng hỗ trợ 1.528–1.547 điểm. Về quản trị rủi ro, nhà đầu tư nên hạn chế mua đuổi và vay ký quỹ, duy trì tỷ trọng tiền mặt hợp lý qua kỳ nghỉ Tết Dương lịch, đồng thời theo dõi giao dịch của khối ngoại và lãi suất liên ngân hàng kỳ hạn 1–2 tuần. Đây là nhận định về cấu trúc thị trường, không phải khuyến nghị đầu tư."
   },
-  "sources": "Nguồn dữ liệu: CNBC (giá thị trường lúc 19:35 giờ VN ngày 29/12/2026, lợi suất trái phiếu Mỹ và FedWatch); Coinbase (Bitcoin); CME FedWatch và Frenzy Capital (xác suất lãi suất Fed); Reuters (Mỹ–Iran, dầu mỏ); Al Jazeera (thị trường châu Á, Mỹ–Cuba); MNI (PBOC); HOSE, DFF và Dân trí (VN-Index, khối ngoại); NHNN, Nhịp sống kinh doanh, Người Quan sát và tygiachoden.com (OMO, số dư cầm cố, lãi suất liên ngân hàng); NHNN và Vietcombank (tỷ giá); VietnamPlus và Dân trí (vàng SJC); UKMTO, Baird Maritime và hormuz.now (hàng hải Hormuz); Al Arabiya (Saudi Arabia – Houthi). Không phải khuyến nghị đầu tư.",
+  "sources": "Nguồn dữ liệu: CNBC và Yahoo Finance (giá đóng cửa 29/12/2026 và diễn biến sáng 30/12 giờ VN); Coinbase (Bitcoin); Bộ Tài chính Mỹ và Helious (đấu giá trái phiếu, giá nhà); Frenzy Capital và CME FedWatch (xác suất lãi suất Fed); Reuters (chứng khoán Mỹ, Houthi–Saudi Arabia); HOSE, DFF và Tiền Phong (VN-Index, khối ngoại); NHNN và AriStock (OMO, số dư cầm cố, lãi suất liên ngân hàng); NHNN qua gia.ai.vn và Vietcombank (tỷ giá); gia.ai.vn (vàng SJC); UKMTO và hormuz.now (hàng hải Hormuz); CNBC, Aju Press và Business Today (địa chính trị). Không phải khuyến nghị đầu tư.",
   "bottomLine": [
-    "Lợi suất Mỹ tăng mạnh trong phiên 29/12: kỳ hạn 10 năm ở 5,089% (có lúc 5,096%), 2 năm ở 4,893% và 30 năm ở 5,49%; DXY quanh 106,44 và FedWatch định giá 83% khả năng Fed tăng lãi suất tháng 1/2027.",
-    "Châu Á bật tăng: Nikkei +1,35%, KOSPI +1,93%, Taiex +2,39%, Hang Seng +0,50% và Shanghai +0,25%; hợp đồng tương lai Mỹ giảm khoảng 0,1% trước giờ mở cửa.",
-    "Hàng hóa và tiền số: Brent quanh 90,18 USD, WTI quanh 80,02 USD, vàng COMEX 3.604 USD và bạc +1,89%; Bitcoin khoảng 48.350 USD.",
-    "Địa chính trị: UKMTO phát cảnh báo 277-26 về vật thể bay phát nổ gần một tàu dầu ngoài khơi Al Faw (Iraq); Iran bác đàm phán trực tiếp với Mỹ; ông Trump nói chiến dịch nhằm vào Cuba “chưa kết thúc”.",
-    "Việt Nam: VN-Index tăng 0,95% lên 1.571,66 điểm, khối ngoại mua ròng khoảng 554 tỷ đồng; NHNN bơm ròng 6.960,44 tỷ đồng qua OMO phiên 28/12, số dư cầm cố 195.369 tỷ đồng; tỷ giá trung tâm 25.700 đồng/USD."
+    "Chứng khoán Mỹ đóng cửa 29/12 giảm phiên thứ hai: S&P 500 −0,34%, Nasdaq −0,61%, Dow Jones −0,05% và SOX −1,94%; VIX tăng lên 15,55.",
+    "Lãi suất và tiền tệ: lợi suất trái phiếu Mỹ 10 năm chốt ở 5,064%, 2 năm ở 4,864% sau phiên đấu giá 7 năm kém nhu cầu; DXY lên 106,806, và thị trường định giá 84% khả năng Fed tăng lãi suất tháng 1/2027.",
+    "Hàng hóa và tiền số: Brent chốt 89,37 USD, WTI chốt 78,93 USD; vàng COMEX sáng 30/12 khoảng 3.552 USD và Bitcoin khoảng 48.041 USD.",
+    "Địa chính trị: UKMTO phát cảnh báo 278-26 và 279-26 về hai tàu dầu bị tấn công tại Hormuz; Houthi tuyên bố tấn công cơ sở năng lượng và yêu cầu sơ tán các cảng Biển Đỏ của Saudi Arabia.",
+    "Việt Nam: VN-Index tăng 0,95% lên 1.571,66 điểm ngày 29/12, khối ngoại mua ròng khoảng 554 tỷ đồng; NHNN bơm mới 28.995,05 tỷ đồng qua OMO ngày 29/12, còn tỷ giá trung tâm mới nhất và giá USD tại Vietcombank không thay đổi so với tối qua."
   ],
   "catalysts": [
     {
-      "when": "Tối 29/12 – rạng sáng 30/12",
-      "what": "21:00 giờ VN: Mỹ công bố chỉ số giá nhà FHFA và S&P/Case-Shiller; 21:30 Phố Wall mở cửa; 01:00 sáng 30/12 Bộ Tài chính Mỹ đấu giá 44 tỷ USD trái phiếu kỳ hạn 7 năm."
-    },
-    {
       "when": "Thứ Tư 30/12",
-      "what": "Chứng khoán Tokyo giao dịch phiên cuối năm; hợp đồng Brent tháng 2 hết hạn giao dịch. Tại Mỹ, chỉ số PMI Chicago công bố lúc 21:45 và tồn kho dầu thô EIA lúc 22:30 giờ VN."
+      "what": "NHNN công bố tỷ giá trung tâm mới; thị trường chờ số liệu OMO ròng phiên 29/12. Thị trường Trung Quốc và Hong Kong mở cửa lúc 08:30 giờ VN; chứng khoán Tokyo giao dịch phiên cuối năm và hợp đồng Brent tháng 2 hết hạn giao dịch. Tại Mỹ, chỉ số PMI Chicago công bố lúc 21:45 và tồn kho dầu thô EIA lúc 22:30 giờ VN."
     },
     {
       "when": "Thứ Năm 31/12",
@@ -552,11 +548,11 @@ window.MACRO_DATA = {
     },
     {
       "when": "26–27/01/2027",
-      "what": "Kỳ họp FOMC đầu năm 2027; thị trường đang định giá 83% khả năng Fed tăng thêm 25 điểm cơ bản lên 4,25–4,50%."
+      "what": "Kỳ họp FOMC đầu năm 2027; thị trường đang định giá 84% khả năng Fed tăng thêm 25 điểm cơ bản lên 4,25–4,50%."
     }
   ],
   "footer": {
-    "left": "Macro Eco · Bản tin vĩ mô tối · 29/12/2026",
+    "left": "Macro Eco · Bản tin vĩ mô sáng · 30/12/2026",
     "source": "Fed · U.S. Treasury · ECB · BOJ · PBOC · NHNN · HOSE · Vietcombank/SJC · UKMTO — Không phải khuyến nghị đầu tư."
   }
 };
