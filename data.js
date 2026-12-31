@@ -474,39 +474,39 @@ window.MACRO_DATA = {
     "window": "24h gần nhất",
     "items": [
       {
-        "tag": "An toàn AI · Google",
-        "when": "29/12",
-        "headline": "Google nói tin tặc đã lấy mã của hai mô hình Gemini 4",
-        "summary": "Google cho biết trong hai ngày 24 và 25/12, kẻ tấn công lợi dụng lỗ hổng liên quan tới thông tin đăng nhập của một nhân viên để vào một môi trường thử nghiệm đám mây tách biệt và sao chép mã của Gemini 4 Hydrogen và Gemini 4 Carbon. Google nói chưa thấy dấu hiệu dữ liệu khách hàng hay dữ liệu huấn luyện bị truy cập (Engadget, 23:10 ICT 29/12/2026: https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/; AP qua Los Angeles Times, 04:49 ICT 30/12/2026: https://www.latimes.com/business/story/2026-12-29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market). Tác động: Theo AP, cổ phiếu Alphabet đóng cửa giảm 1,6%.",
-        "url": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/"
-      },
-      {
-        "tag": "Chip AI · Nvidia",
+        "tag": "Chip AI · Oracle",
         "when": "30/12",
-        "headline": "Reuters: Nvidia chịu cạnh tranh ngày càng lớn từ chính các khách hàng lớn",
-        "summary": "Một tháng sau khi Jensen Huang rời ghế CEO rồi quay lại, một số khách hàng lớn đã xem xét các nhà cung cấp khác, trong đó có Google. Reuters dẫn nhận định rằng nguồn vốn bị siết là một nguyên nhân khiến đơn hàng bị hủy tăng lên, dù Nvidia nói nhu cầu vẫn vượt nguồn cung (Yahoo Finance đăng lại Reuters, 00:08 ICT 30/12/2026: https://finance.yahoo.com/technology/ai/articles/nvidias-grip-ai-market-loosens-170325560.html; AP qua Los Angeles Times, 04:49 ICT 30/12/2026: https://www.latimes.com/business/story/2026-12-29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market). Tác động: Theo AP, Nvidia giảm 1,2%. Cổ phiếu chip gần đây giảm khi Mỹ chuẩn bị áp dụng luật hạn chế thêm việc Trung Quốc tiếp cận chip tiên tiến.",
-        "url": "https://finance.yahoo.com/technology/ai/articles/nvidias-grip-ai-market-loosens-170325560.html"
-      },
-      {
-        "tag": "Mỹ · Chính sách AI",
-        "when": "29/12",
-        "headline": "Lãnh đạo các hãng AI lớn sẽ điều trần trước Hạ viện Mỹ ngày 9/2/2027",
-        "summary": "Elon Musk, Sam Altman, Sundar Pichai và Mark Zuckerberg nằm trong nhóm sẽ điều trần trước Ủy ban Năng lượng và Thương mại Hạ viện. Ông Frank Pallone, người sắp làm chủ tịch ủy ban, công bố phiên điều trần hôm thứ Ba (Reuters, 29/12/2026: https://www.reuters.com/world/us-house-panel-sets-february-hearing-with-leading-ai-executives-2026-12-29/; Ủy ban Năng lượng và Thương mại Hạ viện, phe Dân chủ, 29/12/2026: https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos). Tác động: Reuters gọi đây là phép thử đầu tiên cho mức độ quyết liệt của đảng Dân chủ trong việc quản lý AI. Nguồn không nêu phản ứng giá.",
-        "url": "https://www.reuters.com/world/us-house-panel-sets-february-hearing-with-leading-ai-executives-2026-12-29/"
+        "headline": "Oracle thu xếp khoản vay tới 15,7 tỷ USD từ Broadcom để mua chip AI",
+        "summary": "Theo The Information, Oracle có thể dùng khoản vay có lãi suất cố định 5,5%/năm để mua chip Jalapeño của OpenAI rồi cho OpenAI thuê lại. Đến ngày 30/11, Oracle chưa rút vốn từ khoản vay này (CNBC, 13:23 ICT 30/12/2026: https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html). Tác động: CNBC dẫn nhận định rằng Jalapeño có thể tạo áp lực lên vị thế gần như độc quyền của Nvidia.",
+        "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
       },
       {
         "tag": "Chip AI · Trung Quốc",
-        "when": "29/12",
-        "headline": "Cổ phiếu hãng thiết kế chip Trung Quốc Alkaidsemi tăng 94,3% trong phiên chào sàn Hồng Kông",
-        "summary": "Alkaidsemi thiết kế chip cho ô tô, điện tử và nguồn điện. Phần phát hành cho nhà đầu tư cá nhân được đăng ký gấp khoảng 3.371 lần. Cùng ngày, hãng vật liệu pin Kunlun New Energy chào sàn và đóng cửa giảm 15,8% (CNA dẫn Reuters, 08:57 ICT 29/12/2026, cập nhật 16:09 ICT: https://www.channelnewsasia.com/business/chinese-chip-designer-alkaidsemi-ends-up-94-in-hong-kong-debut-kunlun-falls-16-6740521). Tác động: Nhà đầu tư cá nhân ở Hồng Kông vẫn đăng ký mua rất mạnh cổ phiếu chip mới niêm yết.",
-        "url": "https://www.channelnewsasia.com/business/chinese-chip-designer-alkaidsemi-ends-up-94-in-hong-kong-debut-kunlun-falls-16-6740521"
+        "when": "30/12",
+        "headline": "Huawei báo doanh thu năm 2026 kỷ lục 1.000 tỷ nhân dân tệ, chip AI Ascend 950 đã được cung cấp ở quy mô lớn",
+        "summary": "Theo Bloomberg, Chủ tịch luân phiên Eric Xu cho biết doanh thu của Huawei tương đương khoảng 150 tỷ USD và cảnh báo quy trình, thiết bị cùng vật liệu sản xuất chip tiên tiến sẽ tiếp tục khan hiếm. Đây là số liệu do Huawei tự công bố (Bloomberg, 30/12/2026: https://www.bloomberg.com/news/articles/2026-12-30/huawei-touts-sales-record-and-massive-ai-chip-demand; AI Affairs tổng hợp từ Bloomberg, 17:30 ICT 30/12/2026: https://www.aiaffairs.com/markets/huawei-2026-sales-ascend-950-ai-chips/). Tác động: Nguồn không nêu phản ứng giá.",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-30/huawei-touts-sales-record-and-massive-ai-chip-demand"
       },
       {
-        "tag": "Robot AI · Trung Quốc",
-        "when": "29/12",
-        "headline": "RobbyAnt, công ty robot do Ant Group thành lập, gọi được 6 tỷ nhân dân tệ",
-        "summary": "Vòng Series A có hơn 20 nhà đầu tư. Reuters quy đổi thành 840 triệu USD, Bloomberg quy đổi thành 898 triệu USD. Phần lớn số tiền dùng để phát triển mô hình nền tảng cho robot và đẩy nhanh triển khai thương mại (Bloomberg, 09:00 ICT 29/12/2026: https://www.bloomberg.com/news/articles/2026-12-29/ant-unit-robbyant-raises-898-million-for-humanoid-expansion; Reuters, 29/12/2026: https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/; The Information, 09:00 ICT 29/12/2026: https://www.theinformation.com/briefings/ant-groups-robotics-arm-raises-840-million). Tác động: Nguồn không nêu phản ứng giá. Tâm lý nhà đầu tư với mảng robot hình người của Trung Quốc đã nguội đi vài tháng, theo The Information.",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-29/ant-unit-robbyant-raises-898-million-for-humanoid-expansion"
+        "tag": "Hạ tầng AI · Điện năng",
+        "when": "30/12",
+        "headline": "NRG ký hợp đồng 15 năm cấp khoảng 1 GW điện cho trung tâm dữ liệu AI ở Texas",
+        "summary": "NRG dự kiến đầu tư khoảng 3,2 tỷ USD vào nhà máy điện khí công suất 1,2 GW để cung cấp điện cho một tập đoàn điện toán đám mây không được nêu tên. Tổ máy đầu tiên dự kiến vận hành vào cuối năm 2029 (Reuters, 30/12/2026: https://www.reuters.com/business/energy/nrg-invest-32-billion-texas-gas-plant-ai-data-center-deal-2026-12-30/). Tác động: Nhu cầu điện cho AI đang thúc đẩy đầu tư mới vào điện khí, nhưng nguồn điện này chưa thể cung cấp ngay.",
+        "url": "https://www.reuters.com/business/energy/nrg-invest-32-billion-texas-gas-plant-ai-data-center-deal-2026-12-30/"
+      },
+      {
+        "tag": "Hạ tầng AI · Fermi",
+        "when": "31/12",
+        "headline": "Fermi ký hợp đồng cấp 605 MW điện cho một tập đoàn điện toán đám mây tại dự án Matador ở Texas",
+        "summary": "Fermi sẽ cung cấp điện, nước, mặt bằng và hạ tầng kết nối cho khách hàng có xếp hạng tín nhiệm đầu tư này, kèm tùy chọn mở rộng lên khoảng 1 GW. Dự án có thể mở rộng lên khoảng 17 GW nếu ký thêm hợp đồng (Benzinga, 00:27 ICT 31/12/2026: https://www.benzinga.com/trading-ideas/movers/26/12/64511416/fermi-secures-ai-data-center-customer-for-texas-campus). Tác động: Benzinga cho biết cổ phiếu Fermi đảo chiều từ tăng sang giảm, còn 1,77 USD lúc đăng bài (giảm 14,90%), sau khi công ty sửa đổi hợp đồng thuê đất với hệ thống Đại học Texas Tech.",
+        "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64511416/fermi-secures-ai-data-center-customer-for-texas-campus"
+      },
+      {
+        "tag": "Hạ tầng AI · Úc",
+        "when": "31/12",
+        "headline": "Sharon AI ký hợp đồng 920 triệu USD và đang gọi vốn 330 triệu USD cho trung tâm dữ liệu ở Úc",
+        "summary": "Các quỹ của Oaktree dẫn đầu vòng gọi vốn, dự kiến hoàn tất vào đầu tháng 1, cho trung tâm dữ liệu tại Albury, với 80 MW đầu tiên vào nửa cuối năm 2027. Khách hàng là một công ty AI Mỹ không được nêu tên, sử dụng 10,6 MW trong gần năm năm và trả trước 25% (The Next Web, 00:52 ICT 31/12/2026: https://thenextweb.com/news/sharon-ai-330m-albury-data-centre). Tác động: Dù có hợp đồng mới, tổng giá trị hợp đồng của Sharon AI vẫn giảm từ 9,6 tỷ xuống 8,9 tỷ USD kể từ tháng 11, sau khi quy định xuất khẩu của Mỹ khiến công ty chấm dứt hợp đồng với một số khách hàng.",
+        "url": "https://thenextweb.com/news/sharon-ai-330m-albury-data-centre"
       }
     ]
   },
