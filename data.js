@@ -474,39 +474,39 @@ window.MACRO_DATA = {
     "window": "24h gần nhất",
     "items": [
       {
-        "tag": "Chip AI · Oracle",
-        "when": "30/12",
-        "headline": "Oracle thu xếp khoản vay tới 15,7 tỷ USD từ Broadcom để mua chip AI",
-        "summary": "Theo The Information, Oracle có thể dùng khoản vay có lãi suất cố định 5,5%/năm để mua chip Jalapeño của OpenAI rồi cho OpenAI thuê lại. Đến ngày 30/11, Oracle chưa rút vốn từ khoản vay này (CNBC, 13:23 ICT 30/12/2026: https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html). Tác động: CNBC dẫn nhận định rằng Jalapeño có thể tạo áp lực lên vị thế gần như độc quyền của Nvidia.",
-        "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
-      },
-      {
-        "tag": "Chip AI · Trung Quốc",
-        "when": "30/12",
-        "headline": "Huawei báo doanh thu năm 2026 kỷ lục 1.000 tỷ nhân dân tệ, chip AI Ascend 950 đã được cung cấp ở quy mô lớn",
-        "summary": "Theo Bloomberg, Chủ tịch luân phiên Eric Xu cho biết doanh thu của Huawei tương đương khoảng 150 tỷ USD và cảnh báo quy trình, thiết bị cùng vật liệu sản xuất chip tiên tiến sẽ tiếp tục khan hiếm. Đây là số liệu do Huawei tự công bố (Bloomberg, 30/12/2026: https://www.bloomberg.com/news/articles/2026-12-30/huawei-touts-sales-record-and-massive-ai-chip-demand; AI Affairs tổng hợp từ Bloomberg, 17:30 ICT 30/12/2026: https://www.aiaffairs.com/markets/huawei-2026-sales-ascend-950-ai-chips/). Tác động: Nguồn không nêu phản ứng giá.",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-30/huawei-touts-sales-record-and-massive-ai-chip-demand"
+        "tag": "Chip AI · Nvidia",
+        "when": "01/01",
+        "headline": "Nvidia giảm trong phiên cuối năm 2026 giữa lo ngại về tuân thủ quy định xuất khẩu chip",
+        "summary": "Cổ phiếu Nvidia giảm 1,33% xuống 134,85 USD trong phiên 31/12, khi nhà đầu tư cân nhắc hoạt động giám sát việc tuân thủ các quy định về xuất khẩu chip bán dẫn (Motley Fool, 05:19 ICT 01/01/2027: https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/). Tác động: Motley Fool cho biết biên bản họp Fed tháng 12 nêu rủi ro chi tiêu cho AI giảm, gây thêm áp lực lên cổ phiếu chip, trong khi S&P 500 giảm 0,90% trong cùng phiên.",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/"
       },
       {
         "tag": "Hạ tầng AI · Điện năng",
-        "when": "30/12",
-        "headline": "NRG ký hợp đồng 15 năm cấp khoảng 1 GW điện cho trung tâm dữ liệu AI ở Texas",
-        "summary": "NRG dự kiến đầu tư khoảng 3,2 tỷ USD vào nhà máy điện khí công suất 1,2 GW để cung cấp điện cho một tập đoàn điện toán đám mây không được nêu tên. Tổ máy đầu tiên dự kiến vận hành vào cuối năm 2029 (Reuters, 30/12/2026: https://www.reuters.com/business/energy/nrg-invest-32-billion-texas-gas-plant-ai-data-center-deal-2026-12-30/). Tác động: Nhu cầu điện cho AI đang thúc đẩy đầu tư mới vào điện khí, nhưng nguồn điện này chưa thể cung cấp ngay.",
-        "url": "https://www.reuters.com/business/energy/nrg-invest-32-billion-texas-gas-plant-ai-data-center-deal-2026-12-30/"
+        "when": "31/12",
+        "headline": "Xcel Energy ký hợp đồng cấp điện 20 năm khoảng 4,4 GW cho trung tâm dữ liệu của một tập đoàn đám mây lớn",
+        "summary": "Theo hồ sơ nộp lên SEC, Xcel Energy cần khoảng 4.400 MW nguồn điện mới, gồm 3.000 MW do công ty sở hữu và 1.400 MW mua qua các hợp đồng mua bán điện. Xcel cũng cần thêm khoảng 8 tỷ USD vốn đầu tư, với chi phí do khách hàng chịu, và dự kiến xin cơ quan quản lý phê duyệt (DatacenterDynamics, 31/12/2026: https://www.datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal/). Tác động: Nhu cầu điện cho AI đang thúc đẩy ngành điện thực hiện các khoản đầu tư lớn. Nguồn không nêu phản ứng giá.",
+        "url": "https://www.datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal/"
       },
       {
-        "tag": "Hạ tầng AI · Fermi",
+        "tag": "Mô hình AI · Grok",
         "when": "31/12",
-        "headline": "Fermi ký hợp đồng cấp 605 MW điện cho một tập đoàn điện toán đám mây tại dự án Matador ở Texas",
-        "summary": "Fermi sẽ cung cấp điện, nước, mặt bằng và hạ tầng kết nối cho khách hàng có xếp hạng tín nhiệm đầu tư này, kèm tùy chọn mở rộng lên khoảng 1 GW. Dự án có thể mở rộng lên khoảng 17 GW nếu ký thêm hợp đồng (Benzinga, 00:27 ICT 31/12/2026: https://www.benzinga.com/trading-ideas/movers/26/12/64511416/fermi-secures-ai-data-center-customer-for-texas-campus). Tác động: Benzinga cho biết cổ phiếu Fermi đảo chiều từ tăng sang giảm, còn 1,77 USD lúc đăng bài (giảm 14,90%), sau khi công ty sửa đổi hợp đồng thuê đất với hệ thống Đại học Texas Tech.",
-        "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64511416/fermi-secures-ai-data-center-customer-for-texas-campus"
+        "headline": "SpaceX Super Intelligence ra mắt bản beta Grok 5",
+        "summary": "Grok 5 ra mắt bản beta ngày 31/12, hướng tới lập trình, kỹ thuật và công việc tri thức. Theo bảng đánh giá của công ty, mô hình đạt 60 điểm trên Artificial Analysis Intelligence Index, so với 34 điểm của Grok 4.7. Giá API là 2 USD cho mỗi triệu token đầu vào và 6 USD cho mỗi triệu token đầu ra, được giảm 50% trong thời gian beta (SpaceX Super Intelligence, 31/12/2026: https://spacexsi.com/news/grok-5; GrokShelf, 19:44 ICT 31/12/2026: https://grokshelf.com/news/grok-5-beta). Tác động: Nguồn không nêu phản ứng giá.",
+        "url": "https://spacexsi.com/news/grok-5"
       },
       {
-        "tag": "Hạ tầng AI · Úc",
+        "tag": "AI · An ninh mạng",
         "when": "31/12",
-        "headline": "Sharon AI ký hợp đồng 920 triệu USD và đang gọi vốn 330 triệu USD cho trung tâm dữ liệu ở Úc",
-        "summary": "Các quỹ của Oaktree dẫn đầu vòng gọi vốn, dự kiến hoàn tất vào đầu tháng 1, cho trung tâm dữ liệu tại Albury, với 80 MW đầu tiên vào nửa cuối năm 2027. Khách hàng là một công ty AI Mỹ không được nêu tên, sử dụng 10,6 MW trong gần năm năm và trả trước 25% (The Next Web, 00:52 ICT 31/12/2026: https://thenextweb.com/news/sharon-ai-330m-albury-data-centre). Tác động: Dù có hợp đồng mới, tổng giá trị hợp đồng của Sharon AI vẫn giảm từ 9,6 tỷ xuống 8,9 tỷ USD kể từ tháng 11, sau khi quy định xuất khẩu của Mỹ khiến công ty chấm dứt hợp đồng với một số khách hàng.",
-        "url": "https://thenextweb.com/news/sharon-ai-330m-albury-data-centre"
+        "headline": "Virginia ban bố tình trạng khẩn cấp vì các mối đe dọa an ninh mạng leo thang",
+        "summary": "Thống đốc Abigail Spanberger đã ký lệnh kích hoạt đội ứng phó khẩn cấp của bang, cho phép mua sắm khẩn cấp, huy động Vệ binh Quốc gia hỗ trợ an ninh mạng và cấp kinh phí ứng phó. Axios đặt lệnh này trong bối cảnh làn sóng tấn công mạng sử dụng AI (Văn phòng Thống đốc Virginia, 31/12/2026: https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html; Axios, 31/12/2026: https://www.axios.com/2026/12/31/ai-hacking-cyber-emergency-states-virginia). Tác động: Nguồn không nêu phản ứng giá.",
+        "url": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html"
+      },
+      {
+        "tag": "AI · Bảo mật",
+        "when": "01/01",
+        "headline": "Các cơ quan Mỹ nêu tên những thuật toán mã hóa có điểm yếu do AI phát hiện",
+        "summary": "Trong một tuyên bố chung, ODNI, ONCD, NSA, CISA và NIST kêu gọi đẩy nhanh việc chuyển sang mật mã hậu lượng tử, sau khi AI phát hiện điểm yếu trong một số họ thuật toán khóa công khai. Tom's Hardware cho biết Chrome và Firefox chuẩn bị ngừng sử dụng chứng chỉ P-256 trước tháng 3/2027. Chính phủ Mỹ cho biết mối đe dọa này chưa mang tính \"tức thời và lan rộng\" (Tom's Hardware, 02:52 ICT 01/01/2027: https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027). Tác động: Nguồn không nêu phản ứng giá.",
+        "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027"
       }
     ]
   },
