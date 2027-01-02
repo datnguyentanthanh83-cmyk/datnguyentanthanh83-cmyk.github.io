@@ -2,8 +2,8 @@ window.MACRO_DATA = {
   "meta": {
     "title": "Macro Markets Dashboard",
     "subtitle": "Theo dõi hàng ngày · Lãi suất · Tỷ giá · Tài sản rủi ro · Châu Á",
-    "dateLabel": "T6 tối · 01/01/2027",
-    "asOf": "Bản tối · khung 07:20 – 19:35 thứ Sáu 01/01/2027 (giờ VN)",
+    "dateLabel": "T7 sáng · 02/01/2027",
+    "asOf": "Bản sáng · khung 19:35 thứ Sáu 01/01 – 07:30 thứ Bảy 02/01/2027 (giờ VN)",
     "schedule": "Lịch cập nhật: Sáng ~07:30 (T2–T7) · Tối ~19:30 (T2–T6)"
   },
   "cards": [
@@ -65,7 +65,7 @@ window.MACRO_DATA = {
           "weekClass": "flat"
         }
       ],
-      "news": "Mỹ nghỉ Tết Dương lịch nên không có quyết định chính sách hay số liệu kinh tế mới trong ngày 01/01; lãi suất điều hành của Fed vẫn ở 4,00–4,25% sau đợt tăng 25 điểm cơ bản ngày 09/12. Frenzy Capital ghi nhận xác suất tăng thêm 25 điểm cơ bản tại cuộc họp 26–27/01/2027 là 88%, theo dữ liệu hợp đồng tương lai lúc 09:07 giờ VN sáng nay, không đổi so với bản sáng."
+      "news": "Chưa có quyết định hay số liệu mới của Fed trong khung tin vì Mỹ vẫn trong kỳ nghỉ đầu năm; lãi suất điều hành giữ 4,00–4,25% và xác suất tăng thêm 25 điểm cơ bản tại cuộc họp 26–27/01 vẫn là 88% theo lần đo ngày 01/01, tức trước khi Mỹ và Israel tấn công Iran. Nếu giá dầu tăng mạnh khi thị trường mở cửa lại, kỳ vọng lạm phát sẽ đẩy Fed về phía cứng rắn hơn, trong khi rủi ro tăng trưởng lại tạo lực kéo ngược chiều."
     },
     {
       "title": "US Bond Yields",
@@ -104,7 +104,7 @@ window.MACRO_DATA = {
           "weekClass": "up"
         }
       ],
-      "news": "Thị trường trái phiếu Mỹ đóng cửa ngày 01/01, vì vậy lợi suất giữ nguyên mức cuối của phiên 31/12 ghi nhận lúc 02:30 giờ VN sáng nay: 4,983% cho kỳ hạn 2 năm, 5,200% cho kỳ hạn 10 năm và 5,581% cho kỳ hạn 30 năm. Cú tăng mạnh của phiên cuối năm vẫn là điểm xuất phát cho phiên mở cửa ngày 04/01; tín hiệu ngoại giao mới từ Iran có thể làm giảm phần bù lạm phát, nhưng các sự cố tàu thuyền và thuế quan khiến rủi ro lợi suất tăng trở lại chưa biến mất."
+      "news": "Thị trường trái phiếu Mỹ chưa giao dịch từ sau phiên 31/12, nên lợi suất vẫn ở 4,983% cho kỳ hạn 2 năm, 5,200% cho kỳ hạn 10 năm và 5,581% cho kỳ hạn 30 năm. Theo 24/7 Wall St., lợi suất 10 năm vừa có phiên cuối năm tệ nhất kể từ khi có số liệu năm 1962, còn lãi suất vay mua nhà 30 năm đã lên 7,25%, cao nhất sáu tuần. Phiên 04/01 sẽ cho thấy dòng tiền trú ẩn vào trái phiếu hay nỗi lo lạm phát từ giá dầu chiếm ưu thế."
     },
     {
       "title": "DXY",
@@ -122,7 +122,7 @@ window.MACRO_DATA = {
           "weekClass": "down"
         }
       ],
-      "news": "DXY đến tối nay vẫn ở mức 107,44 của ngày 31/12, tăng 0,41% so với ngày 30/12. Các cặp EUR/USD, GBP/USD, AUD/USD và USD/JPY đều giữ nguyên mức giá của bản sáng trong một ngày giao dịch rất mỏng. Vị thế cao của đồng USD tiếp tục được hỗ trợ bởi chênh lệch lợi suất và kỳ vọng Fed tăng lãi suất."
+      "news": "DXY vẫn ở 107,44 của phiên 31/12 vì thị trường ngoại hối gần như đứng yên trong kỳ nghỉ; tin Mỹ và Israel tấn công Iran xuất hiện vào sáng thứ Bảy giờ VN, khi các sàn lớn đã đóng cửa. Căng thẳng Trung Đông thường hỗ trợ đồng USD qua kênh trú ẩn và kênh giá dầu, nên áp lực lên các đồng tiền châu Á có thể tăng khi thị trường mở cửa lại ngày 04/01."
     },
     {
       "title": "Inflation",
@@ -242,14 +242,14 @@ window.MACRO_DATA = {
           "weekClass": "down"
         },
         {
-          "name": "BTC ($49,373 · 19:34 CNBC)",
-          "day": "+0.37%",
-          "dayClass": "up",
-          "week": "+8.35%",
+          "name": "BTC ($46,838 · 07:22 02/01 CNBC)",
+          "day": "−4.78%",
+          "dayClass": "down",
+          "week": "+2.79%",
           "weekClass": "up"
         }
       ],
-      "news": "Chứng khoán Mỹ nghỉ giao dịch ngày 01/01 nên các chỉ số giữ giá đóng cửa 31/12: S&P 500 ở 7.265,61 điểm (−0,90%), Nasdaq ở 24.493,17 điểm và VIX ở 17,69. Bitcoin tiếp tục giao dịch và ở mức 49.373 USD lúc 19:34 giờ VN, giảm 0,04% so với 49.392 USD của bản sáng. Theo lịch của MarketCalendars, một trong số rất ít sàn chứng khoán mở cửa hôm nay là Tel Aviv; CNBC ghi nhận chỉ số TA-125 ở 4.088,40 điểm, tăng 0,10%, lúc 18:33 giờ VN."
+      "news": "Chứng khoán Mỹ vẫn giữ giá đóng cửa 31/12: S&P 500 ở 7.265,61 điểm (−0,90%), Nasdaq ở 24.493,17 điểm và VIX ở 17,69. Bitcoin là tài sản rủi ro duy nhất phản ứng ngay với tin tấn công Iran, giảm về 46.838 USD lúc 07:22 giờ VN, thấp hơn 5,14% so với 49.373 USD của bản tối qua. Hợp đồng tương lai chứng khoán Mỹ sẽ mở phiên vào tối Chủ nhật giờ Mỹ, tức sáng thứ Hai 04/01 giờ VN, và đây sẽ là phép thử đầu tiên cho khẩu vị rủi ro."
     },
     {
       "title": "Oil & Commodities",
@@ -295,7 +295,7 @@ window.MACRO_DATA = {
           "weekClass": "flat"
         }
       ],
-      "news": "Không ghi nhận thay đổi giá trên bảng hợp đồng tương lai CNBC so với bản sáng: Brent tháng 3 vẫn ở 90,15 USD, WTI tháng 2 ở 80,64 USD/thùng và vàng COMEX ở 3.588,90 USD/ounce. Riêng vàng giao ngay được CNBC ghi nhận lúc 13:22 giờ VN ở 3.578,29 USD/ounce, tăng 0,02% so với mức tham chiếu của nó. Giá dầu chưa phản ánh bằng một phiên giao dịch mới đối với tín hiệu tạm hoãn tấn công từ ông Trump, kế hoạch đàm phán khu vực của Iran và sự cố tàu dầu ngoài khơi Oman."
+      "news": "Các hợp đồng tương lai năng lượng và kim loại chưa giao dịch kể từ khi có tin tấn công, nên bảng giá vẫn phản ánh phiên cuối năm: Brent tháng 3 ở 90,15 USD, WTI tháng 2 ở 80,64 USD/thùng và vàng COMEX ở 3.588,90 USD/ounce. Theo hormuz.now lúc 07:21 giờ VN, chỉ khoảng 7 tàu thương mại đi qua Hormuz mỗi ngày, so với 84,8 tàu trước khủng hoảng, và 250 tàu đang chờ bên ngoài eo biển; vì vậy phần bù rủi ro của dầu nhiều khả năng tăng khi thị trường mở cửa lại."
     },
     {
       "title": "Asia / Việt Nam / EM",
@@ -314,7 +314,7 @@ window.MACRO_DATA = {
         },
         {
           "name": "USD/VND VCB (26.010)",
-          "day": "0đ vs sáng 01/01",
+          "day": "0đ vs tối 01/01",
           "dayClass": "flat",
           "week": "−50đ vs 18/12",
           "weekClass": "up"
@@ -334,7 +334,7 @@ window.MACRO_DATA = {
           "weekClass": "down"
         }
       ],
-      "news": "Hôm nay 01/01/2027, HOSE, HNX, ngân hàng Việt Nam và thị trường liên ngân hàng nghỉ Tết Dương lịch; NHNN không thực hiện OMO, và thị trường dự kiến giao dịch trở lại vào thứ Hai 04/01. VN-Index giữ mức đóng cửa 31/12 ở 1.579,95 điểm (+0,35%), với khối ngoại mua ròng khoảng 316 tỷ đồng trên HOSE. Các biến động tuần của VN-Index, USD/VND và lãi suất liên ngân hàng vẫn tính so với 18/12. Theo AriStock, ngày 31/12 NHNN bơm gộp 34.545,02 tỷ đồng ở lãi suất 4,5%, đáo hạn 6.412,77 tỷ đồng, tương ứng bơm ròng 28.132,25 tỷ đồng; số dư cầm cố mới nhất là 195.369 tỷ đồng ngày 28/12. Lãi suất liên ngân hàng mới nhất vẫn là ngày 30/12: qua đêm 0,33%, 1 tuần 11,32%, 2 tuần 11,96% và 1 tháng 9,73%; tỷ giá trung tâm giữ mức 25.706 đồng/USD của ngày 31/12."
+      "news": "Sáng thứ Bảy 02/01, HOSE, HNX và thị trường liên ngân hàng không giao dịch; NHNN không thực hiện OMO kể từ phiên 31/12, khi bơm ròng 28.132,25 tỷ đồng ở lãi suất 4,5%. Số dư cầm cố gần nhất là 195.369 tỷ đồng (28/12), còn lãi suất liên ngân hàng phiên 30/12 là 0,33% qua đêm, 11,32% kỳ hạn 1 tuần, 11,96% kỳ hạn 2 tuần và 9,73% kỳ hạn 1 tháng. Vietcombank niêm yết USD lúc 07:17 ở 25.820–26.200 đồng, không đổi so với tối qua; tỷ giá trung tâm gần nhất là 25.706 đồng (31/12)."
     },
     {
       "title": "Asia Markets",
@@ -387,14 +387,14 @@ window.MACRO_DATA = {
           "weekClass": "up"
         }
       ],
-      "news": "Đến tối 01/01, các chỉ số châu Á trong bảng vẫn không có phiên mới và giữ giá đóng cửa cuối năm 2026. Nikkei và KOSPI là giá ngày 30/12 vì Nhật Bản và Hàn Quốc nghỉ từ 31/12, còn Shanghai, Shenzhen, Hang Seng và Taiex là giá ngày 31/12. Thông điệp năm mới của Tổng thống Đài Loan Lại Thanh Đức và kế hoạch tài khóa mới của Nhật Bản sẽ là những thông tin bổ sung mà nhà đầu tư phải xử lý khi các thị trường này mở cửa trở lại."
+      "news": "Các thị trường châu Á vẫn nghỉ cuối tuần và giữ giá phiên cuối năm 2026. Trung Quốc công bố PMI sản xuất chính thức tháng 12 ở 49,5 điểm (tháng 11: 49,4), với chỉ số sản xuất lên 51,2 nhưng đơn hàng mới giảm xuống 49,3, trong khi PMI phi sản xuất trở lại vùng mở rộng theo China Daily. Khi thị trường mở cửa lại, các nước nhập khẩu dầu như Nhật Bản, Hàn Quốc và Ấn Độ nhiều khả năng chịu áp lực lớn hơn từ căng thẳng Iran."
     },
     {
       "title": "FX — Majors",
       "cols": [
         "Cặp",
-        "Mức giá (tối 01/01)",
-        "% vs sáng 01/01"
+        "Mức giá (sáng 02/01)",
+        "% vs tối 01/01"
       ],
       "rows": [
         {
@@ -426,60 +426,67 @@ window.MACRO_DATA = {
           "weekClass": "flat"
         }
       ],
-      "news": "Trong ngày nghỉ lễ, CNBC vẫn ghi nhận EUR/USD ở 1,0540, GBP/USD ở 1,2675, AUD/USD ở 0,6475 và USD/JPY ở 162,97, đều không đổi so với bản sáng; biến động tuần ghi trong dấu ngoặc vẫn tính so với 18/12. Đồng yên tiếp tục giao dịch sát mốc 163 yên/USD trong lúc Tokyo nghỉ lễ, duy trì rủi ro cảnh báo hoặc can thiệp từ giới chức Nhật Bản."
+      "news": "Trong kỳ nghỉ, CNBC vẫn ghi nhận EUR/USD ở 1,0540, GBP/USD ở 1,2675, AUD/USD ở 0,6475 và USD/JPY ở 162,97, gần như không đổi so với tối qua vì thị trường rất mỏng. Theo Forex.com, đồng yên vẫn yếu dù BOJ đã tăng lãi suất, và cú sốc giá dầu có thể làm cán cân thương mại của Nhật xấu đi thêm, khiến USD/JPY dễ tiến gần vùng 163–165."
     }
   ],
   "geoNews": {
     "title": "Địa chính trị · Tin quan trọng (24h)",
     "items": [
       {
-        "tag": "Mỹ – Iran",
-        "when": "01/01 13:13 · BBC, Reuters",
-        "headline": "Ông Trump nói chưa có kế hoạch tấn công Iran ngay, khi Qatar và Mỹ bàn hạ nhiệt",
-        "summary": "Ông Trump nói với phóng viên tại Mar-a-Lago rằng chưa có hành động tức thời nào được lên kế hoạch chống Iran, nhưng vẫn cáo buộc Tehran cư xử không đúng mực và không loại trừ khả năng hành động. Trước đó, Quốc vương Qatar đã điện đàm với ông Trump về nỗ lực hạ nhiệt và bảo đảm tự do hàng hải, trong khi Ngoại trưởng Iran cảnh báo lực lượng nước này sẵn sàng đối đầu. Phát ngôn này làm giảm lo ngại về một cuộc tấn công ngay trong kỳ nghỉ, nhưng chưa giải quyết được bất đồng giữa hai bên.",
-        "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o"
+        "tag": "Mỹ – Israel – Iran",
+        "when": "02/01 06:27 · CNBC, Reuters, IDF",
+        "headline": "Mỹ và Israel mở chiến dịch không kích quy mô lớn vào Iran sau nhiều tháng tạm lắng",
+        "summary": "Ông Trump thông báo trên Truth Social rằng Mỹ đã tấn công Iran bằng tên lửa, máy bay và drone, còn quân đội Israel xác nhận chiến dịch chung mang tên True Alliance, với đợt đầu nhắm vào chỉ huy quân sự, bãi phóng tên lửa và hệ thống phòng không. Mục tiêu được nêu là đẩy lùi chương trình hạt nhân, vũ khí hóa học và làm suy yếu chính quyền Tehran; một nguồn tin nói với Reuters rằng chiến dịch có thể kéo dài vài ngày. Đây là bước leo thang lớn nhất kể từ khi chiến sự tạm lắng và sẽ chi phối giá dầu, lợi suất và đồng USD khi thị trường mở cửa lại ngày 04/01.",
+        "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
       },
       {
-        "tag": "Ngoại giao khu vực",
-        "when": "01/01 · Al Jazeera, Xinhua",
-        "headline": "Iran dự kiến đón ngoại trưởng năm nước trong khu vực tới Tehran bàn an ninh",
-        "summary": "Người phát ngôn Bộ Ngoại giao Iran Esmaeil Baghaei cho biết ngoại trưởng Pakistan, Thổ Nhĩ Kỳ, Ai Cập, Ả Rập Xê Út và Qatar dự kiến tới Tehran; các nguồn tin nêu thời điểm khác nhau là trong vài ngày tới hoặc tuần tới. Sự tham gia của Ả Rập Xê Út cùng hai bên trung gian là Qatar và Pakistan mở ra một kênh tiếp xúc mới. Nếu cuộc họp diễn ra và đưa ra được thỏa thuận về hàng hải, phần bù rủi ro của giá dầu có thể giảm.",
-        "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
+        "tag": "Iran · Lãnh đạo tối cao",
+        "when": "02/01 06:19 · Axios, Reuters, Al Jazeera",
+        "headline": "Axios: Israel tìm cách ám sát Lãnh tụ tối cao Mojtaba Khamenei tại Mashhad",
+        "summary": "Axios dẫn các nguồn tin cho biết Israel đã nhắm vào Lãnh tụ tối cao Mojtaba Khamenei, và Reuters đã dẫn lại thông tin này; kết quả của đòn tấn công chưa được xác nhận. Al Jazeera và DW ghi nhận các tiếng nổ ở Tehran, Mashhad và nhiều thành phố khác, trong khi truyền thông Israel nói các vụ tấn công diễn ra ở hơn 20 thành phố. Nếu thông tin được xác nhận, nguy cơ Iran đáp trả mạnh, bao gồm nhắm vào hạ tầng năng lượng vùng Vịnh, sẽ tăng đáng kể.",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZE5uOS1JR3pEdTFNUlpHUEZsWTY3ejBteW1YYzJCUkdwMTZySFlORU1iSEw4U2VXS2c3WHFWTmZETGVtQzI2WkpON2Y4NVdtRy1mNnoxT1lJbjNuSU41WXVKbUhhRGkwdEdLRTZnbGhHX0tidkc4dTBQSm92YWpabEhKUEVwbVMxSXdXUHpxLUx1eEJhZDdiZHFLaHNndTYzZk43QVZJWldfUGswRGZKbW9kNjdWXzZseXRFYzMwRGRoMkJZbWM3YQ?oc=5"
+      },
+      {
+        "tag": "Washington · Quốc hội",
+        "when": "02/01 06:59 · CNBC, Axios",
+        "headline": "Ông Trump đe dọa phá hủy hạ tầng Iran nếu Tehran đánh vào năng lượng khu vực; đảng Dân chủ phản đối",
+        "summary": "Ông Trump cảnh báo Mỹ sẽ phá hủy hạ tầng của Iran nếu Tehran trả đũa bằng cách tấn công các cơ sở năng lượng trong khu vực, đồng thời cáo buộc Iran lên kế hoạch ám sát và phát triển vũ khí hóa học. Chiến dịch bắt đầu chưa đầy 48 giờ trước khi đảng Dân chủ nắm quyền kiểm soát Quốc hội, và Chủ tịch Hạ viện sắp nhậm chức Hakeem Jeffries cho biết sẽ đưa ra dự luật ràng buộc để chấm dứt cuộc chiến ngay đầu tuần tới. AP cũng dẫn nguồn tin cho biết Thái tử Ả Rập Xê Út Mohammed bin Salman từng can ngăn ông Trump tấn công.",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ0pMTy1SbEJjanFwMUswWnJCSE9TODNMY3lZSjFPMm1mX0ZLMTFva3RlRHZ1QWtDSWpjd19uZ0xrWld3Zkc5WXV3MGpTUEgweHJ2OTJuZ0E1NGFjYUg0NjQxNVRGQXdYb2FORVlld2hNSFRwZDJTQ05MamhzOHVjbmVmTWtIaDQ?oc=5"
       },
       {
         "tag": "Eo biển Hormuz · UKMTO",
-        "when": "01/01 05:56 · UKMTO, hormuz.now",
-        "headline": "Tàu dầu phát nổ do vật thể không xác định gần Sohar, Oman",
-        "summary": "UKMTO công bố cảnh báo 283-26 về vụ nổ ở mạn trái một tàu dầu cách Sohar, Oman khoảng 9 hải lý về phía bắc, xảy ra lúc 05:56 giờ VN ngày 01/01. Tại thời điểm cảnh báo, chưa có báo cáo thương vong và mức thiệt hại cũng như tác động môi trường chưa rõ; UKMTO không nêu bên gây ra vụ việc. Đến 19:31 giờ VN, hormuz.now ghi nhận 6 tàu thương mại hiển thị trên AIS qua Hormuz trong 24 giờ, với lưu lượng trung bình 7 ngày chỉ khoảng 8% mức trước khủng hoảng, dù AIS có thể không ghi nhận các tàu tắt tín hiệu.",
-        "url": "https://www.defconlevel.com/alert/2027-01-01-tanker-reports-explosion-from-unknown-projectile-north-of-sohar-oman"
+        "when": "02/01 02:42 · UKMTO, hormuz.now",
+        "headline": "Một vật thể không xác định rơi gần tàu dầu ngoài khơi Oman; lưu lượng qua Hormuz chỉ còn khoảng 8% bình thường",
+        "summary": "UKMTO cho biết một tàu dầu báo cáo có vụ nổ từ một vật thể không xác định ngoài khơi Oman, tiếp nối chuỗi vụ tấn công tàu thuyền trong tháng 12. Theo hormuz.now cập nhật lúc 07:21 giờ VN, trung bình 7 ngày chỉ có khoảng 7 tàu thương mại đi qua eo biển mỗi ngày so với 84,8 tàu trước khủng hoảng, 250 tàu đang chờ bên ngoài và tình trạng được xếp ở mức hạn chế nghiêm trọng. Với chiến sự mới, rủi ro gián đoạn thêm nguồn cung dầu qua Hormuz là kênh truyền dẫn trực tiếp nhất tới giá năng lượng.",
+        "url": "https://hormuz.now/"
       },
       {
         "tag": "Houthi – Ả Rập Xê Út",
-        "when": "01/01 07:08 · Gulf News",
-        "headline": "Liên quân Ả Rập Xê Út đánh chặn tên lửa, máy bay không người lái và xuồng bom của Houthi",
-        "summary": "Liên quân do Ả Rập Xê Út dẫn đầu cho biết đã đánh chặn một tên lửa hành trình và một máy bay không người lái hướng về Riyadh, một máy bay không người lái khác ở miền tây Ả Rập Xê Út, cùng một xuồng gắn thuốc nổ tại phía nam Biển Đỏ; liên quân chưa báo cáo thương vong hay thiệt hại. Cùng lúc đó, liên quân tiếp tục cáo buộc Houthi thả thủy lôi trôi và cho biết đã gỡ 26 quả. Việc các cuộc tấn công nhằm vào cả thủ đô lẫn tuyến vận tải biển làm tăng rủi ro đối với hoạt động xuất khẩu dầu qua Biển Đỏ.",
-        "url": "https://gulfnews.com/world/gulf/saudi/houthi-cruise-missile-2-drones-and-bomb-boat-intercepted-saudi-led-coalition-1.500802130"
+        "when": "02/01 05:56 · Al-Monitor, Anadolu",
+        "headline": "Kênh Al Masirah của Houthi nói 11 người thiệt mạng trong một đợt không kích của Ả Rập Xê Út gần Sanaa",
+        "summary": "Theo Al-Monitor, kênh truyền hình Al Masirah do Houthi điều hành cho biết 11 người thiệt mạng trong một đợt không kích của Ả Rập Xê Út ở phía bắc Sanaa, còn liên quân do Riyadh dẫn đầu nói đã phá hủy một xuồng chở chất nổ của Houthi ở nam Biển Đỏ. Trong bối cảnh Mỹ và Israel tấn công Iran, nguy cơ Houthi mở lại các đợt tấn công tàu thuyền ở Biển Đỏ là rủi ro cần theo dõi đối với phí vận tải và bảo hiểm hàng hải.",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNGpCVGliZFVGZTR4THRqZDJyUFdPb0tPM3E2UE9QM2tWM3Zfa2hPMnhFajRLTkl6UW9sSUFiZkczUEc5UGNRaEEtb1NFajZoamt1YU5NWk9KUkdHVTBsRTdCVl93Sk9LTl9aOHRIVGRpdy1EeG5fSmZFcTVhNFJXT191QTdXZzFqQWdSOFVUVV90Ql81NTdKZWdJckl2UlNScWQtN2dWbWlSOEpka3dHczVGWVNBVWl6REVv?oc=5"
+      },
+      {
+        "tag": "Ả Rập Xê Út · Tài khóa",
+        "when": "01/01 23:08 · Reuters",
+        "headline": "Ả Rập Xê Út duyệt kế hoạch vay 67 tỷ USD cho năm 2027 khi nền kinh tế chịu áp lực",
+        "summary": "Reuters đưa tin Ả Rập Xê Út đã phê duyệt kế hoạch vay 67 tỷ USD cho năm 2027 trong bối cảnh nền kinh tế chịu sức ép. Nhu cầu vay lớn cho thấy Riyadh cần giá dầu cao và ổn định, nhưng cũng không muốn một cuộc chiến làm gián đoạn xuất khẩu qua vùng Vịnh, điều giải thích việc Thái tử Mohammed bin Salman được cho là đã can ngăn ông Trump tấn công Iran.",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcXBDME03ZHpTeHM0SmJ1OEFHWlQ2UlF3VDBTUG5xb2J4dU5fMHNsdkhRZlhrTTRETTZ1TGdydjFCckNtMnJtV2FwRV9nZ3NsUVB4TzF3NERVNXItMldlOXU1dFJLMWJJU3U0NWZ3Z1dvLUstejZxQmV2SC1HdWhyNUlkcjF3LUJmTWRkUXBGejNBbzg5WWh0S2t5dDhnbG5rTmx1MExhWFZVWmdtNEUySEg4aUJPMWxiVzZxWW1yTTlvQjVN?oc=5"
       },
       {
         "tag": "Trung Quốc – Đài Loan",
-        "when": "01/01 15:44 · The Straits Times",
-        "headline": "Lại Thanh Đức kêu gọi duy trì hiện trạng với Trung Quốc và tăng cường quốc phòng",
-        "summary": "Trong thông điệp năm mới sáng 01/01, Tổng thống Đài Loan Lại Thanh Đức kêu gọi hai bờ cùng duy trì hiện trạng hòa bình, đồng thời nhấn mạnh Đài Loan phải tăng cường quốc phòng và hợp tác với các nước dân chủ. Phát biểu này diễn ra sau khi ông Tập Cận Bình kêu gọi thống nhất hòa bình vào đêm giao thừa. Căng thẳng ngoại giao kéo dài có thể làm tăng phần bù rủi ro đối với cổ phiếu công nghệ châu Á và chuỗi cung ứng bán dẫn.",
-        "url": "https://www.straitstimes.com/asia/east-asia/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification"
-      },
-      {
-        "tag": "Israel – Gaza",
-        "when": "01/01 18:03 · BBC",
-        "headline": "Lực lượng cứu hộ cho biết 13 người Palestine thiệt mạng trong các cuộc tấn công của Israel tại Gaza",
-        "summary": "Theo BBC, lực lượng cứu hộ tại Gaza cho biết 13 người Palestine đã thiệt mạng trong các cuộc tấn công ngày 01/01, gồm bảy người trong một vụ pháo kích vào một ngôi nhà ở thành phố Gaza. Quân đội Israel cho biết đã thực hiện hai cuộc tấn công nhằm vào các đối tượng khủng bố nhưng không cung cấp thêm chi tiết. Diễn biến này cho thấy căng thẳng tại nhiều điểm ở Trung Đông vẫn chưa giảm trong ngày đầu năm.",
-        "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o"
+        "when": "01/01 23:12 · AP",
+        "headline": "Ông Lại Thanh Đức kêu gọi hòa bình sau khi ông Tập nhấn mạnh thống nhất trong thông điệp năm mới",
+        "summary": "AP đưa tin Chủ tịch Tập Cận Bình tiếp tục kêu gọi thống nhất trong thông điệp năm mới, còn lãnh đạo Đài Loan Lại Thanh Đức kêu gọi hòa bình và cam kết tăng cường phòng thủ. Liên minh châu Âu cũng lên tiếng về các vụ xâm nhập vùng biển phía đông Đài Loan và cảnh báo rủi ro đối với an toàn hàng hải. Căng thẳng eo biển Đài Loan chưa leo thang thêm, nhưng vẫn là rủi ro nền cho chuỗi cung ứng bán dẫn châu Á.",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWjE2YmpnZFBNNVdjX3dtYjU2SVJUUjF0WFJjbHZGMl9LNTEwZkJQMkNkcEFwNUlTSXlXcEhOOU1GWnljMTBFLTV5blhfVGhXd3ptWjJGS3h2bE9vTEV3S2o0NzhpcEdmTVNPUEtMQ3lJM2tsdjBpam9HemNrQlRoVlVIdThqQlZZaUxDTWFVdUd5ZG1PMG5yOURxV0Q2SDQ?oc=5"
       },
       {
         "tag": "Mỹ – Cuba",
-        "when": "01/01 17:41 · BBC",
-        "headline": "Raúl Castro lần đầu lên tiếng sau đòn tấn công của Mỹ vào Cuba",
-        "summary": "Trong thông điệp năm mới, cựu Chủ tịch Cuba Raúl Castro nói đất nước ông sẽ vượt qua mọi trở ngại, dù không nhắc trực tiếp đến cuộc tấn công của Mỹ vào một xưởng hải quân ở Havana đầu tuần. Ông Trump trước đó nói mọi phương án đối với Cuba vẫn còn và dự đoán gia đình Castro sẽ rời đi. Việc Washington đồng thời đối đầu với Cuba và cân nhắc hành động với Iran tiếp tục là yếu tố khiến nhà đầu tư thận trọng với tài sản rủi ro.",
-        "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o"
+        "when": "02/01 03:59 · WSJ, BBC",
+        "headline": "WSJ: Mỹ chuẩn bị cho khả năng tấn công Cuba đợt hai và đưa ra loạt yêu cầu mới",
+        "summary": "Theo WSJ, Mỹ đang chuẩn bị cho khả năng tấn công Cuba đợt thứ hai và nối lại các yêu cầu sâu rộng với Havana, sau khi BBC đưa tin về xưởng đóng tàu ở Havana bị nhắm tới và phía Cuba nói các drone bị tấn công chỉ dùng cho mục đích phòng thủ. Việc Washington cùng lúc mở nhiều mặt trận quân sự làm tăng độ bất định chính sách và có thể khiến Quốc hội mới kiểm soát chặt hơn quyền phát động chiến tranh của Tổng thống.",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOczJvbzVWU1lnX1NaSHVsbjZtd3VGaVBFaGpsd3cxRzBuSHhSQldhcVFXRGl0RkZQTWFnX0ZTSmVHUEstbmNIQzk0Q3JNdjZoWEtJdklhVlB3d0pQejlrS0pvSjdBUWk0eTlwbkNIZ3hvbHVsU016OERWa2pnQUNGTDNxOGU1UG44YzBfQWhpTXBLYm5HWkNzWWI5dWo2MnI2ajBEb3R0STZjeWZ1Z1R2VXdsNXhJWEUwR1hMS21OWi1wTWZsN2ZYcGRULXllVXc?oc=5"
       }
     ]
   },
@@ -525,38 +532,38 @@ window.MACRO_DATA = {
     ]
   },
   "comment": {
-    "badge": "Nhận định vĩ mô · Tối thứ Sáu 01/01/2027",
-    "title": "Thị trường đứng giá trong ngày đầu năm, tín hiệu ngoại giao với Iran đan xen rủi ro tàu thuyền",
+    "badge": "Nhận định vĩ mô · Sáng thứ Bảy 02/01/2027",
+    "title": "Mỹ và Israel tấn công Iran trong kỳ nghỉ, thị trường sẽ định giá cú sốc địa chính trị từ phiên 04/01",
     "paragraphs": [
-      "1) Fed & Dòng tiền USD: Bản tin tối nay bao quát khung tin từ 07:20 đến 19:35 thứ Sáu 01/01/2027 (giờ Việt Nam). Đây là ngày Tết Dương lịch: HOSE và HNX, ngân hàng Việt Nam, thị trường liên ngân hàng, phần lớn thị trường châu Á cùng các thị trường chứng khoán và trái phiếu Mỹ đều nghỉ, và NHNN không thực hiện OMO. Fed không có dữ liệu mới; CPI tháng 11 tăng 3,7% và PCE lõi tăng 3,4% so với cùng kỳ, trong khi số đơn xin trợ cấp thất nghiệp công bố tối 31/12 chỉ là 188 nghìn, thấp hơn dự báo (BEA, CNBC). Vì lạm phát còn cao và lao động chưa suy yếu rõ, Fed vẫn ưu tiên kiềm chế lạm phát; Frenzy Capital lúc 09:07 sáng nay ghi nhận xác suất tăng 25 điểm cơ bản trong tháng 1 giữ ở mức 88%. Lợi suất 10 năm Mỹ kết thúc ngày 31/12 ở 5,200% và DXY ở 107,44 (CNBC), phản ánh điều kiện tài chính chặt chẽ với lãi suất thực dương ở mức cao. Khoản repo thường trực 20,5 tỷ USD mà Fed cung cấp ngày 31/12 theo Reuters chỉ nhằm hỗ trợ nhu cầu vốn ngắn hạn cuối năm, không đồng nghĩa với nới lỏng chính sách tiền tệ hay cứu trợ cổ phiếu; hôm nay không có số liệu mới về bảng cân đối kế toán hoặc tín dụng ngân hàng. Chi phí vốn cao khiến ngân hàng thận trọng hơn và gây sức ép lên các vị thế dùng đòn bẩy, đặc biệt ở nhóm cổ phiếu bị bán mạnh cuối năm. Với Việt Nam, lợi suất Mỹ và USD cao có thể làm dòng vốn vào thị trường mới nổi kém thuận lợi, gây áp lực lên USD/VND và thu hẹp dư địa nới lỏng của NHNN. Xu hướng này chỉ có khả năng đảo chiều nếu dầu giảm nhờ hạ nhiệt tại Trung Đông hoặc dữ liệu việc làm Mỹ yếu đi rõ rệt.",
-      "2) Chính quyền Trump & Bộ Tài chính Mỹ: Trong thông tin được BBC đăng lúc 13:13 giờ VN, ông Trump cho biết chưa có kế hoạch tấn công Iran ngay, nhưng cũng không cam kết sẽ tránh hành động quân sự. Về thương mại, BBC cho biết mức thuế 35% đối với ô tô Canada, tăng từ 25%, sẽ có hiệu lực sau một tuần; ông Trump khẳng định Canada đã lợi dụng Mỹ trong nhiều năm nhưng cho rằng hai nước có lẽ sẽ đạt được thỏa thuận. Cùng với thuế 15% đối với đồng tinh luyện nhập khẩu có hiệu lực từ hôm nay, các biện pháp này tiếp tục tạo sức ép lên chi phí sản xuất và lạm phát. Ông Trump cũng tỏ ra cứng rắn với Cuba khi nói mọi phương án vẫn còn trên bàn. Trang thông cáo của Bộ Tài chính Mỹ không có thông báo mới so với bản sáng; khi thị trường mở cửa lại, phản ứng của lợi suất 30 năm, hiện ở 5,581%, sẽ cho biết nhà đầu tư đánh giá thế nào về chi phí vay của Chính phủ Mỹ.",
-      "3) Việt Nam (OMO, LNH, Tỷ giá & VN-Index): HOSE và HNX nghỉ Tết Dương lịch hôm nay, và thị trường liên ngân hàng không giao dịch; NHNN không bơm cũng không hút vốn qua OMO trong ngày 01/01. VN-Index giữ mức đóng cửa 31/12 ở 1.579,95 điểm, tăng 0,35%, với khối ngoại mua ròng khoảng 316 tỷ đồng trên HOSE. Ở phiên OMO gần nhất ngày 31/12, NHNN bơm gộp 34.545,02 tỷ đồng với lãi suất 4,5%/năm, gồm 23.171,80 tỷ đồng kỳ hạn 5 ngày, 8.431,04 tỷ đồng kỳ hạn 14 ngày, 2.725,78 tỷ đồng kỳ hạn 28 ngày và 216,40 tỷ đồng kỳ hạn 91 ngày. Theo AriStock, lượng đáo hạn là 6.412,77 tỷ đồng và không có tín phiếu mới, nên NHNN bơm ròng 28.132,25 tỷ đồng; số dư cầm cố mới nhất vẫn là 195.369 tỷ đồng ngày 28/12. Chưa thấy công bố lãi suất liên ngân hàng ngày 31/12, nên số liệu mới nhất là ngày 30/12: qua đêm 0,33%, 1 tuần (7 ngày) 11,32%, 2 tuần (14 ngày) 11,96% và 1 tháng (30 ngày) 9,73%. Chiều nay, CafeF đưa tin NHNN yêu cầu các ngân hàng chuẩn bị đủ tiền mặt, tiếp quỹ ATM và tăng cường phòng chống gian lận trong kỳ quyết toán năm và Tết Nguyên đán 2027; NHNN cũng nâng ngưỡng tổng tài sản bình quân xác định ngân hàng quy mô lớn từ 300.000 tỷ đồng lên 500.000 tỷ đồng từ năm xếp hạng 2027. Về kinh tế, CafeF dẫn ADB cho biết GDP Việt Nam tăng 9,01% trong 9 tháng đầu năm 2026 và dự báo cả năm tăng 9,0%; tôi chưa ghi nhận số liệu chính thức mới về GDP cả năm hay tăng trưởng tín dụng đến hết 31/12. Tỷ giá trung tâm giữ mức 25.706 đồng/USD ngày 31/12, còn Vietcombank lúc 19:26 tối nay niêm yết USD mua tiền mặt 25.790 đồng, mua chuyển khoản 25.820 đồng và bán 26.200 đồng, không đổi so với sáng nay. Vàng miếng SJC tại PNJ vẫn là 129,1–133,1 triệu đồng/lượng theo giá ngày 31/12, trong khi Phú Quý Hà Nội niêm yết 129,5–133,5 triệu đồng/lượng lúc 08:51 sáng nay. Nhu cầu tiền mặt dịp Tết và các khoản OMO ngắn hạn đáo hạn khiến phiên 04/01 trở thành phép thử quan trọng đối với lãi suất liên ngân hàng có kỳ hạn.",
-      "4) Nhật Bản: Thị trường Tokyo nghỉ năm mới nên Nikkei 225 giữ mức 61.060,46 điểm ngày 30/12 và lợi suất trái phiếu chính phủ Nhật 10 năm giữ mức 2,791% ghi nhận ngày 31/12. Trong thông điệp năm mới hôm nay, Thủ tướng Sanae Takaichi xác định 2027 là năm đầu triển khai chính sách tài khóa chủ động và có trách nhiệm. Bà nêu kế hoạch đầu tư công và tư ít nhất 370 nghìn tỷ yên đến năm tài khóa 2040, đồng thời cho biết thuế tiêu dùng đối với thực phẩm sẽ giảm từ 8% xuống 1% từ ngày 01/04. Chính sách hỗ trợ tài khóa có thể thúc đẩy tăng trưởng và tiền lương, nhưng cũng có thể làm thị trường lo ngại về nguồn cung trái phiếu và hạn chế đà phục hồi của đồng yên. Với USD/JPY vẫn ở 162,97 và BOJ giữ lãi suất 1,50%, rủi ro can thiệp tăng nếu đồng yên tiếp tục suy yếu; một đợt đảo chiều mạnh có thể buộc các vị thế vay yên phải tháo gỡ.",
-      "5) Trung Quốc: Hôm nay Trung Quốc nghỉ lễ và chưa có dữ liệu PMI mới; PMI sản xuất khu vực tư nhân, trước đây thường được biết đến là Caixin và hiện do S&P Global với RatingDog công bố, dự kiến được công bố ngày 04/01 lúc 08:45 giờ VN. Số liệu chính thức tháng 12 công bố ngày 31/12 vẫn là mốc gần nhất: PMI sản xuất tăng nhẹ lên 49,5 từ 49,4, PMI phi sản xuất là 50,0 và PMI tổng hợp là 50,4. Shanghai giữ mức 3.610,97 điểm và Shenzhen giữ mức 10.497,77 điểm của phiên 31/12. Sáng nay, Tổng thống Đài Loan Lại Thanh Đức kêu gọi duy trì hiện trạng hòa bình sau thông điệp về thống nhất của ông Tập Cận Bình, đồng thời nhấn mạnh việc tăng cường quốc phòng. Tôi dự báo thị trường Trung Quốc sẽ mở cửa đầu tuần trong tâm lý phụ thuộc vào kỳ vọng kích thích kinh tế và phản ứng với đợt giảm của chứng khoán Mỹ, trong khi căng thẳng ngoại giao quanh Đài Loan tiếp tục hạn chế khẩu vị rủi ro.",
-      "6) Vĩ mô khác (Mỹ, châu Âu, Địa chính trị, Hàng hóa & Tiền số): S&P 500 giữ mức đóng cửa 31/12 ở 7.265,61 điểm (−0,90%), Nasdaq ở 24.493,17 điểm, VIX ở 17,69 và Euro Stoxx 50 ở 6.300,81 điểm. Một ngoại lệ là sở giao dịch Tel Aviv có giao dịch hôm nay theo lịch thị trường, và chỉ số TA-125 tăng nhẹ 0,10% theo CNBC lúc 18:33 giờ VN. Brent và WTI vẫn ở 90,15 USD và 80,64 USD/thùng, còn vàng COMEX ở 3.588,90 USD/ounce. Các thông tin tích lũy trong ngày nghỉ có tác động trái chiều lên dầu: lời phát biểu của ông Trump và kế hoạch họp khu vực tại Tehran tạo hy vọng hạ nhiệt, trong khi vụ nổ tàu dầu gần Oman và các vụ đánh chặn của Ả Rập Xê Út duy trì rủi ro nguồn cung và bảo hiểm. Đồng USD mạnh thường gây sức ép giảm lên hàng hóa và tài sản của thị trường mới nổi, nhưng rủi ro chiến tranh vẫn có thể lấn át tác động này. Bitcoin ở mức 49.373 USD lúc 19:34 giờ VN, giảm 0,04% so với bản sáng, cho thấy tài sản rủi ro giao dịch 24 giờ cũng chưa có hướng đi rõ ràng.",
-      "7) Kịch bản 24–72 giờ (qua cuối tuần đầu năm): Kịch bản cơ sở (khoảng 55%) là chưa có tấn công mới giữa Mỹ và Iran trước cuộc gặp khu vực, Brent dao động quanh 87–93 USD, lợi suất 10 năm Mỹ quanh 5,10–5,25% và DXY giữ ở vùng cao; VN-Index có thể giao dịch thận trọng trong vùng 1.556–1.585 điểm vào ngày 04/01. Kịch bản rủi ro giảm (khoảng 25%) là Mỹ nối lại tấn công hoặc thêm tàu bị tấn công ở Hormuz và Biển Đỏ, đẩy Brent lên trên 95 USD, kéo USD và lợi suất tăng, gây áp lực lên USD/VND và khiến VN-Index có nguy cơ thủng 1.556 điểm. Kịch bản tích cực (khoảng 20%) là tiến trình ngoại giao đạt kết quả và lãi suất liên ngân hàng có kỳ hạn giảm sau kỳ nghỉ, giúp dầu và lợi suất hạ nhiệt, đưa VN-Index kiểm định lại vùng 1.585–1.600 điểm. Các tỷ lệ này là đánh giá định tính, không phải khuyến nghị đầu tư; những dấu hiệu cần theo dõi là tuyên bố từ Washington và Tehran, cảnh báo của UKMTO, cùng động thái OMO của NHNN."
+      "1) Fed & Dòng tiền USD: Bản tin sáng nay bao quát khung tin từ 19:35 thứ Sáu 01/01 đến 07:30 thứ Bảy 02/01/2027 (giờ Việt Nam), khi hầu hết thị trường tài chính lớn vẫn đóng cửa. Fed chưa có động thái mới và lãi suất điều hành giữ ở 4,00–4,25%, nhưng bối cảnh đã thay đổi căn bản khi Mỹ và Israel tấn công Iran vào sáng nay giờ VN. Trước sự kiện này, thị trường định giá khoảng 88% khả năng Fed tăng thêm 25 điểm cơ bản vào ngày 26–27/01, lợi suất 10 năm đã lên 5,20% sau phiên cuối năm tệ nhất kể từ năm 1962 theo 24/7 Wall St., và lãi suất vay mua nhà 30 năm lên 7,25%. Theo lăng kính dòng tiền của Fed, giá dầu cao hơn sẽ nâng kỳ vọng lạm phát và giữ lãi suất thực ở mức cao, trong khi đồng USD mạnh ở 107,44 điểm tiếp tục rút thanh khoản khỏi các thị trường mới nổi. Ngược lại, nếu chiến sự làm khẩu vị rủi ro sụt giảm mạnh, dòng tiền trú ẩn có thể kéo lợi suất dài hạn đi xuống, nên phiên 04/01 sẽ cho biết kênh nào chiếm ưu thế.",
+      "2) Chính quyền Trump & Bộ Tài chính Mỹ: Chỉ vài giờ sau khi nói với báo chí rằng chưa có hành động nào sắp xảy ra, ông Trump thông báo Mỹ đã tấn công Iran bằng tên lửa, máy bay và drone, và cảnh báo sẽ phá hủy hạ tầng Iran nếu Tehran đánh vào các cơ sở năng lượng trong khu vực. Chiến dịch được phát động chưa đầy 48 giờ trước khi đảng Dân chủ nắm Quốc hội, và ông Hakeem Jeffries đã tuyên bố sẽ đưa ra dự luật ràng buộc nhằm chấm dứt cuộc chiến ngay đầu tuần tới, nên xung đột giữa Nhà Trắng và Quốc hội về quyền phát động chiến tranh sẽ là chủ đề chính trị nổi bật. Cùng lúc, WSJ cho biết Mỹ chuẩn bị khả năng tấn công Cuba đợt hai, còn The New York Times mô tả Canada đang cân nhắc phản ứng khi ông Trump leo thang thương chiến. Bộ Tài chính Mỹ chưa có thông báo mới trong khung tin, nhưng chi phí quân sự tăng cùng lợi suất trên 5% sẽ làm câu chuyện thâm hụt ngân sách và nguồn cung trái phiếu thu hút thêm sự chú ý.",
+      "3) Việt Nam (OMO, LNH, Tỷ giá & VN-Index): Hôm nay là thứ Bảy nên HOSE, HNX và thị trường liên ngân hàng không giao dịch, và các số liệu vẫn giữ theo phiên cuối năm. VN-Index đóng cửa năm 2026 ở 1.579,95 điểm (+0,35% trong phiên 31/12, khối ngoại mua ròng khoảng 316 tỷ đồng trên HOSE), và theo Báo Dân Việt, chỉ số đã mất hơn 11% trong cả năm. Trong phiên 31/12, NHNN bơm ròng 28.132,25 tỷ đồng qua OMO ở lãi suất 4,5%, số dư cầm cố gần nhất là 195.369 tỷ đồng (28/12), còn lãi suất liên ngân hàng phiên 30/12 là 0,33% qua đêm, 11,32% kỳ hạn 1 tuần, 11,96% kỳ hạn 2 tuần và 9,73% kỳ hạn 1 tháng, cho thấy thanh khoản ngắn nhất dồi dào nhưng vốn có kỳ hạn qua Tết vẫn rất đắt. Vietcombank giữ giá USD ở 25.820–26.200 đồng lúc 07:17 sáng nay. Chiến sự ở Iran có thể tác động tới Việt Nam qua ba kênh: giá xăng dầu làm tăng áp lực CPI, đồng USD mạnh hơn gây sức ép lên tỷ giá và thu hẹp dư địa nới lỏng của NHNN, và khẩu vị rủi ro giảm có thể làm chậm khoảng 2 tỷ USD vốn ngoại mà CafeF cho biết đang chờ giải ngân vào chứng khoán.",
+      "4) Nhật Bản: Thị trường Tokyo vẫn nghỉ năm mới nên Nikkei 225 giữ mức 61.060,46 điểm của ngày 30/12 và lợi suất trái phiếu chính phủ 10 năm giữ 2,791%. USD/JPY đứng ở 162,97, và Forex.com nhận định đồng yên vẫn yếu dù BOJ đã tăng lãi suất, vì chênh lệch lợi suất với Mỹ vẫn rất lớn. Là nước nhập khẩu gần như toàn bộ dầu thô, Nhật Bản sẽ chịu tác động bất lợi từ giá năng lượng cao hơn, do đó nguy cơ đồng yên suy yếu thêm và khả năng Bộ Tài chính Nhật can thiệp khi USD/JPY tiến gần vùng 163–165 cần được theo dõi khi thị trường mở cửa lại.",
+      "5) Trung Quốc: PMI sản xuất chính thức tháng 12 tăng nhẹ lên 49,5 điểm từ 49,4 điểm, với chỉ số sản xuất lên 51,2 nhưng đơn hàng mới giảm về 49,3, cho thấy nguồn cung vẫn đi trước nhu cầu, trong khi PMI phi sản xuất trở lại vùng mở rộng theo China Daily. Trong thông điệp năm mới, ông Tập Cận Bình tiếp tục nhấn mạnh mục tiêu thống nhất với Đài Loan, còn ông Lại Thanh Đức đáp lại bằng lời kêu gọi hòa bình. Là nhà nhập khẩu dầu lớn nhất từ Iran, Trung Quốc sẽ chịu ảnh hưởng trực tiếp nếu dòng dầu qua vùng Vịnh bị gián đoạn thêm, và PMI sản xuất RatingDog công bố lúc 08:45 thứ Hai 04/01 sẽ là dữ liệu tiếp theo cần theo dõi.",
+      "6) Vĩ mô khác (Mỹ, châu Âu, Địa chính trị, Hàng hóa & Tiền số): Chứng khoán Mỹ vẫn giữ mức đóng cửa 31/12, với S&P 500 ở 7.265,61 điểm (−0,90%), Nasdaq ở 24.493,17 điểm và VIX ở 17,69, trong khi Brent tháng 3 ở 90,15 USD, WTI ở 80,64 USD và vàng ở 3.588,90 USD/ounce chưa phản ánh tin tấn công. Bitcoin, thị trường duy nhất giao dịch liên tục, đã giảm về 46.838 USD lúc 07:22 giờ VN, thấp hơn 5,14% so với tối qua, cho thấy phản ứng ban đầu là bán tài sản rủi ro. Ở vùng Vịnh, UKMTO ghi nhận một vật thể không xác định rơi gần tàu dầu ngoài khơi Oman, lưu lượng qua Hormuz chỉ còn khoảng 8% mức bình thường theo hormuz.now, và Anh đã rút nhân viên đại sứ quán khỏi Iran. Ả Rập Xê Út vừa duyệt kế hoạch vay 67 tỷ USD cho năm 2027, một dấu hiệu cho thấy các nhà sản xuất vùng Vịnh cũng đang chịu sức ép tài chính.",
+      "7) Kịch bản 24–72 giờ (qua cuối tuần đến phiên 04/01): Kịch bản cơ sở (khoảng 50%) là chiến dịch kéo dài vài ngày như nguồn tin của Reuters cho biết, Iran đáp trả có giới hạn bằng tên lửa và quấy rối tàu thuyền nhưng chưa đánh trực tiếp vào hạ tầng dầu khí vùng Vịnh; khi đó Brent nhiều khả năng mở cửa tăng về vùng 93–97 USD, vàng và đồng USD được hỗ trợ, chứng khoán toàn cầu và VN-Index chịu áp lực trong phiên đầu tuần. Kịch bản rủi ro (khoảng 30%) là Iran tấn công cơ sở năng lượng hoặc tuyên bố đóng hoàn toàn Hormuz, khiến Brent có thể vượt 100 USD, lợi suất và DXY tăng tiếp vì lo ngại lạm phát, và VN-Index có thể kiểm định vùng 1.556 điểm. Kịch bản tích cực (khoảng 20%) là chiến dịch ngắn, Iran kiềm chế và kênh trung gian qua Qatar, Pakistan được khôi phục, khiến phần bù rủi ro nhanh chóng thu hẹp sau một phiên biến động. Đây là dự báo theo kịch bản, không phải khuyến nghị đầu tư."
     ]
   },
   "trading": {
     "badge": "CHIẾN LƯỢC TRADING · GÓC NHÌN CẤU TRÚC",
-    "title": "Giữ thế phòng thủ qua cuối tuần, chờ phản ứng đầu phiên 04/01",
-    "body": "VN-Index vẫn ở 1.579,95 điểm của phiên 31/12, ngay dưới vùng kháng cự 1.580–1.585 điểm; hỗ trợ gần là 1.573 điểm và đáy ngắn hạn là 1.556 điểm của phiên 28/12. Tín hiệu ngoại giao mới về Iran làm giảm bớt nguy cơ leo thang tức thời, nhưng chứng khoán Mỹ đã đóng cửa năm với bốn phiên giảm liên tiếp, lợi suất 10 năm ở 5,20% và Brent trên 90 USD, nên bức tranh chung vẫn nghiêng về thận trọng. Nhóm dầu khí nhạy cảm theo chiều thuận với giá dầu cao, trong khi hàng không chịu tác động bất lợi từ chi phí nhiên liệu; ngân hàng và bất động sản phụ thuộc nhiều vào việc lãi suất liên ngân hàng có kỳ hạn có hạ nhiệt hay không. Phản ứng tại 1.573 điểm và 1.556 điểm trong phiên 04/01 sẽ giúp xác định liệu vùng hỗ trợ còn giữ được; một phiên đóng cửa trên 1.600 điểm với thanh khoản cải thiện sẽ cho thấy cấu trúc hồi phục vững hơn. Hạn chế đòn bẩy qua cuối tuần vẫn là cách tiếp cận thận trọng. Đây là góc nhìn cấu trúc thị trường, không phải khuyến nghị đầu tư."
+    "title": "Ưu tiên phòng thủ trước phiên 04/01, chờ thị trường định giá cú sốc Iran",
+    "body": "VN-Index đang ở 1.579,95 điểm, ngay dưới vùng kháng cự 1.580–1.585 điểm; hỗ trợ gần là 1.573 điểm và đáy ngắn hạn là 1.556 điểm của phiên 28/12. Việc Mỹ và Israel tấn công Iran trong lúc thị trường đóng cửa làm tăng khả năng phiên thứ Hai mở cửa giảm, nhất là khi lợi suất Mỹ đã ở 5,20%, DXY ở 107,44 và lãi suất liên ngân hàng có kỳ hạn vẫn trên 9%. Nhóm dầu khí và vận tải biển có thể được hưởng lợi ngắn hạn từ giá dầu và cước tàu tăng, trong khi hàng không, hóa chất và các ngành phụ thuộc chi phí nhiên liệu chịu tác động bất lợi; ngân hàng và bất động sản nhạy cảm với tỷ giá và thanh khoản. Nếu VN-Index giữ được vùng 1.556–1.573 điểm sau phiên đầu tuần, cấu trúc tích lũy vẫn còn; nếu thủng 1.556 điểm với thanh khoản tăng, xu hướng điều chỉnh sẽ rõ hơn. Hạn chế đòn bẩy và tránh hành động theo khoảng trống giá đầu phiên là cách tiếp cận thận trọng. Đây là góc nhìn cấu trúc thị trường, không phải khuyến nghị đầu tư."
   },
-  "sources": "Nguồn dữ liệu: CNBC (đóng cửa Mỹ 31/12, lợi suất, ngoại hối, hàng hóa, Tel Aviv và Bitcoin đến 19:34 ngày 01/01 giờ VN; tin El Niño); Coinbase (Bitcoin); MarketCalendars (lịch nghỉ lễ); Fed; Frenzy Capital (xác suất lãi suất Fed); Reuters (repo cuối năm của Fed); Bộ Tài chính Mỹ; BBC (ông Trump, thuế quan Canada, Cuba, Gaza); Thương hiệu & Công luận, Báo Đầu tư và Nhịp sống Thị trường/Vietcap (VN-Index, khối ngoại 31/12); NHNN qua tygiachoden.com và AriStock (OMO, lãi suất liên ngân hàng); CafeF (chỉ đạo của NHNN, quy định ngân hàng, nhận định ADB); Vietcombank (tỷ giá); gia.ai.vn (tỷ giá trung tâm, vàng SJC); Financial News (thông điệp năm mới của Nhật Bản); Reuters và CGTN (PMI Trung Quốc); Finance Calendar (lịch PMI); The Straits Times (Đài Loan); Al Jazeera, Xinhua, UKMTO, Gulf News và hormuz.now (Iran, Hormuz, Biển Đỏ). Không phải khuyến nghị đầu tư.",
+  "sources": "Nguồn dữ liệu: CNBC (tin Mỹ tấn công Iran, đóng cửa Mỹ 31/12, lợi suất, ngoại hối, hàng hóa và Bitcoin đến 07:22 ngày 02/01 giờ VN); Coinbase (Bitcoin); Reuters, Axios, AP, Al Jazeera, DW, The Jerusalem Post qua Google News (chiến dịch Mỹ–Israel, Mashhad, Ả Rập Xê Út); Israel.com/The Times of Israel (tuyên bố của IDF); WSJ (Cuba); The New York Times (Canada); Al-Monitor, Anadolu (Houthi, Biển Đỏ); UKMTO qua Middle East Eye; hormuz.now (lưu lượng Hormuz); 24/7 Wall St. (lợi suất 10 năm), lãi suất vay mua nhà; Frenzy Capital (xác suất lãi suất Fed, 01/01); China Daily (PMI Trung Quốc); AP (Đài Loan); Forex.com (đồng yên); NHNN qua tygiachoden.com và AriStock (OMO, lãi suất liên ngân hàng, cầm cố); Báo Dân Việt, CafeF (VN-Index 2026, vốn ngoại); Vietcombank (tỷ giá 07:17 ngày 02/01); gia.ai.vn (tỷ giá trung tâm); PNJ, Phú Quý (vàng SJC). Không phải khuyến nghị đầu tư.",
   "bottomLine": [
-    "Kỳ nghỉ: tối 01/01/2027, Việt Nam, phần lớn châu Á và Mỹ vẫn trong kỳ nghỉ Tết Dương lịch; NHNN không thực hiện OMO và các số liệu giữ theo phiên gần nhất.",
-    "Mỹ: S&P 500 giữ mức 7.265,61 điểm của ngày 31/12 (−0,90%), lợi suất 10 năm ở 5,20%, DXY ở 107,44 và xác suất Fed tăng lãi suất tháng 1 vẫn là 88%.",
-    "Việt Nam: VN-Index giữ mức 1.579,95 điểm ngày 31/12 (+0,35%); NHNN bơm ròng 28.132,25 tỷ đồng trong phiên 31/12 và chiều nay được đưa tin yêu cầu các ngân hàng bảo đảm tiền mặt, thanh toán dịp Tết.",
-    "Hàng hóa và địa chính trị: Brent giữ 90,15 USD và Bitcoin ở 49.373 USD; ông Trump nói chưa tấn công Iran ngay và Tehran chuẩn bị đón ngoại trưởng khu vực, trong khi UKMTO ghi nhận một tàu dầu phát nổ gần Oman. Không phải khuyến nghị đầu tư."
+    "Địa chính trị: sáng 02/01 giờ VN, Mỹ và Israel mở chiến dịch không kích quy mô lớn vào Iran; Axios đưa tin Israel nhắm vào Lãnh tụ tối cao Mojtaba Khamenei tại Mashhad, còn ông Trump cảnh báo sẽ phá hủy hạ tầng Iran nếu Tehran đánh vào năng lượng khu vực.",
+    "Mỹ: thị trường chưa giao dịch kể từ phiên 31/12; S&P 500 ở 7.265,61 điểm, lợi suất 10 năm ở 5,20%, DXY ở 107,44 và xác suất Fed tăng lãi suất tháng 1 là 88% theo lần đo trước sự kiện.",
+    "Việt Nam: VN-Index giữ 1.579,95 điểm; phiên 31/12 NHNN bơm ròng 28.132,25 tỷ đồng, lãi suất liên ngân hàng kỳ hạn 1–4 tuần vẫn trên 9%, và Vietcombank giữ USD ở 25.820–26.200 đồng.",
+    "Hàng hóa và tiền số: Brent ở 90,15 USD chưa phản ánh tin tấn công, lưu lượng qua Hormuz chỉ khoảng 8% bình thường, còn Bitcoin giảm về 46.838 USD; phiên 04/01 nhiều khả năng biến động mạnh. Không phải khuyến nghị đầu tư."
   ],
   "catalysts": [
     {
-      "when": "Thứ Sáu 01/01 – Chủ nhật 03/01/2027",
-      "what": "Việt Nam và Mỹ nghỉ Tết Dương lịch cuối tuần; cần theo dõi quyết định của ông Trump về Iran, lịch tiếp ngoại trưởng khu vực tại Tehran, các cảnh báo hàng hải ở Hormuz và Biển Đỏ, cùng thời điểm áp dụng thuế 35% với ô tô Canada."
+      "when": "Thứ Bảy 02/01 – Chủ nhật 03/01/2027",
+      "what": "Theo dõi phản ứng quân sự của Iran, thông tin về Lãnh tụ tối cao Mojtaba Khamenei, các cảnh báo hàng hải của UKMTO ở Hormuz và Biển Đỏ, cùng việc đảng Dân chủ tiếp quản Quốc hội Mỹ ngày 03/01 (giờ Mỹ)."
     },
     {
       "when": "Thứ Hai 04/01/2027",
-      "what": "Thị trường Việt Nam và Mỹ giao dịch trở lại; lúc 08:45 giờ VN, Trung Quốc công bố PMI sản xuất RatingDog, và NHNN sẽ xử lý nhu cầu vốn khi các khoản OMO kỳ hạn 5 ngày từ cuối năm đến hạn."
+      "what": "Hợp đồng tương lai dầu và chứng khoán Mỹ mở cửa từ sáng sớm giờ VN, là phép thử đầu tiên sau đợt tấn công; lúc 08:45 Trung Quốc công bố PMI sản xuất RatingDog, thị trường Việt Nam giao dịch trở lại và NHNN xử lý các khoản OMO đến hạn."
     },
     {
       "when": "Thứ Ba 05/01/2027",
@@ -568,7 +575,7 @@ window.MACRO_DATA = {
     }
   ],
   "footer": {
-    "left": "Macro Eco · Bản tin vĩ mô tối · 01/01/2027",
+    "left": "Macro Eco · Bản tin vĩ mô sáng · 02/01/2027",
     "source": "Fed · U.S. Treasury · ECB · BOJ · PBOC · NHNN · HOSE · Vietcombank/SJC · UKMTO — Không phải khuyến nghị đầu tư."
   }
 };

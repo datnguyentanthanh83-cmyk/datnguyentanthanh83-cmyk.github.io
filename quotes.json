@@ -1,7 +1,7 @@
 {
-  "asOf": "2027-01-01 19:36:32 ICT",
-  "asOfUnix": 1798806992,
-  "provider": "cnbc+coinbase+hose+vcb-xml+gia.ai-sjc-0101-toi",
+  "asOf": "2027-01-02 07:25:37 ICT",
+  "asOfUnix": 1798849537,
+  "provider": "cnbc+coinbase+hose+vcb-xml+gia.ai-sjc-0102-sang",
   "quotes": {
     "dxy": {
       "price": 107.44,
@@ -145,7 +145,7 @@
       "pairId": 2,
       "retained": true,
       "asOf": "2027-01-01T07:05:00+07:00",
-      "sourceNote": "CNBC GBP/USD: tối 01/01 vẫn ở 1.2675, không đổi so với sáng 01/01; ngày 01/01 nghỉ Tết Dương lịch"
+      "sourceNote": "CNBC GBP/USD: sáng 02/01 vẫn ở 1.2675, không đổi so với tối 01/01; thị trường nghỉ lễ cuối tuần"
     },
     "audusd": {
       "price": 0.6475,
@@ -157,7 +157,7 @@
       "pairId": 5,
       "retained": true,
       "asOf": "2027-01-01T07:05:00+07:00",
-      "sourceNote": "CNBC AUD/USD: tối 01/01 vẫn ở 0.6475, không đổi so với sáng 01/01; ngày 01/01 nghỉ Tết Dương lịch"
+      "sourceNote": "CNBC AUD/USD: sáng 02/01 vẫn ở 0.6475, không đổi so với tối 01/01; thị trường nghỉ lễ cuối tuần"
     },
     "eurusd": {
       "price": 1.054,
@@ -169,7 +169,7 @@
       "pairId": 1,
       "retained": true,
       "asOf": "2027-01-01T07:03:00+07:00",
-      "sourceNote": "CNBC EUR/USD: tối 01/01 vẫn ở 1.054, không đổi so với sáng 01/01; ngày 01/01 nghỉ Tết Dương lịch"
+      "sourceNote": "CNBC EUR/USD: sáng 02/01 vẫn ở 1.054, không đổi so với tối 01/01; thị trường nghỉ lễ cuối tuần"
     },
     "usdjpy": {
       "price": 162.97,
@@ -181,31 +181,31 @@
       "pairId": 3,
       "retained": true,
       "asOf": "2027-01-01T04:59:00+07:00",
-      "sourceNote": "CNBC USD/JPY: tối 01/01 vẫn ở 162.97, không đổi so với sáng 01/01; ngày 01/01 nghỉ Tết Dương lịch"
+      "sourceNote": "CNBC USD/JPY: sáng 02/01 vẫn ở 162.97, không đổi so với tối 01/01; thị trường nghỉ lễ cuối tuần"
     },
     "btc": {
-      "price": 49373.2,
+      "price": 46837.51,
       "prevClose": 49189.74,
-      "chgPct": 0.372964,
-      "chgAbs": 183.46,
-      "ts": 1798806896000,
-      "source": "cnbc-0101-1934",
+      "chgPct": -4.781952,
+      "chgAbs": -2352.23,
+      "ts": 1798849330000,
+      "source": "cnbc-0102-0722",
       "pairId": 1057391,
       "retained": false,
-      "asOf": "2027-01-01T19:34:56+07:00",
-      "sourceNote": "CNBC Bitcoin lúc 19:34 ICT 01/01; so với mức tham chiếu ngày của CNBC"
+      "asOf": "2027-01-02T07:22:10+07:00",
+      "sourceNote": "CNBC Bitcoin lúc 07:22 ICT 02/01; so với mức tham chiếu ngày của CNBC"
     },
     "usdvnd": {
       "price": 26010,
       "prevClose": 26010,
       "chgPct": 0.0,
       "chgAbs": 0.0,
-      "ts": 1798806373000,
-      "source": "vcb-0101-1926",
+      "ts": 1798849065000,
+      "source": "vcb-0102-0717",
       "pairId": null,
       "retained": false,
-      "asOf": "2027-01-01T19:26:13+07:00",
-      "sourceNote": "Trung bình mua chuyển khoản/bán Vietcombank lúc 19:26 ICT 01/01 (mua tiền mặt 25.790 / chuyển khoản 25.820 / bán 26.200); không đổi so với sáng 01/01; tỷ giá trung tâm 25.706 ngày 31/12",
+      "asOf": "2027-01-02T07:17:45+07:00",
+      "sourceNote": "Trung bình mua chuyển khoản/bán Vietcombank lúc 07:17 ICT 02/01 (mua tiền mặt 25.790 / chuyển khoản 25.820 / bán 26.200); không đổi so với tối 01/01; tỷ giá trung tâm 25.706 ngày 31/12",
       "buy": 25820,
       "sell": 26200,
       "sbvCenter": 25706
